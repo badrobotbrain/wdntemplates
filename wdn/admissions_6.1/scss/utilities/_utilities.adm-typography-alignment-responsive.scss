@@ -1,0 +1,52 @@
+﻿// Tiny helpers for responsive text alignment
+.unl {
+	.adm-txt {
+		&-center {
+			&-sm-down {
+				@include mixins.mq(md, max, width) {
+					text-align: center !important;
+				}
+			}
+			
+			&-sm-up {
+				@include mixins.mq(sm, min, width) {
+					text-align: center !important;
+				}
+			}
+			
+			&-md-down {
+				@include mixins.mq(lg, max, width) {
+					text-align: center !important;
+				}
+			}
+	
+			&-md-up {
+				@include mixins.mq(md, min, width) {
+					text-align: center !important;
+				}
+			}
+
+			&-lg {
+				@include mixins.mq(lg, min, width) {
+					text-align: center !important;
+				}
+			}
+		}
+
+		&-right {
+			&-at-md {
+				@include mixins.mq(md, min, width) {
+					text-align: right;
+				}
+			}
+		}
+
+		&-left {
+			&-at-md {
+				@include mixins.mq(md, min, width) {
+					text-align: left !important;
+				}
+			}
+		}
+	}
+}

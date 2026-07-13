@@ -1,0 +1,79 @@
+﻿// This is the article stub from the split content/image page layout used on the Why NE subpages
+.adm-article-stub-banner {
+	background-color: $brand-alpha;
+	color: $brand-beta;
+	border-radius: 5px;
+	box-shadow: 0 0 6px rgba($black, 0.2);
+	@include mixins.p-4;
+
+	@include mixins.mq(md, min, width) {
+		@include mixins.p-6;
+	}
+
+	.adm-article {
+		&-header {
+			display: grid;
+			grid-template-columns: 3rem auto;
+			grid-template-rows: auto;
+			grid-template-areas: "image heading";
+			@include col-gap-4;
+			align-items: center;
+			@include mixins.pb-4;
+			@include mixins.mb-4;
+			border-bottom: 1px solid $brand-beta;
+
+			@include mixins.mq(sm, min, width) {
+				grid-template-columns: 4rem auto;
+			}
+		}
+
+		&-header-image {
+			grid-area: image;
+		}
+
+		&-heading {
+			grid-area: heading;
+
+			:is(h1, h2, h3, h4, h5, h6) {
+				@include mixins.mixins.txt-h5;
+				@include mixins.mb-0;
+				color: $brand-beta;
+
+				@include mixins.mq(sm, min, width) {
+					@include mixins.mixins.txt-h4;
+				}
+			}
+		}
+
+		&-content {
+			@include mixins.mb-4;
+			@include mixins.mixins.txt-sm;
+
+			> :last-child {
+				@include mixins.mb-0;
+			}
+		}
+	}
+}
+
+// Additional styles when this component is used on split content/image page layout
+.adm-layout-page-split-content-image {
+	.adm-article-stub-banner {
+		@include mixins.mq(lg, min, width) {
+			border-radius: 5px 0 0 5px;
+		}
+
+		.adm-article-header {
+			@include mixins.mq(lg, min, width) {
+				grid-template-columns: auto;
+				grid-template-areas: "heading";
+			}
+		}
+
+		.adm-article-header-image {
+			@include mixins.mq(lg, min, width) {
+				display: none;
+			}
+		}
+	}
+}

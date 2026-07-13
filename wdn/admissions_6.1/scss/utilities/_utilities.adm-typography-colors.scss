@@ -1,0 +1,29 @@
+﻿// Tiny helpers for responsive color changes
+.unl {
+	.adm-color {
+		&-rev-sm-down {
+			@include mixins.mq(md, max, width) {
+				color: $brand-beta !important;
+			}
+		}
+	}
+	
+	.adm-color-body { // Force a heading to be the body color... for reasons.
+		color: var(--body);
+	}
+	
+	.adm-color-heading { // Force body text to be the heading color... for reasons.
+		color: var(--heading);
+	}
+	
+	// Color settings for links with .unl-cream color class
+	a.unl-cream {
+		color: #ebebea !important;
+	}
+		
+	a.unl-cream:active,
+	a.unl-cream:hover,
+	a.unl-cream:visited {
+		color: #fefdfa !important;
+	}
+}

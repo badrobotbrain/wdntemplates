@@ -1,0 +1,15 @@
+﻿.unl {
+	.adm-hidden {
+		display: none !important;
+		
+		&-sm-only {
+			@include mixins.mq(sm, max, width) {
+				display: none !important;
+			}
+		}
+
+		&-if-empty:empty {
+			display: none !important;
+		}
+	}
+}

@@ -1,0 +1,19 @@
+// Styles for the slider component when multiple videos are displayed in a row on mobile.
+.unl {
+    .adm-video-slider {
+        &-at-sm {
+            width: 100%;
+            
+            @include mixins.mq(md, min, width) {
+                display: flex;
+                flex-flow: row nowrap;
+                @include gap-6;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+                height: auto;
+                //background-color: pink;
+            }
+        }
+    }
+}

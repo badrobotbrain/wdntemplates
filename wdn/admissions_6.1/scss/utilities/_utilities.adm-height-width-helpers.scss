@@ -1,0 +1,166 @@
+﻿// WIDTH HELPERS
+.unl {
+	.adm-w-100-sm-only {
+
+		@include mixins.mq(sm, max, width) {
+			width: 100%;
+		}
+	}
+
+	.adm-w-auto {
+		width: auto !important;
+	}
+
+	.adm-w-max-content {
+		width: max-content;
+	}
+
+	.adm-w-min-content {
+		width: min-content;
+	}
+
+	.dcf-w-max-xs {
+		&-at-lg {
+			@include mixins.mq(lg, min, width) {
+				max-width: 17.76rem !important;
+			}
+		}
+	}
+
+	.adm-w-max-sm {
+		&-md-up {
+			@include mixins.mq(md, min, width) {
+				max-width: 23.68rem !important;
+			}
+		}
+
+		&-lg-up {
+			@include mixins.mq(lg, min, width) {
+				max-width: 23.68rem !important;
+			}
+		}
+	}
+
+	.adm-w-max-md {
+		&-at-md {
+			@include mixins.mq(md, min, width) {
+				max-width: 31.57rem !important;
+			}
+		}
+	}
+
+	.adm-w-max-lg {
+		&-at-md-only {
+			@media (min-width: 56.12em) and (max-width: 74.83em) {
+				max-width: 42.09rem;
+			}
+		}
+	}
+
+	.adm-w-max-xxl {
+		max-width: 75.85rem !important;
+
+		&-at-lg {
+			@include mixins.mq(lg, min, width) {
+				max-width: 75.85rem !important;
+			}
+		}
+	}
+
+	.adm-w-max-3xl {
+		&-at-xl {
+			@include mixins.mq(xl, min, width) {
+				max-width: var(--ms32);
+			}
+		}
+	}
+
+	.adm-w-max-video-vert {
+		max-width: calc(100% - 11.2vw);
+		width: 100%;
+		height: auto;
+		max-height: 90vh;
+		
+		@include mixins.mq(sm, min, width) {
+			max-width: 24rem;
+		}
+	}
+
+	// Admissions specific classes.
+	.adm-w-max-1440 {
+		max-width: 1440px;
+	}
+
+	.adm-w-max-1920 {
+		max-width: 1920px;
+	}
+
+
+	// WIDTH HELPERS
+	.adm-w-100-sm-only {
+
+		@include mixins.mq(sm, max, width) {
+			width: 100%;
+		}
+	}
+
+	.adm-w-100-xs-only {
+
+		@include mixins.mq(sm, min, width) {
+			width: 100%;
+		}
+	}
+
+	.adm-w-auto {
+		width: auto !important;
+		
+		&-md {
+			@include mixins.mq(md, min, width) {
+				width: auto !important;
+			}
+		}
+	}
+
+
+	// Additional Height Classes because DCF doesn't have enough practical ones
+	.adm-h {
+
+		//Min-Heights
+		&-min-50vh {
+			min-height: 50vh;
+		}
+
+		&-min-66vh {
+			min-height: 66vh;
+		}
+
+		&-min-75vh {
+			min-height: 75vh;
+		}
+
+		&-min-88vh {
+			min-height: 88vh;
+		}
+
+		//Max-Heights
+		&-max-50vh {
+			max-height: 50vh !important;
+		}
+
+		&-max-66vh {
+			max-height: 66vh in !important;
+		}
+
+		&-max-75vh {
+			max-height: 75vh !important;
+		}
+
+		&-max-88vh {
+			max-height: 88vh !important;
+		}
+
+		&-min-100 {
+			min-height: 100% !important;
+		}
+	}
+}

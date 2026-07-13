@@ -192,6 +192,7 @@ export default ({ mode }) => {
                     'deprecated-5x' : 'wdn/templates_6.1/scss/deprecated-5x.scss',
                     'main'          : 'wdn/templates_6.1/scss/main.scss',
                     'print'         : 'wdn/templates_6.1/scss/print.scss',
+                    'adm-common'    : 'wdn/admissions_6.1/scss/adm-common.scss',
                 },
 
                 // We are building for ES modules
@@ -228,15 +229,31 @@ export default ({ mode }) => {
                             return 'wdn/templates_6.1/assets/fonts/[name][extname]';
                         }
                         if (/css/i.test(extType) || /scss/i.test(extType)) {
-                            if (assetInfo.originalFileNames.length > 0) {
-                                // This will extract the directory the file is in
-                                // If it finds a file it will include it in the returned built file path
-                                const folderRegex = /wdn\/templates_6\.1\/scss\/([^/]+)\/[^/]+\.scss/i;
-                                const path = folderRegex.exec(assetInfo.originalFileNames[0]);
-                                if (path !== null && path.length === 2) {
-                                    return `wdn/templates_6.1/css/${path[1]}/[name].css`;
+                            const sourcePath = (assetInfo.originalFileNames?.[0] ?? '').replace(/\\/g, '/');
+
+                            // Preserve the admissions SCSS folder structure under the admissions CSS output.
+                            if (sourcePath.includes('/wdn/admissions_6.1/scss/')) {
+                                const admissionsRegex = /wdn\/admissions_6\.1\/scss(?:\/([^/]+))?\/[^/]+\.scss/i;
+                                const admissionsPath = admissionsRegex.exec(sourcePath);
+                                if (admissionsPath?.[1]) {
+                                    return `wdn/admissions_6.1/css/${admissionsPath[1]}/[name].css`;
+                                }
+                                return 'wdn/admissions_6.1/css/[name].css';
+                            }
+
+                            // Preserve the templates SCSS folder structure under the templates CSS output.
+                            if (sourcePath.includes('/wdn/templates_6.1/scss/')) {
+                                const templatesRegex = /wdn\/templates_6\.1\/scss\/([^/]+)\/[^/]+\.scss/i;
+                                const templatesPath = templatesRegex.exec(sourcePath);
+                                if (templatesPath?.[1]) {
+                                    return `wdn/templates_6.1/css/${templatesPath[1]}/[name].css`;
                                 }
                             }
+
+                            if (assetInfo.names[0]?.includes('adm-common')) {
+                                return 'wdn/admissions_6.1/css/[name].css';
+                            }
+
                             return 'wdn/templates_6.1/css/[name].css';
                         }
                         if (/js/i.test(extType)) {

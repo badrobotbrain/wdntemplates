@@ -1,0 +1,72 @@
+
+// We're using this on old multi-event landing pages. They can probably be removed
+// A couple things to note are that this card's copy is hidden at XS so the element looks like a button on mobile.
+.adm-card-link {
+    position: relative;
+    background-color: var(--bg-card);
+    border-radius: 5px;
+    cursor: pointer;
+    @include mixins.p-4;
+    transition: all 300ms ease-in-out;
+
+    @include mixins.mq(sm, min, width) {
+        align-items: start;
+    }
+
+    @include mixins.mq(md, min, width) {
+        grid-template-columns: 4.21em auto;
+    }
+
+
+    .adm-card {
+        &-content {
+            
+        }
+        //These headings need their own sizing because they get wonky at different viewport widths
+        &-heading {
+            @include mixins.mb-0;
+            @include mixins.mixins.txt-h5;
+            @include lh-3;
+
+
+            @include mixins.mq(425px, min, width) {
+                @include mixins.mixins.txt-h4;
+            }
+
+            @include mixins.mq(1024px, min, width) {
+                @include mixins.mixins.txt-h6;
+            }
+
+            @include mixins.mq(lg, min, width) {
+                @include mixins.mixins.txt-h5;
+            }
+
+            a:visited {
+                color: var(--link) !important;
+            }
+        }
+        // The copy is hidden on mobile ot make the card look like a button
+        &-copy {
+            @include mixins.mixins.txt-sm;
+
+            > *:last-child {
+                @include mixins.mb-0;
+            }
+        }
+    }
+
+    &:hover,
+    &:focus,
+    &:focus-within {
+        
+        .adm-card {
+            &-heading {
+                a,
+                a:visited,
+                a:hover {
+                    color: var(--active) !important;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,21 @@
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
+.unl {
+    ol {
+        // This was used to make the ordered list with big numbers. 
+        &.adm-ol-h3 {
+            padding-left: 2.25em;
+
+            ::marker {
+                @include mixins.mixins.txt-h3;
+                font-weight: bold;
+                color: var(--heading);
+            }
+
+            li:not(:last-child) {
+                @include mixins.mixins.mb-6;
+            }
+        }
+    }
+}

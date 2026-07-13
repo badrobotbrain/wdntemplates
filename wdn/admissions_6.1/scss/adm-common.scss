@@ -1,0 +1,32 @@
+///////
+// ADMISSIONS COMMON STYLES
+///////
+
+
+// Variables
+// (this will set up the variables for future use, things will break without this)
+@use "../../templates_6.1/scss/variables/" as *;
+
+// Mixins
+// (this will set up the mixins for future use, things will break without this)
+@use "../../templates_6.1/scss/mixins/" as *;
+
+// Functions
+// (this will set up the functions for future use, things will break without this)
+@use "../../templates_6.1/scss/functions/" as *;
+
+
+// Generic
+//@use "./admissions/generic/" as *;
+
+// Elements
+@use "./elements/" as *;
+
+// Objects
+//@use "./admissions/objects/" as *;
+
+// Components
+//@use "./admissions/components/" as *;
+
+// Utilities
+//@use "./admissions/utilities/" as *;

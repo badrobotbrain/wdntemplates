@@ -1,0 +1,234 @@
+// I don't think this is used anymore, but I want to keep it.
+
+.unl {
+    .adm-cta-closer {
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+        justify-content: start;
+        padding: var(--ms07) 5.62vw;
+
+        .adm-cta-closer-wrapper {
+            display: flex;
+            flex-flow: column;
+            row-gap: var(--ms04);
+
+            @include mixins.mq(lg, min, width) {
+                flex-flow: row nowrap;
+                column-gap: var(--ms06);
+                align-items: center;
+            }
+
+        }
+
+        .adm-cta-header {
+            text-align: center;
+
+            @include mixins.mq(lg, min, width) {
+                text-align: start;
+            }
+
+            >*:last-child {
+                margin-bottom: 0;
+            }
+        }
+
+        .adm-cta-body {
+            text-align: center;
+
+            @include mixins.mq(lg, min, width) {
+                text-align: start;
+            }
+        }
+
+        .adm-cta-actions {
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: center;
+            gap: var(--ms04);
+
+            @include mixins.mq(lg, min, width) {
+                justify-content: flex-start;
+            }
+        }
+    }
+
+    .adm-cta-corn-vector-bg {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+        grid-template-areas: "cta";
+        position: relative;
+        overflow: hidden;
+        align-items: center;
+        justify-content: center;
+
+        .adm-cta-wrapper {
+            grid-area: cta;
+            z-index: 2;
+            padding: var(--ms07) 5.62vw;
+            margin: 0 auto;
+            display: flex;
+            flex-flow: column;
+            justify-content: center;
+            row-gap: var(--ms03);
+
+
+            @include mixins.mq(lg, min, width) {
+                flex-flow: row nowrap;
+                column-gap: var(--ms08);
+                align-items: start;
+            }
+
+            .adm-cta-header {
+                text-align: center;
+
+                @include mixins.mq(lg, min, width) {
+                    text-align: start;
+                }
+
+                >*:last-child {
+                    margin-bottom: 0;
+                }
+            }
+
+            .adm-cta-body {
+                text-align: center;
+
+                @include mixins.mq(lg, min, width) {
+                    text-align: start;
+                }
+            }
+
+            .adm-cta-actions {
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                gap: var(--ms04);
+
+                @include mixins.mq(lg, min, width) {
+                    justify-content: flex-start;
+                }
+            }
+        }
+
+        .adm-cta-background-vector {
+            grid-area: cta;
+            z-index: 1;
+            overflow: hidden;
+            width: 100%;
+            height: 100%;
+
+            >svg {
+                position: absolute;
+                bottom: 0;
+                right: 0;
+                height: auto;
+                max-height: 110%;
+                max-width: var(--ms28);
+
+                // @include mixins.mq(lg, min, width) {
+                //     left: 0;
+                //     transform: scaleX(-1);                 
+                // }
+            }
+        }
+
+        &.unl-bg-scarlet {
+            .adm-cta-background-vector {
+                color: #9d0000;
+                opacity: 0.6;
+            }
+        }
+    }
+
+    // Used on the Admitted Student page 
+    .adm-hero-corn-vector-bg {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+        grid-template-areas: "hero";
+        position: relative;
+        overflow: hidden;
+        align-items: center;
+        justify-content: center;
+
+        .adm-hero-wrapper {
+            grid-area: hero;
+            z-index: 2;
+            margin: 0 auto;
+            display: flex;
+            flex-flow: column;
+            justify-content: center;
+            row-gap: var(--ms02);
+
+            @include mixins.mq(lg, min, width) {
+                flex-flow: row nowrap;
+                column-gap: var(--ms10);
+                align-items: center;
+            }
+
+            .adm-hero-header {
+                text-align: center;
+
+                @include mixins.mq(lg, min, width) {
+                    text-align: start;
+                }
+
+                >*:last-child {
+                    margin-bottom: 0;
+                }
+            }
+
+            .adm-hero-body {
+                text-align: center;
+
+                @include mixins.mq(lg, min, width) {
+                    text-align: start;
+                }
+            }
+
+            .adm-hero-actions {
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                gap: var(--ms04);
+
+                @include mixins.mq(lg, min, width) {
+                    justify-content: flex-start;
+                }
+            }
+        }
+
+        .adm-hero-background-vector {
+            grid-area: hero;
+            z-index: 1;
+            overflow: hidden;
+            width: 100%;
+            height: 100%;
+
+            >svg {
+                position: absolute;
+                bottom: 0;
+                right: 0;
+                height: auto;
+                max-height: 110%;
+                max-width: var(--ms28);
+
+                @include mixins.mq(lg, min, width) {
+                    max-width: 88vw;
+                }
+
+            }
+        }
+
+        &.unl-bg-scarlet {
+            .adm-hero-background-vector {
+                color: #9d0000;
+                opacity: 0.6;
+            }
+        }
+
+    }
+
+}

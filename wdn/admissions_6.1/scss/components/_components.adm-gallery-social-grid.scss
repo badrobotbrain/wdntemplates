@@ -1,0 +1,73 @@
+// This is the social media grid on the homepage.
+.unl {
+    .adm-social-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(5, 1fr);
+        
+        @include mixins.mq(lg, min, width) {
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+        }
+
+        .adm-social-grid-item {
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: 1fr;
+            grid-template-areas: "grid-item";
+            aspect-ratio: 1 / 1;
+            overflow: hidden;
+            position: relative;
+
+            @include mixins.mq(md, min, width) {
+                aspect-ratio: 4 / 3;
+            }
+
+            @media screen and (min-width: 133.03rem) {
+                aspect-ratio: 16 / 9;
+            }
+            
+            .adm-social-grid-image {
+                grid-area: grid-item;
+                object-fit: cover;
+                overflow: hidden;
+                width: 100%;
+                height: auto;
+                transition: transform .36s ease-in;
+                z-index: 1;
+            }
+            
+            .adm-social-grid-caption {
+                margin-bottom: var(--ms00);
+                margin-left: var(--ms00);
+                width: max-content;
+                z-index: 2;
+            }
+            
+            &:hover {
+                .adm-social-grid-image {
+                    transform: scale(1.05);
+                }
+            }   
+        }
+        
+        .adm-social-grid-callout {
+            grid-area: 3 / 1 / 3 / 3;
+            padding: var(--ms02) 5.6186556843vw;
+            display: flex;
+            flex-flow: column nowrap;
+            justify-content: center;
+            align-items: center;
+            
+            @include mixins.mq(lg, min, width) {
+                aspect-ratio: 4 / 3;
+                grid-area: 2 / 2 / 3 / 3; 
+                padding: var(--ms04) var(--ms04);
+            }
+
+            @media screen and (min-width: 133.03rem) {
+                aspect-ratio: 16 / 9;
+            }
+        }
+    }
+}

@@ -1,0 +1,19 @@
+﻿// ToDo: This can be removed
+
+.adm-card {
+	&.adm-card-ghost {
+		//display: flex;
+		//flex-flow: column-reverse nowrap;
+		// row-gap: 1.77em; we can't have nice things because of safari :( MB
+		//align-items: center;
+		//justify-content: flex-end;
+		background-color: transparent;
+		border-radius: 0;
+		box-shadow: none;
+		//text-align: center;
+
+		//.adm-card-image {
+			//@include mixins.mb-6;
+		//}
+	}
+}

@@ -1,0 +1,161 @@
+// Used on search landing pages
+
+.adm-layout-hero-split-media-intro {
+    &.unl-bg-darkest-gray, 
+    &.unl-bg-scarlet {
+        p, h1, h2, h3, h4, h5, h6, li {
+            color: #fefdfa;
+        }
+    }
+
+    .adm-split-media-intro {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas: "intro-title" "intro-media" "intro-text";
+        @include col-gap-9;
+        @include row-gap-6;
+        
+        @include mixins.pt-6;
+        @include mixins.pb-8;
+        
+        @include mixins.mq(sm, min, width) {
+            @include row-gap-8;
+        }
+        
+        @include mixins.mq(md, min, width) {
+            grid-template-columns: 6fr 4fr;
+            grid-template-areas: "intro-title intro-title" "intro-text intro-media";
+            @include mixins.pt-8;
+            @include mixins.pb-10;
+        }
+        
+        @include mixins.mq(xl, min, width) {
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-areas: "intro-title intro-media" "intro-text intro-media";
+            @include mixins.pt-8;
+            @include mixins.pb-10;
+        }
+
+        .adm-intro-title-block {
+            grid-area: intro-title;
+            display: flex;
+            align-items: end;
+            justify-content: start;
+
+            *:last-child {
+                margin-bottom: 0;
+            }
+
+            .adm-hero-heading {
+                span { //Style to hide subhead when there isn't one
+                    &:empty {
+                        display: none !important;
+                    }
+                }
+            }
+        }
+
+        .adm-intro-text-block {
+            grid-area: intro-text;
+
+            *:last-child {
+                margin-bottom: 0;
+            }
+
+            p {
+                text-wrap: balance;
+            }
+        }
+
+        .adm-intro-media-block {
+            grid-area: intro-media;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+    }
+
+    
+    &.portrait-media {
+        .adm-split-media-intro {
+            @include row-gap-5;
+            
+            // Alt grid layout for portrait media headings on LG
+            @include mixins.mq(lg, min, width) {
+                grid-template-columns: 6fr 4fr;
+                grid-template-areas: "intro-title intro-media" "intro-text intro-media";
+                @include mixins.pt-8;
+                @include mixins.pb-10;
+            }
+    
+            .adm-intro-media-block {
+                *:first-child {
+                    max-width: 20rem;
+                }
+            }
+        }
+    }
+
+    &.landscape-media {
+        .adm-split-media-intro {
+            @include row-gap-5;
+    
+            @include mixins.mq(md, min, width) {
+                grid-template-columns: 1fr 1fr;
+            }
+    
+            .adm-intro-title-block {
+                @include mixins.mq(md, min, width) {
+                    flex-flow: column;
+                    align-items: flex-start;
+                    justify-content: flex-end;
+                }
+            }
+    
+            .adm-intro-media-block {
+                flex-flow: column;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+    }
+
+    &.no-media {
+        //@include mixins.pb-4;
+
+        .adm-split-media-intro {
+            grid-template-areas: "intro-title" "intro-text";
+            @include row-gap-5;
+    
+            @include mixins.mq(md, min, width) {
+                grid-template-areas: "intro-title" "intro-text";
+                grid-template-columns: 1fr;
+                column-gap: 0;
+                @include mixins.pt-10;
+                @include mixins.pb-9;
+            }
+    
+            .adm-intro-title-block {
+                @include mixins.mq(md, min, width) {
+                    max-width: 56.1231852141rem;
+                    justify-content: center;
+                    text-align: center;
+                }
+            }
+    
+            .adm-intro-text-block {
+                > * {
+                    @include mixins.mq(md, min, width) {
+                        max-width: 56.12rem;
+                        text-align: center;
+                    }   
+                }
+            }
+    
+            .adm-intro-media-block {
+                display: none;
+            }
+        }
+    }
+}

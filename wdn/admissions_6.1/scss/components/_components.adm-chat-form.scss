@@ -1,0 +1,170 @@
+/*CHAT FORM*/
+// ToDo: This should be rewritten so it works well with WDN styles -- Matt Bryant
+#chat-form {
+	background-color: transparent;
+	border-radius: 3px;
+	bottom: 0;
+	box-shadow: 0 5px 10px 0 rgba(10, 10, 10, 0.25);
+	color: #000;
+	font-size: 13px;
+	right: 2.5%;
+	max-height: 450px;
+	position: fixed;
+	width: 214px;
+	z-index: 300;
+}
+
+	#chat-form:hover {
+		box-shadow: 0 5px 10px 0 rgba(10, 10, 10, 0.15);
+	}
+
+
+	#chat-form .form-header {
+		background: rgb(19, 124, 189) none repeat scroll 0 0;
+		border-bottom: 1px solid #bbb;
+		box-shadow: 0 0 6px rgba(10, 10, 10, 0.15), 0 1px 0 rgba(255, 255, 255, 0.2) inset;
+		border-top-left-radius: 5px;
+		border-top-right-radius: 5px;
+		color: #fff;
+		height: 2rem;
+		outline: medium none;
+		padding: 4px 5px 0;
+		text-shadow: 1px 1px 0 #3a77b3;
+		-moz-transition: all 0.12s ease-in-out 0s;
+		-o-transition: all 0.12s ease-in-out 0s;
+		-webkit-transition: all 0.12s ease-in-out 0s;
+		transition: all 0.12s ease-in-out 0s;
+		width: 214px;
+	}
+
+	#chat-form .chat-activate {
+		background-color: transparent;
+		border: medium none;
+		color: #fff;
+		display: block;
+		font-family: Oswald,Helvetica,"Trebuchet MS",sans-serif;
+		font-size: 14px;
+		padding: 3px;
+		position: relative;
+		text-align: left;
+		text-transform: none;
+		width: 100%;
+	}
+
+		#chat-form .chat-activate span::before {
+			color: inherit;
+			font-size: 1em;
+			left: auto;
+			margin-right: 4px;
+			position: relative;
+			top: auto;
+		}
+
+		#chat-form .chat-activate span.wdn-icon-comment {
+			padding: 0;
+		}
+
+	/*#chat-form .alert {
+        border: 1px solid transparent;
+        border-radius: 4px;
+        padding: 9px;
+        line-height: 1.0em;
+    }*/
+
+	#chat-form .chat-alert {
+		background-color: #fcf8e3;
+		border: 1px solid #8a6d3b;
+		color: #8a6d3b;
+		font-size: 12px;
+		margin-bottom: 6px !important;
+		opacity: 0.8;
+		padding: 4px 12px;
+	}
+
+	#chat-form .glyphicon {
+		display: inline-block;
+		font-family: "Glyphicons Halflings";
+		font-style: normal;
+		font-weight: 400;
+		line-height: 1;
+		position: relative;
+		top: 1px;
+	}
+
+	#chat-form .glyphicon-warning-sign::before {
+		content: "";
+		font-size: 1.2em;
+		line-height: 1.2em;
+		vertical-align: text-top;
+	}
+
+
+
+#tchat_email_wrapper .chat-alert {
+	display: none;
+	transition: opacity .2s ease-in-out;
+	opacity: 0;
+}
+
+#tchat_email_wrapper.tchat-probably-invalid .chat-alert {
+	display: block;
+	opacity: .8;
+}
+
+/*form body*/
+#chat-form .form-body {
+	background-color: #f9f9f9;
+	padding: 8px 16px;
+}
+
+	#chat-form .form-body select{
+		font-size: 13px;
+	}
+	#chat-form .form-body fieldset {
+		margin: 0;
+		padding: 0;
+		border: none;
+	}
+
+		// #chat-form .form-body fieldset legend {
+		// }
+
+	#chat-form .form-body input {
+		padding: 6px;
+		margin-bottom: 8px;
+	}
+
+	#chat-form .form-body select {
+		padding: 6px;
+		margin-bottom: 8px;
+	}
+
+#chat-form .chat-submit {
+	display: inline-block;
+	margin: 0.25rem 0;
+	padding: 0.75em 1.25em;
+	white-space: normal;
+	width: 100%;
+}
+
+
+/*chat visibility toggles - add adm-chat-live to body*/
+#visitorChat {
+	display: block;
+}
+
+#chat-form {
+	display: none;
+}
+
+.adm-chat-live #visitorChat {
+	display: none;
+}
+
+.adm-chat-live #chat-form {
+	display: block;
+}
+
+#chat-form button.chat-activate span.wdn-icon-comment::before{
+	top:0; /*wdn override*/
+}

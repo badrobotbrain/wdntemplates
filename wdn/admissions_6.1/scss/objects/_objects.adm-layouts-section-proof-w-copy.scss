@@ -1,0 +1,315 @@
+//Proof point content blocks designed for the homepage in Summer 2025
+
+.unl {
+    .adm-section-single-proof-w-copy {
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+        justify-content: start;
+        
+        @include mixins.mq(md, min, width) {
+            padding-left: 5.62vw;
+            padding-right: 0;
+        }
+ 
+        @include mixins.mq(lg, min, width) {
+            padding-right: 5.62vw;
+            padding-left: 5.62vw;
+        }
+
+           .adm-section-wrapper {
+                display: grid;
+                width: 100%;
+                position: relative;
+
+                
+            @include mixins.mq(md, max, width) {
+                grid-template-areas: "section-media" "section-copy" "section-proof";
+                row-gap: var(--ms04);    
+            }
+            
+            @include mixins.mq(md, min, width) {
+                grid-template-columns: repeat(12, 1fr);
+                grid-template-rows: auto var(--ms06);
+            }
+        }
+
+        .adm-section-media {
+            z-index: 1;
+            display: flex;
+            flex-flow: column-reverse;
+
+            @include mixins.mq(md, max, width) {
+                grid-area: section-media;
+            }
+
+            @include mixins.mq(md, min, width) {
+                grid-column: 8 / span 5;
+                grid-row: 1;
+            }
+
+            > * {
+                width: 100%;
+                height: auto;
+            }
+        }
+        
+        .adm-section-copy {
+            z-index: 1;
+
+            @include mixins.mq(md, max, width) {
+                grid-area: section-copy;
+                padding-left: 5.62vw;
+                padding-right: 5.62vw;
+            }
+
+            @include mixins.mq(md, min, width) {
+                grid-column: 1 / span 6;
+                grid-row: 1;
+                padding-right: var(--ms06);
+                display: flex;
+                flex-flow: column;
+                align-items: start;
+                justify-content: center;
+            }
+
+            > *:last-child {
+                margin-bottom: 0;
+            }
+        }
+
+        .adm-section-proof {
+            z-index: 2;
+
+            @include mixins.mq(md, max, width) {
+                grid-area: section-proof;
+            }
+
+            @include mixins.mq(md, min, width) {
+                grid-column: 7 / span 4;
+                grid-row: 1 / span 2;
+                display: flex;
+                flex-flow: column-reverse;
+            }
+
+            @include mixins.mq(lg, min, width) {
+                grid-column: 7 / span 3;
+            }
+
+            &.adm-section-proof-wide {
+                @include mixins.mq(md, min, width) {
+                    grid-column: 7 / span 4;
+                }
+            }
+        }
+
+        &-reverse {
+            
+        @include mixins.mq(md, min, width) {
+            padding-right: 5.62vw;
+            padding-left: 0;
+        }
+ 
+        @include mixins.mq(lg, min, width) {
+            padding-right: 5.62vw;
+            padding-left: 5.62vw;
+        }
+
+            .adm-section-copy {
+                @include mixins.mq(md, min, width) {
+                    grid-column: 7 / span 6;
+                    padding-right: 0;
+                    padding-left: var(--ms06);
+                }
+            }
+
+            .adm-section-media {
+                @include mixins.mq(md, min, width) {
+                    grid-column: 1 / span 5;
+                }
+            }
+
+            .adm-section-proof {
+                @include mixins.mq(md, min, width) {
+                    grid-column: 3 / span 4;
+                }
+                
+                @include mixins.mq(lg, min, width) {
+                    grid-column: 4 / span 3;
+                }
+
+                &.adm-section-proof-wide {
+                    @include mixins.mq(md, min, width) {
+                        grid-column: 3 / span 4;
+                    }
+                }
+            }
+        }
+    }
+
+    .adm-section-proof-group-w-copy {
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+        justify-content: start;
+
+        @include mixins.mq(md, min, width) {
+            padding-left: 5.62vw;
+            padding-right: 5.62vw;
+        }
+
+        .adm-section-wrapper {
+            display: grid;
+            width: 100%;
+            position: relative;
+            row-gap: var(--ms08);  
+
+            @include mixins.mq(md, max, width) {
+                grid-template-areas: "section-media" "section-copy" "section-proof";
+            }
+            
+            @include mixins.mq(md, min, width) {
+                grid-template-areas: "section-copy section-media" "section-proof section-media";
+                grid-template-columns: 7fr 5fr;
+                grid-template-rows: repeat(2, auto);
+                column-gap: 3.160493824vw;
+            }
+
+            @include mixins.mq(lg, min, width) {
+                grid-template-columns: 8fr 4fr;
+            }
+        }
+
+        .adm-section-media {
+            grid-area: section-media;
+            z-index: 1;
+            display: flex;
+            flex-flow: column;
+            align-items: center;
+            justify-content: center;
+
+            > * {
+                width: 100%;
+                height: auto;
+            }
+        }
+
+        .adm-section-copy {
+            z-index: 1;
+            grid-area: section-copy;
+
+            @include mixins.mq(md, max, width) {
+                padding-left: 5.62vw;
+                padding-right: 5.62vw;
+            }
+
+            @include mixins.mq(md, min, width) {
+                display: flex;
+                flex-flow: column;
+                align-items: start;
+                justify-content: center;
+            }
+
+            > *:last-child {
+                margin-bottom: 0;
+            }
+        }
+
+        .adm-section-proof {
+            z-index: 2;
+            grid-area: section-proof;
+
+            @include mixins.mq(md, max, width) {
+            }
+
+            @include mixins.mq(md, min, width) {
+                display: flex;
+                flex-flow: column;
+            }
+        }
+
+        &-reverse {
+            .adm-section-wrapper {
+                @include mixins.mq(md, min, width) {
+                    grid-template-areas: "section-media section-copy" "section-media section-proof";
+                    grid-template-columns: 5fr 7fr;
+                }
+
+                @include mixins.mq(lg, min, width) {
+                    grid-template-columns: 4fr 8fr;
+                }
+            }
+        }
+    }
+
+    .adm-section-proof-group-card-style {
+        display: flex;
+        flex-flow: column;
+        align-items: center;
+        justify-content: start;
+
+        .adm-section-wrapper {
+            display: grid;
+            width: 100%;
+            position: relative;
+            overflow: hidden;
+            
+            @include mixins.mq(md, max, width) {
+                grid-template-areas: "section-media" "section-copy" "section-proof";
+                row-gap: var(--ms04);
+
+            }
+    
+            @include mixins.mq(md, min, width) {
+                grid-template-areas: "section-media section-copy section-copy" "section-proof section-proof section-proof";
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(2, auto);
+            }
+
+            @include mixins.mq(lg, min, width) {
+                grid-template-areas: "section-media section-copy section-copy" "section-media section-proof section-proof";
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(2, auto);
+            }
+        }
+
+        .adm-section-media {
+            grid-area: section-media;
+            display: grid;
+            grid-template-areas: "media-wrapper";
+            overflow: hidden;
+
+            @include mixins.mq(md, max, width) {
+                aspect-ratio: 16 / 9;
+            }
+
+            img {
+                grid-area: media-wrapper; 
+                display: block;
+                object-fit: cover;
+                width: unset;
+                height: unset;
+                min-height: 100%;
+                min-width: 100%;
+            }
+
+        }
+
+        .adm-section-copy {
+            grid-area: section-copy;
+            padding-left: var(--ms04);
+            padding-right: var(--ms04);
+
+            @include mixins.mq(md, min, width) {
+                padding-top: var(--ms06);
+                padding-bottom: var(--ms06);
+            }
+        }
+
+        .adm-section-proof {
+            grid-area: section-proof;
+        }
+    }
+}
+
+

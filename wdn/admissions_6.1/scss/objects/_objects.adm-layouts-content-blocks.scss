@@ -1,0 +1,16 @@
+﻿// Generic reusable layout patterns consistent with common Admissions design themes.
+// ToDo: this can be removed. It's no longer used.
+.unl {
+	.adm-layout {
+	
+		&-xl-on-lg {
+			//Great when you want to limit the width of a container on desktop but let it go full-width on tablet and mobile
+			@include mixins.mq(lg, min, width) {
+				max-width: 56.12rem; // This is equivelant to DCF class .dcf-w-max-xl
+				margin-left: auto;
+				margin-right: auto;
+			}
+		}
+	}
+}
+

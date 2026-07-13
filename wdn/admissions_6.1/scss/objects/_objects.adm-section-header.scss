@@ -1,0 +1,76 @@
+.adm-section-header {
+    display: flex;
+    flex-flow: column nowrap;
+    @include mixins.pt-10;
+    @include mixins.pb-9;
+    
+    @include mixins.mq(lg, min, width){
+        @include mixins.pb-10;
+    }
+
+    > * {
+        max-width: 96ch;
+    }
+
+    > *:last-child {
+        margin-bottom: 0;
+    }
+
+    &-centered {
+        text-align: center;
+        align-items: center;
+    }
+
+    // ToDo: This should be moved to its own type style since it's mostly used without the section header style
+    &-headline {
+        @include mixins.mixins.txt-xl;
+        margin-top: -0.5rem !important; // ToDo: Replace this with leading-trim whenever that is worked out by the browsers    
+
+        @include mixins.mq(sm, min, width) {
+            @include mixins.mixins.txt-2xl; 
+        }
+    }
+
+    &-headline-md-up {
+        margin-top: -0.5rem !important; // ToDo: Replace this with leading-trim whenever that is worked out by the browsers    
+
+        @include mixins.mq(sm, min, width) {
+            @include mixins.mixins.txt-2xl; 
+        }
+    }
+}
+
+// Modifications when the section header sits in a section hero
+.adm-section-hero {
+
+    > .adm-section-header {
+        @include mixins.pt-6;
+        position: absolute;
+        z-index: 2;
+
+        &-bottom-full {
+            left: 0;
+            right: 0;
+            bottom: 0;
+        }
+
+        &-center {
+            left: 0;
+            right: 0;
+            top: 0;
+            bottom: 0;
+            display: flex;
+            flex-flow: column nowrap;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            @include mixins.pt-6;
+            @include mixins.pb-6;
+        }
+
+        &-bg-scarlet {
+            background-color: rgba($brand-alpha, 0.75);
+            color: $brand-beta;
+        }
+    }
+}

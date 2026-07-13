@@ -1,0 +1,16 @@
+// Uses on the video component
+
+.unl {
+    .dcf-btn {
+        &.adm-btn-video-play {
+            font-size: .63em;
+            border: 1px solid currentColor;
+            //box-shadow: 0px 1px 3px rgba($darkest-gray, 0.1);
+    
+            &:hover,
+            &:focus {
+                //box-shadow: 0px 1px 3px rgba($darkest-gray, 0.3);
+            }
+        }
+    }
+}

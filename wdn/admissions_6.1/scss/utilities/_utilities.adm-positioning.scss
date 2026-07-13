@@ -1,0 +1,46 @@
+﻿//Admissions flavor of repositioning background patterns behind images.
+// Used on photo blocks to offset the background element (halftone pattern or solid block)
+.unl {
+	.adm-bg-block-lt {
+		@include mixins.mq(sm, max, width) {
+			transform: translate(-1em, -1em);
+		}
+
+		transform: translate(-1.78em, -1.78em);
+	}
+
+	.adm-bg-block-lb {
+		@include mixins.mq(sm, max, width) {
+			transform: translate(-1em, 1em);
+		}
+
+		transform: translate(-1.78em, 1.78em);
+	}
+
+	.adm-bg-block-rt {
+		@include mixins.mq(sm, max, width) {
+			transform: translate(1em, -1em);
+		}
+
+		transform: translate(1.78em, -1.78em);
+	}
+
+	.adm-bg-block-rb {
+		@include mixins.mq(sm, max, width) {
+			transform: translate(1em, 1em);
+		}
+
+		transform: translate(1.78em, 1.78em);
+	}
+
+	.adm-z-neg1 {
+		z-index: -1;
+	}
+
+	.adm-sticky-at-md {
+		@include mixins.mq(md, min, width) {
+			position: sticky;
+			top: 20px;
+		}
+	}
+}

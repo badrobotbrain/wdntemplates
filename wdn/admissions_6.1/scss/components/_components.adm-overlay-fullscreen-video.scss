@@ -1,0 +1,49 @@
+// ToDo: Can be removed. We use DCF modals instead now.
+// This is the generated container for the full-screen video overlay that we have on a few pages like home.
+
+/*--- video overlay ---*/
+.video-overlay {
+    position: fixed;
+    display: block;
+    height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    transition: opacity 300ms ease-in-out;
+    z-index: 100000;
+    background-color: var(--bg-overlay-dark,rgba(0,0,0,.94)) !important;
+
+    @media (orientation: portrait) {
+        @include mixins.pt-10;
+        @include mixins.pb-10;
+    }
+
+    .show-video & {
+        opacity: 1;
+    }
+
+    .responsiveVideoWrapper {
+        position: relative;
+        padding-bottom: 56.25%; /* 16:9 */
+        height: 0;
+
+        iframe,
+        object,
+        embed {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    .close-vid {
+        position: absolute;
+        right: 1rem;
+        top: 1rem;
+        z-index: 100001;
+        transition: color .2s ease-in-out;
+    }
+}

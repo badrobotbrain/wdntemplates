@@ -1,0 +1,363 @@
+// Used on the ASD Schedule picker
+//Schedule Block Columns
+$col-1t: 25%;
+$col-1d: 20%;
+$col-2: auto;
+
+:root {
+    --adm-schedule-picker-col-2: auto;
+}
+
+@media (min-width: 56.12em) { // Medium Viewport
+    :root {
+        --adm-schedule-timeblk-col-1: 25%;
+        --adm-schedule-sessblk-loc: 50%;
+    }
+}
+
+@media (min-width: 99.78em) { //X-Large Viewport
+    :root {
+        --adm-schedule-timeblk-col-1: 20%;
+        --adm-schedule-sessblk-loc: 55%;
+    }
+}
+
+//Session Block Columns
+
+.adm-schedule-picker {
+    //Schedule Filters
+    .adm-schedule-track-control-wrapper {
+        display: flex;
+        flex-flow: row wrap;
+        column-gap: var(--ms02);
+        row-gap: var(--ms-2);
+        align-items: baseline;
+
+        legend {
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+    }
+
+    //Schedule Header
+    .adm-schedule-head {
+        display: grid;
+        padding: var(--ms01);
+        line-height: 1;
+        grid-template-columns: 1fr;
+
+        @include mixins.mq(md, min, width) {
+            grid-template-columns: var(--adm-schedule-timeblk-col-1) auto;
+            column-gap: var(--ms00);
+            row-gap: var(--ms00);
+        }
+        
+        .adm-schedule-head-col1,
+        .adm-schedule-head-col2 {
+            @include mixins.mq(md, max, width) {
+                display: none;
+            }
+        }
+        
+        .adm-schedule-head-mobile {
+            @include mixins.mq(md, min, width) {
+                display: none;
+            }
+        }
+    }
+    
+    //Schedule Time Block Grid Settings
+    .adm-schedule-block {
+        display: grid;
+        padding: 0  0 var(--ms02);
+        column-gap: var(--ms00);
+        row-gap: var(--ms-2);
+        position: relative;
+        grid-template-columns: 2fr 3fr;
+        grid-template-rows: auto auto;
+        border-bottom: solid 1px var(--bg-light-gray);
+        margin-bottom: 0;
+        
+        &:first-child {
+            border-top: solid 1px var(--bg-light-gray);
+        }
+
+        @include mixins.mq(md, min, width) {
+            grid-template-areas: "col1 col2" "col1 col2";
+            grid-template-columns: var(--adm-schedule-timeblk-col-1) auto;
+            grid-template-rows: auto 1fr;
+            padding: var(--ms02) var(--ms01);
+
+            &.js-list-even {
+                background-color: rgba(36,36,35,.02);
+
+                @media (prefers-color-scheme: dark) {
+                    background-color: var(--bg-table-stripe);
+                }
+            }
+        }
+        
+        
+        &-time {
+            @include mixins.mq(md, max, width) {
+                grid-area: 1 / 1 / 2 / 3;
+                padding: var(--ms01) var(--ms01);
+                z-index: +1;
+                background-color: var(--bg-lightest-gray);
+                border-bottom: solid 1px var(--bg-light-gray);
+                box-shadow: 0 0 4px 0 rgba(0,0,0,.2);
+                display: flex;
+                justify-content: start;
+                align-items: center;
+            }
+
+            @include mixins.mq(md, min, width) {
+                grid-area: col1;
+                grid-row: 1;
+                padding: 0;
+                position: relative;
+            } 
+        }
+        
+        &-detail {
+            @include mixins.mq(md, max, width) {
+                grid-area: 2 / 1 / 3 / 3;
+                padding: 0 var(--ms01);
+            }
+            
+            @include mixins.mq(md, min, width) {
+                grid-area: col2;
+                grid-row: 1 /3;
+                padding: 0;
+            }
+        }
+        
+        &-controls {
+            @include mixins.mq(md, max, width) {
+                grid-area: 1 / 1 / 2 / 3;
+                padding: 0 var(--ms01);
+                z-index: +1;
+                display: flex;
+                justify-content: end;
+                align-items: center;
+            }
+
+            @include mixins.mq(md, min, width) {
+                grid-area: col1;
+                grid-row: 1;
+                padding: 2.33em 0 0 0;
+                z-index: +1;
+            }
+        }
+
+
+        // Sticky Time/Control Styles for Tablet+Desktop
+        &:not(.adm-schedule-block-confirmed, .adm-schedule-block-static) {
+            //border: solid red;
+
+            .adm-schedule-block-time {
+                position: sticky;
+                top: 0;
+
+                @include mixins.mq(md, min, width) {
+                    position: sticky;
+                    top: var(--ms02);
+                }
+            }
+
+            .adm-schedule-block-controls {
+                position: sticky;
+                top: 0;
+                @include mixins.mq(md, min, width) {
+                    position:sticky;
+                    top: 1.33em;
+                }
+            }
+        }
+    }
+
+    // Detail block layout
+    .adm-schedule-block-detail {
+        display: flex;
+        flex-flow: column nowrap;
+        row-gap: var(--ms00);
+    }
+
+    //Time Block Head
+    .adm-session-group-head {
+        display: grid;
+        grid-template-columns: 1fr;
+        column-gap: var(--ms00);
+        row-gap: var(--ms-4);
+        
+        @include mixins.mq(md, min, width) {
+            grid-template-columns: auto var(--adm-schedule-sessblk-loc);
+            grid-template-areas: "col-1 col-2";
+            grid-template-rows: auto;
+        }
+
+        .adm-session-group-heading {
+            @include mixins.mq(md, min, width) {
+                grid-row: 1;
+                grid-column: 1/2;
+            }
+        }
+        
+        .adm-session-group-loc {
+            @include mixins.mq(md, min, width) {
+                grid-row: 1;
+                grid-column: 2/3;
+                display: flex;
+                flex-flow: column;
+                align-items: end;
+                text-align: end;
+            }
+        }
+       
+        .adm-session-group-desc {
+            @include mixins.mq(md, min, width) {
+                grid-row: 2;
+                grid-column: 1/3;
+            }
+        }
+    }
+
+    .adm-session-list {
+        display: flex;
+        flex-flow: column nowrap;
+        row-gap: var(--ms-2);
+        padding: 0;
+        border: none;
+        
+    }
+
+    .adm-session-item {
+        display: grid;
+        grid-template-columns: 1fr;
+        column-gap: var(--ms00);
+        row-gap: var(--ms-6);
+        margin-bottom: 0;
+
+        @include mixins.mq(md, min, width) {
+            grid-template-columns: auto var(--adm-schedule-sessblk-loc);
+            grid-template-areas: "col-1 col-2";
+            grid-template-rows: auto;
+        }
+
+        .adm-session-select {
+            margin-bottom: 0;
+
+            @include mixins.mq(md, min, width) {
+                grid-row: 1;
+                grid-column: 1/2;
+            }
+        }
+    
+        .adm-session-loc {
+            padding-left: var(--ms06);
+            
+            @include mixins.mq(md, min, width) {
+                grid-row: 1;
+                grid-column: 2/3;
+                padding-left: 0;
+                display: flex;
+                flex-flow: column;
+                align-items: end;
+                text-align: end;
+            }
+        }
+    
+        .adm-session-desc {
+            border-bottom: 1px solid var(--b-lighter-gray);
+            margin-left: var(--ms06);
+            padding-bottom: var(--ms-4);
+            
+            @include mixins.mq(md, min, width) {
+                grid-row: 2;
+                grid-column: 1/3;
+            }
+            
+            >:last-child {
+                margin-bottom: 0;
+            }
+        }
+    }
+
+
+    //Type Styles
+    .adm-schedule-head div {
+        font-size: var(--ms-1);
+    }
+
+    .adm-schedule-time-heading {
+        font-size: var(--ms01);
+        margin-bottom: 0;
+        
+        @include mixins.mq(md, min, width) {
+            font-size: var(--ms00);
+        }
+    }
+
+    .adm-session-group-heading {
+        font-size: var(--ms00);
+        margin-bottom: 0;
+        width: 100%;
+    }
+
+    .adm-schedule-map-link {
+        font-size: var(--ms-1);
+        line-height: 1.3;
+
+        > svg {
+            height: 1em;
+            width: auto;
+            min-height: 1em;
+            min-width: 1em;
+          }
+    }
+
+    a.adm-link-icon-mappin {
+        &:after {
+            display: none !important;
+        }
+    }
+
+    .adm-session-group-desc p {
+        font-size: var(--ms-1);
+        line-height: 1.3;
+        margin-bottom: 0;
+    }
+
+    .adm-session-select label {
+        font-size: var(--ms-1);
+        font-weight: 600;
+        width: 100%;
+        line-height: 1.3;
+    }
+    
+    .adm-session-desc {
+        font-size: var(--ms-1);
+        line-height: 1.3;
+    }
+}
+
+.js-schedule-block.js-schedule-block-chosen {
+    input[type='radio'],
+    label::before,
+    label::after {
+        display: none;
+        opacity: 0;
+    }
+
+    label {
+        padding-left: 0;
+    }  
+    
+    .adm-session-loc {
+        padding-left: 0;
+    }
+    
+    .adm-session-desc {
+        margin-left: 0;
+    }
+} 

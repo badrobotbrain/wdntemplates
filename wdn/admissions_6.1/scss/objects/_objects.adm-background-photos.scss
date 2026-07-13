@@ -1,0 +1,44 @@
+.adm-has-background-image {
+    position: relative;
+
+    > *:not(.adm-background-image) {
+        position: relative;
+        z-index: 2;
+    }
+
+    .adm-background-image {
+        position: absolute;
+        z-index: 1;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+
+        &.angle-top-reverse {
+            clip-path: polygon(0 10%, 100% 5%, 100% 100%, 0% 100%);
+            -webkit-clip-path: polygon(0 10%, 100% 5%, 100% 100%, 0% 100%);
+            
+            @include mixins.mq(1024px, min, width) {
+                clip-path: polygon(0 35%, 100% 9%, 100% 100%, 0% 100%);
+                -webkit-clip-path: polygon(0 35%, 100% 9%, 100% 100%, 0% 100%);
+            }
+        }
+
+        &.bg-gradient-overlay-crimson-to-scarlet {
+            &::before {
+                content: ' ';
+                mix-blend-mode: multiply;
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                background:
+                    linear-gradient(45deg, hsla(347, 73%, 16%, 1) 0%, hsla(347, 73%, 16%, 0) 70%), /*bottom left corner*/
+                    linear-gradient(135deg, hsla(0, 100%, 41%, 1) 10%, hsla(0, 100%, 41%, 0) 80%),/*top left corner*/
+                    linear-gradient(225deg, hsla(0, 100%, 41%, 1) 10%, hsla(0, 100%, 41%, 0) 80%),/*top right corner*/
+                    linear-gradient(315deg, hsla(359, 75%, 43%, 1) 100%, hsla(359, 75%, 43%, 0) 70%); /*bottom right corner*/
+            }
+        }
+    }
+}

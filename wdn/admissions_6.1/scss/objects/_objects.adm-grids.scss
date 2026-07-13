@@ -1,0 +1,14 @@
+// ToDo: Unused styles. This can be removed. 
+
+.unl {
+
+  @include mixins.mq(lg, min, width) {
+    .adm-col-40\%-start\@lg {
+      grid-column: 1 / 6;
+    }
+  
+    .adm-col-60\%-end\@lg {
+      grid-column: 6 / -1;
+    }
+  }
+}

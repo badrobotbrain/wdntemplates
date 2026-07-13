@@ -1,0 +1,35 @@
+﻿// ToDo: This file can be removed
+// Gradients
+
+.adm-bg-gradient {
+	&-bu-lightergray-cream {
+		background: #fefdfa;
+		background: linear-gradient(0deg, rgba(#ebebea,1) 16px, rgba(#fefdfa,1) 180px);
+
+		@media (prefers-color-scheme: dark) {
+			background: linear-gradient(0deg, rgba(#242423,1) 16px, rgba(#2e2e2d,1) 180px);
+		}
+	}
+
+	&-crimson-to-scarlet {
+		background: #d00000;
+		background: linear-gradient(0deg, rgba(#470b18,1) 10%, rgba(#d00000,1) 90%);
+	}
+}
+
+
+
+.adm-bg-scrim {
+	position: relative;
+	
+	&:after {
+		background-image: linear-gradient(rgba(36,36,35,0),rgba(36,36,35,.95));
+		bottom: 0;
+		content: '';
+		height: 300%;
+		left: 0;
+		position: absolute;
+		width: 100%;
+		z-index: -1;
+	}
+}

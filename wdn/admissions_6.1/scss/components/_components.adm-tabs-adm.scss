@@ -1,0 +1,85 @@
+﻿// Admission specific tweaks to DCF tabs https://wdn.unl.edu/documentation/5.0/css/components#tabs
+
+	.adm-tab-control-underline {
+		display: flex;
+		justify-content: center;
+		align-items: start;
+
+		> .dcf-tabs-list-item {
+			display: flex;
+			align-items: stretch;
+		}
+
+		.dcf-tab {
+			display: flex !important; //This overwrites the block display applied by DCF's JS
+			align-items: center; //Centers the content in the button in case one wraps to two lines
+			flex-flow: column nowrap;
+			@include mixins.mixins.txt-lg;
+			//color: var(--tab-selected);
+			background-color: transparent;
+			text-decoration: none;
+			border-bottom: 3px solid var(--bg-light-gray);
+
+			&:hover:not([aria-selected]) {
+				//color: var(--link);
+			}
+
+			&[aria-selected] {
+				border-top: 0px !important;
+				border-left: 0px !important;
+				border-right: 0px !important;
+				border-bottom-width: 3px !important;
+				border-bottom-color: var(--body) !important;
+			}
+		}
+
+		&.adm-tab-control-left {
+			justify-content: flex-start;
+
+			.dcf-tab {
+				align-items: flex-start;
+			}
+		}
+
+		.unl .dcf-tabs-responsive > & {
+
+			@include mixins.mq(md, max, width) {
+				display: block;
+			}
+
+			.dcf-tab {
+				@include mixins.mq(md, max, width) {
+					width: 100%;
+					padding-left: 1.33em;
+					border: 1px solid var(--b) !important;
+					align-items: start;
+				}
+				
+				&[aria-selected] {
+					@include mixins.mq(md, max, width) {
+						background-color: var(--bg-tab-selected);
+						border-color: var(--link) !important;
+						box-shadow: inset 2px 2px 0 var(--link), inset -2px -2px 0 var(--link);
+					}
+
+					&:before {
+						@include mixins.mq(md, max, width) {
+							border-bottom: 0.8em solid transparent !important;
+							border-left: 0.8em solid var(--link) !important;
+							border-top: 0.8em solid transparent !important;
+						}
+					}
+				}
+			}
+		}
+
+	}
+
+.adm-tabs-panel-bare {
+	background-color: transparent;
+	border-width: 0;
+	@include mixins.pt-8;
+	@include mixins.pl-0;
+	@include mixins.pr-0;
+	@include mixins.pb-0;
+}

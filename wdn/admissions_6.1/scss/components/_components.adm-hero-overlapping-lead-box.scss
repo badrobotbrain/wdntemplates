@@ -1,0 +1,164 @@
+﻿// ToDo: This can be removed. No longer in use.
+//This is the hero used on the cost page. It relies on the DCF Aspect Ratio to control the image size across all viewports and the heading wrapper size on mobile and small tablets. 
+// The layout shifts at 640px and the aspect ratio is overridden on the heading section.
+
+.adm-hero-overlapping-lead-box {
+	display: grid;
+	grid-template-areas: "hero-box";
+	background: $darkest-gray;
+	background: linear-gradient(0deg, rgba(254,253,250,1) 0%, rgba(254,253,250,1) 30%, rgba(36,36,35,1) 31%, rgba(36,36,35,1) 100%);
+
+	@include mixins.mq(640px, min, width) {
+		margin-bottom: 3.16em;
+	}
+
+	> * {
+		grid-area: hero-box;
+	}
+
+	.adm-hero {
+		&-foreground {
+			z-index: 2;
+
+			@include mixins.mq(640px, min, width) {
+				display: flex;
+				flex-flow: column nowrap;
+				justify-content: flex-end;
+				position: relative;
+				bottom: -3.16em;
+			}
+		}
+
+		&-background {
+			z-index: 1;
+		}
+		//Heading Styles that aren't handled through DCF classes
+		&-heading-prewrapper {
+			@include mixins.mq(640px, min, width) {
+				&:before {
+					padding: 0 !important;
+				}
+			}
+		}
+
+		&-heading-wrapper {
+			padding-left: 5.62vw;
+			padding-right: 5.62vw;
+			display: flex;
+			flex-flow: column nowrap;
+			justify-content: flex-end;
+			padding-bottom: 5.62em; //This matched the negative top-margin on the copy wrapper
+
+			@include mixins.mq(640px, min, width) {
+				position: relative !important;
+				padding-bottom: 0;
+			}
+		}
+
+		&-heading {
+			@include mixins.mixins.txt-5xl;
+			text-align: center;
+
+			@include mixins.mq(lg, min, width) {
+				@include mixins.mixins.txt-6xl;
+			}
+
+			@include mixins.mq(lg, min, width) {
+				text-align: left;
+				//@include w-max-lg;
+				max-width: 63vw;
+			}
+		}
+
+		&-copy-wrapper {
+			padding-left: 5.62vw;
+			padding-right: 5.62vw;
+			margin-top: -5.62em;
+
+			@include mixins.mq(640px, min, width) {
+				margin-top: 0;
+			}
+		}
+
+		&-copy {
+			@include mixins.mq(lg, min, width) {
+				@include w-max-lg;
+			}
+
+			> *:last-child {
+				margin-bottom: 0;
+			}
+		}
+	}
+	//Alternate version of this used on Why Nebraska Top Level
+	&.heading-in-lead-box {
+		background: var(--bg-body);
+		margin-bottom: 0;
+		@include mixins.pb-8;
+
+		@include mixins.mq(639px, max, width) {
+			grid-template-areas: "hero-image" "hero-copy";
+			@include mixins.pb-0;
+		}
+
+		.adm-hero {
+			&-foreground {
+				@include mixins.mq(639px, max, width) {
+					grid-area: hero-copy !important;
+					bottom: 0;
+				}
+			}
+
+			&-background {
+				@include mixins.mq(639px, max, width) {
+					grid-area: hero-image !important;
+				}
+			}
+
+			&-lead-box {
+				display: grid;
+				grid-template-columns: 1fr;
+				grid-template-rows: repeat(2, auto);
+				@include row-gap-5;
+				@include col-gap-5;
+
+				@include mixins.mq(md, min, width) {
+					grid-template-columns: repeat(2, 1fr);
+					grid-template-rows: auto;
+				}
+
+				@include mixins.mq(lg, min, width) {
+					@include w-max-xl;
+					margin-left: auto;
+					margin-right: auto;
+				}
+			}
+
+			&-heading-wrapper {
+				background: var(--bg-card);
+				border: solid 5px var(--heading);
+				@include mixins.p-5;
+				margin-top: -6rem;
+			}
+
+			&-heading {
+				color: var(--heading);
+				margin-bottom: 0;
+				line-height: 1.2 !important;
+				@include mixins.mixins.txt-xl;
+
+				@include mixins.mq(sm, min, width) {
+					@include mixins.mixins.txt-2xl;
+				}
+
+				@include mixins.mq(md, min, width) {
+					@include mixins.mixins.txt-3xl;
+				}
+			}
+
+			&-copy {
+				align-self: center;
+			}
+		}
+	}
+}

@@ -1,0 +1,47 @@
+﻿.alert {
+	@include mixins.mb-8;
+	@include mixins.mr-auto;
+	@include mixins.ml-auto;
+	@include mixins.p-6;
+	border-radius: 3px;
+	font-size: .84em;
+
+	h2, h3, h4, h5, h6, a, a:active, a:hover, a:link, a:visited {
+		color: #fefdfa;
+	}
+
+	h2, h3, h4, h5, h6 {
+		@include mixins.mb-1;
+	}
+
+	.alert-header {
+		@include mixins.mixins.txt-h5;
+	}
+	  
+
+	> *:last-child {
+		@include mixins.mb-0;
+	}
+
+	&.alert-danger {
+		-webkit-filter: drop-shadow(1px 2px 2px rgba(97,18,18,.25)) drop-shadow(2px 4px 4px rgba(97,18,18,.25)) drop-shadow(3px 6px 6px rgba(97,18,18,.25));
+		filter: drop-shadow(1px 2px 2px rgba(97,18,18,.25)) drop-shadow(2px 4px 4px rgba(97,18,18,.25)) drop-shadow(3px 6px 6px rgba(97,18,18,.25));
+		background-color: #9e0000;
+		color: #f6e6e3;
+	}
+
+	&.alert-success {
+		-webkit-filter: drop-shadow(1px 2px 2px rgba(18,78,57,.25)) drop-shadow(2px 4px 4px rgba(18,78,57,.25)) drop-shadow(3px 6px 6px rgba(18,78,57,.25));
+		filter: drop-shadow(1px 2px 2px rgba(18,78,57,.25)) drop-shadow(2px 4px 4px rgba(18,78,57,.25)) drop-shadow(3px 6px 6px rgba(18,78,57,.25));
+		background-color: #00784e;
+		color: #e7f1ea;
+	}
+
+	&:focus {
+		outline: 0px solid transparent;
+	}
+
+	> button.close {
+		display: none;
+	}
+}

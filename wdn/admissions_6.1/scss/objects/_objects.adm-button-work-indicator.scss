@@ -1,0 +1,35 @@
+﻿// ToDo: Isaac, can this be removed? It's only used on the Out of State Estimator, which we aren't using anymore. 
+.dcf-btn.adm-btn-work-indicator {
+	.work-indicator {
+		height: 0px;
+		width: 0px;
+		opacity: 0;
+		display: none;
+		animation-name: workspinner;
+		animation-duration: 2500ms;
+		animation-iteration-count: infinite;
+		animation-timing-function: linear;
+		transition: all 250ms ease-in-out;
+		/* transform: rotate(3deg); */
+		/* transform: rotate(0.3rad);/ */
+		/* transform: rotate(3grad); */
+		/* transform: rotate(.03turn);  */
+
+		.indicate-work & {
+			display: block;
+			height: 22px;
+			width: auto;
+			opacity: 1;
+		}
+	}
+}
+
+	@keyframes workspinner {
+		from {
+			transform: rotate(0deg);
+		}
+
+		to {
+			transform: rotate(360deg);
+		}
+	}

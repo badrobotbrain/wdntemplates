@@ -1,0 +1,98 @@
+.unl {
+    .adm-proof-point {
+        @include mixins.mq(md, max, width) {
+            padding: var(--ms02) 5.62vw;
+        }
+
+        @include mixins.mq(md, min, width) {
+            padding: var(--ms02);
+        }
+
+        *:last-child,
+        * *:last-child {
+            margin-bottom: 0;
+        }
+
+        display: flex;
+        flex-flow: column nowrap;
+        align-items: center;
+        justify-content: start;
+        row-gap: var(--ms-2);
+        text-align: center;
+
+        .adm-proof-body {
+            font-weight: 600;
+            margin-bottom: 0;
+            text-wrap: balance;
+            flex-grow: 1;
+            display: flex;
+            flex-flow: column nowrap;
+            gap: var(--ms-8);
+        }
+        
+        &:not(.unl-cream) {
+            .adm-proof-body {
+                color: var(--heading);
+            }
+        }
+
+        .adm-proof-heading{
+            display: block;
+            font-weight: 700;
+            line-height: 1;
+        }
+
+        .adm-proof-source {
+            text-wrap: balance;
+        }
+        
+        //Border styles
+        &.adm-proof-border {
+            border-style: solid;
+            
+            &.adm-border-left {
+                border-width: 0 0 0 0.5rem;
+
+                @include mixins.mq(md, max, width) {
+                    padding-left: calc(5.62vw - 0.5rem);
+                }
+            }
+
+            &.adm-border-right {
+                border-width: 0 0.5rem 0 0;
+                
+                @include mixins.mq(md, max, width) {
+                    padding-right: calc(5.62vw - 0.5rem);
+                }
+            }
+
+            &.adm-border-group {
+                &:last-child {
+                    border-width: 0;
+                }
+
+                &:not(:last-child) {
+                    border-width: 0 0 0.25rem 0;
+                    
+                    @include mixins.mq(md, min, width) {
+                        border-width: 0 0.5rem 0 0;
+                        //padding-bottom: calc(5.62vw - 0.5rem);
+                    }
+                }
+            }
+
+            &.unl-bg-blue {
+                border-color: #005178;
+            }
+
+            &.unl-bg-scarlet {
+                border-color: #9d0000;
+            }
+
+            &.unl-bg-darker-gray {
+                border-color: #242423;
+            }
+        }
+
+    }
+}

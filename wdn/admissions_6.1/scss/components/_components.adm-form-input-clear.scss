@@ -1,0 +1,59 @@
+//UI for adding an 'x' button over a field to allow users to clear the input's content
+
+// To be applied to the field row so the button can sit on top of the input
+.adm-input-clear {
+    position: relative;
+
+    // Offset the padding to account for the clear-button
+    input:not([type="checkbox"]):not([type="file"]):not([type="radio"]):not([type="range"]):not([type="submit"]), .dcf-form textarea, .dcf-input-text {
+        padding-right: 2em;
+    }
+    
+    // Custom button to clear form inputs
+    .adm-btn-clear {
+        color: var(--input-group-addon);
+        background-color: var(--bg-light-gray);
+        border: 1px solid var(--b-input);
+        border-radius: 50%;
+        height: 0px;
+        width: 0px;
+        overflow: hidden;
+        position: absolute;
+        right: 1em;
+        top: 50%;
+        z-index: +1;
+        padding: 0;
+        display: flex;
+        flex-flow: column nowrap;
+        justify-content: center;
+        align-items: center;
+        opacity: 0;
+        transition: all, 0.325s ease-in;
+        pointer-events: none;
+        z-index: -1;
+
+        &.adm-visible {
+            height: 16px;
+            width: 16px;
+            top: calc(50% - 8px);
+            opacity: 1;
+            pointer-events: auto;
+            z-index: +1;
+        }
+
+        &:not(:disabled):active, 
+        &:not(:disabled):hover {
+            background-color: var(--bg-lighter-gray);
+        }
+
+        &:focus {
+            box-shadow: 0 0 0 3px var(--bg-body),0 0 0 5px var(--b-input-focus);
+        }
+        
+        > svg {
+            width: 8px;
+            height: 8px;
+        }
+        
+    }
+}

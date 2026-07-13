@@ -8,9 +8,10 @@ const wdnCleanupPlugin = {
     name: 'WDN: Cleanup Files',
     enforce: 'pre',
     async buildStart() {
-        const jsDir     = resolve(__dirname, './wdn/templates_6.1/js');
-        const cssDir    = resolve(__dirname, './wdn/templates_6.1/css');
-        const assetsDir = resolve(__dirname, './wdn/templates_6.1/assets');
+        const jsDir           = resolve(__dirname, './wdn/templates_6.1/js');
+        const cssDir          = resolve(__dirname, './wdn/templates_6.1/css');
+        const admissionsCssDir = resolve(__dirname, './wdn/admissions_6.1/css');
+        const assetsDir       = resolve(__dirname, './wdn/templates_6.1/assets');
 
         // Delete js folder to remove old built files
         if (await exists(jsDir)) {
@@ -20,6 +21,11 @@ const wdnCleanupPlugin = {
         // Delete css folder to remove old built files
         if (await exists(cssDir)) {
             await rm(cssDir, { recursive: true, force: true });
+        }
+
+        // Delete admissions css folder to remove old built files
+        if (await exists(admissionsCssDir)) {
+            await rm(admissionsCssDir, { recursive: true, force: true });
         }
 
         // Delete asset folder to remove old built files
@@ -36,9 +42,10 @@ const wdnCleanupPlugin = {
         await rm(resolve(__dirname, './downloads/wdn_includes_6.1.zip'),    { force: true });
     },
     closeBundle() {
-        const srcJs     = resolve(__dirname, './dist/wdn/templates_6.1/js');
-        const srcCss    = resolve(__dirname, './dist/wdn/templates_6.1/css');
-        const srcAssets = resolve(__dirname, './dist/wdn/templates_6.1/assets');
+        const srcJs               = resolve(__dirname, './dist/wdn/templates_6.1/js');
+        const srcCss              = resolve(__dirname, './dist/wdn/templates_6.1/css');
+        const srcAdmissionsCss    = resolve(__dirname, './dist/wdn/admissions_6.1/css');
+        const srcAssets           = resolve(__dirname, './dist/wdn/templates_6.1/assets');
 
         // Copy files from dist to correct places in template_6.1
         if (existsSync(srcJs)) {
@@ -46,6 +53,9 @@ const wdnCleanupPlugin = {
         }
         if (existsSync(srcCss)) {
             cpSync(srcCss, resolve(__dirname, './wdn/templates_6.1/css'), { recursive: true, force: true });
+        }
+        if (existsSync(srcAdmissionsCss)) {
+            cpSync(srcAdmissionsCss, resolve(__dirname, './wdn/admissions_6.1/css'), { recursive: true, force: true });
         }
         if (existsSync(srcAssets)) {
             cpSync(srcAssets, resolve(__dirname, './wdn/templates_6.1/assets'), { recursive: true, force: true });

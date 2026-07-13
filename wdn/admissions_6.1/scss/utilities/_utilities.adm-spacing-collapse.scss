@@ -1,0 +1,134 @@
+﻿// Use these helpers to collapse spacing in responsive layouts
+// These will be more efficient than writing whole components to override a single WDN class
+// Build these up as needed
+
+
+.adm-last-child-mb-0 {
+	> *:last-child {
+		margin-bottom: 0 !important;
+	}
+}
+
+.adm-last-child-pb-0 {
+	> *:last-child {
+		padding-bottom: 0 !important;
+	}
+}
+
+//PADDING TOP
+.adm-pt-collapse {
+	padding-top: 0 !important;
+
+	&-lg-down {
+		@include mixins.mq(xl, max, width) {
+			padding-top: 0 !important;
+		}
+	}
+
+	&-md-down {
+		@include mixins.mq(lg, max, width) {
+			padding-top: 0 !important;
+		}
+	}
+
+	&-sm-down {
+		@include mixins.mq(md, max, width) {
+			padding-top: 0 !important;
+		}
+	}
+
+	&-xs-down {
+		@include mixins.mq(sm, max, width) {
+			padding-top: 0 !important;
+		}
+	}
+}
+
+//PADDING BOTTOM
+.adm-pb-collapse {
+	padding-bottom: 0 !important;
+
+	&-lg-down {
+		@include mixins.mq(xl, max, width) {
+			padding-bottom: 0 !important;
+		}
+	}
+
+	&-md-down {
+		@include mixins.mq(lg, max, width) {
+			padding-bottom: 0 !important;
+		}
+	}
+
+	&-sm-down {
+		@include mixins.mq(md, max, width) {
+			padding-bottom: 0 !important;
+		}
+	}
+
+	&-xs-down {
+		@include mixins.mq(sm, max, width) {
+			padding-bottom: 0 !important;
+		}
+	}
+}
+
+
+
+//MARGIN TOP
+.adm-mt-collapse {
+	margin-top: 0 !important;
+
+	&-lg-down {
+		@include mixins.mq(xl, max, width) {
+			margin-top: 0 !important;
+		}
+	}
+
+	&-md-down {
+		@include mixins.mq(lg, max, width) {
+			margin-top: 0 !important;
+		}
+	}
+
+	&-sm-down {
+		@include mixins.mq(md, max, width) {
+			margin-top: 0 !important;
+		}
+	}
+
+	&-xs-down {
+		@include mixins.mq(sm, max, width) {
+			margin-top: 0 !important;
+		}
+	}
+}
+
+//MARGIN BOTTOM
+.adm-mb-collapse {
+	margin-bottom: 0 !important;
+
+	&-lg-down {
+		@include mixins.mq(xl, max, width) {
+			margin-bottom: 0 !important;
+		}
+	}
+
+	&-md-down {
+		@include mixins.mq(lg, max, width) {
+			margin-bottom: 0 !important;
+		}
+	}
+
+	&-sm-down {
+		@include mixins.mq(md, max, width) {
+			margin-bottom: 0 !important;
+		}
+	}
+
+	&-xs-down {
+		@include mixins.mq(sm, max, width) {
+			margin-bottom: 0 !important;
+		}
+	}
+}

@@ -1,0 +1,226 @@
+﻿.unl {
+	.adm-hero {
+		display: grid;
+		grid-template-columns: 1fr;
+		grid-template-rows: 1fr;
+		grid-template-areas: "hero-box";
+		background-color: $darkest-gray;
+		align-items: stretch;
+		justify-content: stretch;
+
+		@include mixins.mq(md, min, width) {
+			height: 63vh;
+			min-height: 25em;
+			max-height: 31.57em;
+			overflow: hidden;
+		}
+
+		&.adm-hero-height-sm {
+			@include mixins.mq(md, min, width) {
+				height: 23.68vh;
+				max-height: 13.32em;
+				min-height: 9.99em;
+			}
+		}
+
+		&.adm-hero-height-md {
+			@include mixins.mq(md, min, width) {
+				height: 42.09vh;
+				max-height: 23.68em;
+				min-height: 17.76em;
+			}
+		}
+
+		> * {
+			grid-area: hero-box;
+		}
+
+		.adm-hero {
+			&-foreground {
+				z-index: 2;
+				height: calc(100% - 3.16em); //This makes room for the pause/play button on video headers
+				display: flex;
+				flex-flow: column nowrap;
+				align-items: center;
+				justify-content: center;
+				@include mixins.pt-8;
+				//@include mixins.pb-8;
+				padding-left: 5.62vw;
+				padding-right: 5.62vw;
+				text-align: center;
+			}
+
+			&-background {
+				z-index: 1;
+			}
+
+			&-subheading {
+
+				> span:empty {
+					display: none;
+				}
+			}
+		}
+		// Alternate Style to this component - MB
+		//
+		//ALIGN TEXT TO BOTTOM
+		&-txt-bottom { // .adm-hero-txt-bottom
+			.adm-hero-foreground {
+				justify-content: flex-end;
+			}
+
+			&-lg-up { // .adm-hero-txt-bottom-lg-up
+				.adm-hero-foreground {
+					@include mixins.mq(lg, min, width) {
+						justify-content: flex-end;
+					}
+				}
+			}
+		}
+		//ALIGN TEXT LEFT
+		&-txt-left {
+			.adm-hero-foreground {
+				text-align: left;
+				align-items: flex-start;
+			}
+
+			&-lg-up { // .adm-hero-txt-left-lg-up
+				.adm-hero-foreground {
+					@include mixins.mq(lg, min, width) {
+						text-align: left;
+						align-items: flex-start;
+					}
+				}
+			}
+		}
+		//ALIGN TEXT RIGHT
+		&-txt-right {
+			.adm-hero-foreground {
+				text-align: right;
+				align-items: flex-end;
+			}
+
+			&-lg-up { // .adm-hero-txt-right-lg-up
+				.adm-hero-foreground {
+					@include mixins.mq(lg, min, width) {
+						text-align: right;
+						align-items: flex-end;
+					}
+				}
+			}
+		}
+		//TEXT HALF-WIDTH
+		&-txt-half {
+			&-lg-up { // .adm-hero-txt-half-lg-up
+				.adm-hero-foreground {
+					@include mixins.mq(lg, min, width) {
+						max-width: 63vw;
+					}
+				}
+
+				.adm-hero-heading {
+					@include mixins.mq(md, min, width) {
+						@include mixins.mixins.txt-4xl;
+					}
+
+					@include mixins.mq(xl, min, width) {
+						@include mixins.mixins.txt-5xl;
+					}
+
+					@include mixins.mq(1920px, min, width) {
+						@include mixins.mixins.txt-6xl;
+					}
+				}
+			}
+		}
+		//TEXT SMALLER HEADING
+		&-txt-smaller-heading { // .adm-hero-txt-smaller-heading
+			.adm-hero-heading {
+				@include mixins.mixins.txt-xl;
+
+				@include mixins.mq(sm, min, width) {
+					@include mixins.mixins.txt-3xl;
+				}
+
+				@include mixins.mq(md, min, width) {
+					@include mixins.mixins.txt-4xl;
+				}
+
+				@include mixins.mq(lg, min, width) {
+					@include mixins.mixins.txt-3xl;
+				}
+
+				@include mixins.mq(xl, min, width) {
+					@include mixins.mixins.txt-4xl;
+				}
+			}
+		}
+
+		//TEXT SMALLER HEADING
+		&-txt-extra-small-heading { // .adm-hero-txt-extra-small-heading
+			.adm-hero-heading {
+				@include mixins.mixins.txt-h1;
+
+				@include mixins.mq(sm, min, width) {
+					@include mixins.mixins.txt-xl;
+				}
+
+				@include mixins.mq(md, min, width) {
+					@include mixins.mixins.txt-2xl;
+				}
+
+				@include mixins.mq(lg, min, width) {
+					@include mixins.mixins.txt-2xl;
+				}
+
+				@include mixins.mq(xl, min, width) {
+					@include mixins.mixins.txt-3xl;
+				}
+			}
+		}
+
+		//HAS BOX THAT OVERLAPS ON THE BOTTOM
+		&-overlap-bottom { // .adm-hero-overlap-bottom
+			.adm-hero-foreground {
+				@include mixins.pb-10;
+			}
+		}
+	}
+
+	.adm-hero-heading {
+		@include mixins.mixins.txt-2xl;
+		@include mixins.mb-0;
+
+		@include mixins.mq(400px, min, width) {
+			@include mixins.mixins.txt-3xl;
+		}
+
+		@include mixins.mq(sm, min, width) {
+			@include mixins.mixins.txt-4xl;
+		}
+
+		@include mixins.mq(md, min, width) {
+			@include mixins.mixins.txt-5xl;
+		}
+
+		&-small {
+			@include mixins.mixins.txt-h1;
+
+			@include mixins.mq(sm, min, width) {
+				@include mixins.mixins.txt-2xl;
+			}
+
+			@include mixins.mq(md, min, width) {
+				@include mixins.mixins.txt-4xl;
+			}
+
+			@include mixins.mq(xl, min, width) {
+				@include mixins.mixins.txt-5xl;
+			}
+
+			@include mixins.mq(1920px, min, width) {
+				@include mixins.mixins.txt-6xl;
+			}
+		}
+	}
+}

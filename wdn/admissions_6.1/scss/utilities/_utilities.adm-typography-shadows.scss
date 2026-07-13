@@ -1,0 +1,13 @@
+﻿.unl {
+
+	// Text Shadows to help out when putting text over images
+	.adm-txt-shadow-hero-delta {
+		text-shadow: 0px 2px 1rem rgba($brand-delta, 0.9);
+
+		&-sm-down {
+			@include mixins.mq(md, max, width) {
+				text-shadow: 0px 2px 1rem rgba($brand-delta, 0.9);
+			}
+		}
+	}
+}

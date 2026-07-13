@@ -1,0 +1,63 @@
+﻿// A Random Assortment of type accents
+
+.adm-txt-accent {
+	&-blocked-background-darkest-gray {
+		color: $brand-beta;
+		line-height: 1.8em;
+
+		> span.adm-background-wrapper {
+			-webkit-box-decoration-break: clone;
+			box-decoration-break: clone;
+			box-shadow: -.56rem 0 0 $darkest-gray, .56rem 0 0 $darkest-gray;
+			background-color: $darkest-gray !important;
+			padding: 0.32em 0.2em;
+
+			@media (prefers-color-scheme: dark) {
+				box-shadow: -.56rem 0 0 $darker-gray, .56rem 0 0 $darker-gray;
+				background-color: $darker-gray !important;
+			}
+		}
+	}
+
+	&-blocked-background-scarlet {
+		color: $brand-beta;
+		line-height: 1.8em;
+
+		> span.adm-background-wrapper {
+			-webkit-box-decoration-break: clone;
+			box-decoration-break: clone;
+			box-shadow: -.56rem 0 0 $scarlet, .56rem 0 0 $scarlet;
+			background: $scarlet !important;
+			padding: 0.32em 0.2em;
+
+			@media (prefers-color-scheme: dark) {
+				box-shadow: -.56rem 0 0 $scarlet, .56rem 0 0 $scarlet;
+				background: $scarlet !important;
+			}
+		}
+	}
+
+	&-blocked-background-blue {
+		color: $brand-beta;
+		line-height: 1.8em;
+		
+		> span.adm-background-wrapper {
+			-webkit-box-decoration-break: clone;
+			box-decoration-break: clone;
+			box-shadow: -.56rem 0 0 $brand-eta, .56rem 0 0 $brand-eta;
+			background: $brand-eta !important;
+			padding: 0.32em 0.2em;
+
+			@media (prefers-color-scheme: dark) {
+				box-shadow: -.56rem 0 0 $brand-eta, .56rem 0 0 $brand-eta;
+				background: $brand-eta !important;
+			}
+		}
+	}
+}
+
+// Tweak for the Majors finder where the single letter 'I' looks jacks - MB
+.adm-background-wrapper.adm-background-block {
+	display: inline-block;
+	min-width: 0.5em;
+}

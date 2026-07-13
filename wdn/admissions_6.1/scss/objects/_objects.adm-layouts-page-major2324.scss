@@ -1,0 +1,154 @@
+// MAJOR LIST
+// Most of this is handled with DCF classes. Just need a few styles for the Back-to-Top link
+
+// Back to Top link
+#back-to-top-wrapper {
+    z-index: 99;
+    display: none;
+    position: absolute;
+    right: -990px;
+    bottom: -999px;
+    
+    #back-to-top-button {
+        opacity: 0;
+        transition: opacity ease-out .4s 1s;
+    }
+    
+    &.js-is-visible {
+        display: block;
+        position: fixed;
+        bottom: 2rem; 
+        right: 5.62vw;
+
+        @include mixins.mq(md, min, width){
+            bottom: 4rem; 
+            right: 2.62vw;
+        }
+
+        #back-to-top-button {
+            opacity: 1;
+            display: block;
+    
+        }
+    }
+
+}
+
+// SINGLE MAJOR TEMPLATE
+.adm-layout-page-major2324 {
+    #dcf-main {
+        display: grid;
+		grid-template-columns: 100%;
+		grid-template-rows: auto auto;
+		grid-template-areas:
+			"header" "content";
+
+            .dcf-hero {
+                grid-area: header;
+
+               .dcf-hero-group-1 {
+                display: grid;
+                grid-template-columns: 1fr;
+                grid-template-rows: auto;
+                grid-template-areas: 
+                    "breadcrumb"
+                    "title"
+                    "cta";
+                align-items: end;
+                @include gap-4;
+
+                    @include mixins.mq(md, min, width) {
+                        grid-template-columns: auto max-content;
+                        grid-template-rows: auto;
+                        grid-template-areas: 
+                            "breadcrumb breadcrumb"
+                            "title cta";
+                        align-items: center;
+                    }
+                    
+                    .dcf-breadcrumbs-wrapper {
+                        grid-area: breadcrumb;
+                    }
+
+                    .dcf-page-title {
+                        grid-area: title;
+                        padding-top: 0;
+                        
+                    }
+
+                    .adm-block-cta-opener {
+                        grid-area: cta;
+                        padding-left: 5.62vw;
+                        padding-right: 5.62vw;
+                        display: flex;
+                        flex-flow: row nowrap;
+                        align-items: flex-end;
+                        justify-content: flex-start;
+                        align-items: center;
+                        //@include mixins.pt-4;
+                        @include gap-4;
+                        padding-bottom: 1.33em;
+                        
+                        @include mixins.mq(md, min, width) {
+                            padding-left: 0;
+                        }
+                    }
+               }
+            }
+        
+            .dcf-main-content {
+                grid-area: content;
+               // background-color: pink;
+        
+                > #aspnetForm.main-form {
+                    left: 0;
+                    margin-left: 0;
+                    margin-right: 0;
+                    position: relative;
+                    right: 0;
+                    width: auto;
+                    margin-bottom: 0;
+                    outline: none;
+                }
+
+            }
+        }
+    
+    .adm-block-content-wrapper {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas: 
+            "aside-one"
+            "main-content"
+            "aside-two";
+        @include row-gap-6;
+
+        @include mixins.mq(md, min, width) {
+            grid-template-columns: 33% 1fr;
+            grid-template-rows: auto 1fr;
+            grid-template-areas: 
+                "aside-one main-content"
+                "aside-two main-content";
+            column-gap: 5.62vw;
+            @include row-gap-4;
+        }
+
+        @include mixins.mq(lg, min, width) {
+            grid-template-columns: 25% 1fr;
+        }
+
+        .adm-block-sidebar-one {
+            grid-area: aside-one;
+        }
+
+        .adm-block-sidebar-two {
+            grid-area: aside-two;
+        }
+
+        .adm-block-content {
+            grid-area: main-content;
+        }
+    }
+
+}
