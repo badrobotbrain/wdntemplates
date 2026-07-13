@@ -1,0 +1,31 @@
+.adm-lead-gen-band {
+    position: relative;
+    @include pb-4;
+
+    .adm-lead-gen-wrapper {
+        background-color: var(--bg-card);
+        border-radius: 5px;
+        box-shadow: 0 0 6px rgba($black, 0.2);
+        margin-left: auto;
+        margin-right: auto;
+        //padding: calc(1.77778em + 5px); This evens out the top and bottom padding when accounting for leading on headings
+        @include p-4;
+        width: 60rem;
+        max-width: calc(100vw - 11.24vw);
+
+        @include mq(sm, min, width) {
+            @include p-5;
+        }
+        
+        &-lg-max{
+            @include mq(md, min, width) {
+                max-width: 42.09rem;
+            } 
+        }
+
+        .adm-section-header {
+            @include pt-0;
+            @include pb-6;
+        }
+    }
+}

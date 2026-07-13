@@ -1,0 +1,72 @@
+﻿.adm-list {
+	&-steps-callout {
+		list-style: none;
+		counter-reset: steps-callout;
+		border-left: 2px solid $brand-gamma;
+
+		@include mq(md, max, width) {
+			@include pl-4;
+		}
+
+		&-noborder {
+			border-left: none;
+			@include pl-0;
+		}
+
+		> li {
+			position: relative;
+			@include mb-5;
+
+			&:not(.no-counter) {
+				counter-increment: steps-callout;
+				@include pl-6;
+
+				@include mq(md, min, width) {
+					@include pl-7;
+				}
+
+				&:before {
+					position: absolute;
+					top: 0;
+					left: 0;
+					content: counter(steps-callout);
+					//font-family: 'Liberator-HeavyItalic';
+					color: $brand-eta;
+					font-weight: 700;
+					@include txt-h3;
+					@include lh-1;
+
+
+					@media (prefers-color-scheme: dark) {
+						color: $brand-beta;
+					}
+				}
+			}
+
+			&:last-child {
+				@include mb-0;
+			}
+
+			> *:last-child {
+				@include mb-0;
+			}
+		}
+
+		&-heading {
+			@include txt-h4;
+			@include mb-0;
+		}
+
+		&-reverse {
+			border-left-color: rgba($brand-beta, .8);
+
+			> li {
+				&:not(.no-counter) {
+					&:before {
+						color: $brand-beta;
+					}
+				}
+			}
+		}
+	}
+}

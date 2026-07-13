@@ -1,0 +1,9 @@
+//This removes external link indicator from Salesforce registration and unl.zoom links
+
+.unl a[href^="https://unlincoln.my.salesforce-sites.com"]:after, 
+.unl a[href^="https://unl.zoom.us"]:after,
+.unl a[href^="https://myred.nebraska.edu"]:after,
+.unl a.dcf-btn:after,
+.unl a.adm-link-footnote:after {
+    display: none !important;
+}

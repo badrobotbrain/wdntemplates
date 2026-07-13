@@ -1,0 +1,21 @@
+.unl {
+    .spacing-overlap-bottom {
+        &-first {
+            padding-bottom: 8.43em !important;
+
+            &-short {
+                padding-bottom: 6.52em !important;
+            }
+        }
+
+        &-second {
+            position: relative;
+            top: -4.21em !important;
+            z-index: 2;
+
+            &.collapse-bottom {
+                margin-bottom: -4.21em !important;
+            }
+        }
+    }
+}

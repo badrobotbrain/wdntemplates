@@ -1,0 +1,94 @@
+//Styles to add svg icons to the DCF buttons
+// Pre-fixing everything with .unl to fix scoping issues
+
+.unl {
+    // ToDo: These icon button styles can be swapped for the DCF icon buttons '.dcf-btn-icon' styles now that those exist
+    //Used on Inquiry form and Interim Contact forms
+    .dcf-btn-icon-start {
+        display: inline-flex;
+        align-items: center;
+        
+        svg {
+            @include mr-1;
+        }
+    }
+
+    // ToDo: These icon button styles can be swapped for the DCF icon buttons '.dcf-btn-icon' styles now that those exist
+    .dcf-btn-icon-end {
+        display: inline-flex;
+        align-items: center;
+        
+        svg {
+            @include ml-1;
+        }
+    }
+
+    // ToDo: This can probably be removed since it's only used on the Out of State Estimator
+    .dcf-btn-icon.icon-height-fix {  // this is to fix off-sized icons without having to re-code all the SVGs
+        > svg {
+            height: 1em;
+            width: auto;
+        }
+    }
+
+    // Round Icon Buttons
+    // These are used on the video player buttons
+    .dcf-btn-icon-circle {
+        border-radius: 50%;
+        display: inline-flex;
+        @include p-4;
+    }
+
+    .dcf-btn-icon { //fixing svg edge trim
+        > svg {
+            overflow: visible;
+        }
+    }
+}
+
+//Styles for buttons to appear in their normal state when in dark mode re: not inverse
+.unl .dcf-btn-primary.adm-btn-no-dark,
+.unl .dcf-btn-primary.adm-btn-no-dark:link {
+    @media (prefers-color-scheme: dark) {
+        background-color: #d00000;
+        border-color: #d00000;
+        color: #FFF;   
+    }
+}
+
+.unl .dcf-btn-primary.adm-btn-no-dark:not(:disabled):active,
+.unl .dcf-btn-primary.adm-btn-no-dark:not(:disabled):hover {
+    @media (prefers-color-scheme: dark) {
+        background-color: #9d0000;
+        border-color: #9d0000;
+        color: #FFF;   
+    }
+}
+
+.unl .dcf-btn-primary.adm-btn-no-dark:focus {
+    box-shadow: 0 0 0 3px #fefdfa, 0 0 0 5px #007197 !important;
+  }
+
+  .unl .dcf-btn-primary.adm-btn-no-dark:visited {
+    @media (prefers-color-scheme: dark) {
+        color: #FFF !important;
+    }
+  }
+
+
+  // Making disabled buttons more obvious
+  .unl button:disabled {
+    opacity: .9;
+    
+    &.dcf-btn-primary {
+        background-color: var(--b-input);
+        border-color: var(--b-input);
+        color: #fff;
+    }
+    &.dcf-btn-secondary {
+        color: var(--b-input);
+    }
+    &.dcf-btn-tertiary {
+        color: var(--b-input);
+    }
+  }

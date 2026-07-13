@@ -1,0 +1,402 @@
+﻿// ToDo: This can be removed
+// The template for the Why Nebraska sub pages.
+$width-left-lg: 50vw;
+$width-left-xl: 50vw;
+$width-right-lg: 50vw;
+$width-right-xl: 50vw;
+$column-gap-lg: 3.16vw;
+$column-gap-xl: 5.62vw;
+
+.adm-layout-page-split-content-image {
+	#dcf-main {
+		&:focus {
+			outline: 0;
+		}
+	}
+
+	.dcf-main-content {
+		padding-left: 0 !important;
+		padding-right: 0 !important;
+		overflow-x: hidden; // This fixes a weird overflow issue that is present in Safari accross all UNL.edu. This is the same fix applied at the site's top level
+
+		h1, h2, h3, h4, h5, h6 {
+			&:focus {
+				outline: 0;
+			}
+		}
+	}
+
+	.sticky-content {
+		max-width: 100%;
+		position: relative;
+
+		&-section {
+			position: relative;
+
+			@include mq(lg, min, width) {
+				display: grid;
+				grid-template-areas: "main callout" "aside callout";
+				grid-template-columns: repeat(2, 1fr);
+				grid-template-rows: auto;
+				column-gap: $column-gap-lg;
+			}
+
+			@include mq(xl, min, width) {
+				column-gap: $column-gap-xl;
+			}
+		}
+
+		&-lead {
+			position: relative; // This is to keep the background boxes set on their ::before from getting wonky
+
+			@include mq(lg, max, width) {
+				@include mb-8;
+			}
+
+			@include mq(lg, min, width) {
+				grid-area: callout;
+				display: flex;
+				flex-flow: column nowrap;
+				justify-content: flex-end;
+				align-items: flex-end;
+			}
+
+			> .lead-content {
+				// Stuff inside the lead container. Left the selector ambiguous to make it more flexible in the future
+				@include mq(lg, min, width) {
+					display: flex;
+					flex-flow: column nowrap;
+					justify-content: flex-end;
+					align-items: flex-end;
+					z-index: 10;
+					height: 100vh;
+					width: calc(48.42vw - 1.78em);
+					transition: all 0.25s ease;
+				}
+
+				@include mq(xl, min, width) {
+					width: calc(47.19vw - 1.78em);
+				}
+			}
+
+			picture {
+				@include mq(lg, min, width) {
+					height: 100vh;
+					width: 100%;
+				}
+			}
+
+			img {
+				display: block;
+				height: auto;
+				width: 100%;
+
+				@include mq(lg, min, width) {
+					height: 100vh;
+					width: 100%;
+					object-fit: cover;
+				}
+			}
+		}
+
+		&-main {
+			@include pb-8;
+			padding-left: 5.62vw;
+
+			@include mq(lg, max, width) {
+				padding-right: 5.62vw;
+			}
+
+			@include mq(lg, min, width) {
+				grid-area: main;
+			}
+
+			> :last-child {
+				margin-bottom: 0;
+			}
+		}
+
+		&-callout {
+			@include mq(lg, max, width) {
+				padding-left: 5.62vw;
+				padding-right: 5.62vw;
+				@include pb-8;
+			}
+
+			@include mq(lg, min, width) {
+				grid-area: callout;
+				display: flex;
+				flex-flow: column nowrap;
+				justify-content: flex-end;
+				align-items: flex-end;
+			}
+			// Stuff inside the callout container. Left the selector ambiguous to make it more flexible in the future
+			> * {
+				@include mq(lg, min, width) {
+					transition: opacity 0.75s ease 0.25s;
+					display: block;
+					width: 48.42vw;
+					margin-bottom: 10vh;
+					z-index: 20;
+
+					@include mq(xl, min, width) {
+						width: 47.19vw;
+					}
+				}
+
+				> * {
+					@include mq(lg, min, width) {
+						transition: opacity 0.5s ease 0.5s;
+						opacity: 1;
+					}
+				}
+			}
+		}
+
+		&-aside {
+			@include pb-10;
+			padding-left: 5.62vw;
+
+			@include mq(lg, max, width) {
+				padding-right: 5.62vw;
+			}
+
+			@include mq(lg, min, width) {
+				grid-area: aside;
+			}
+		}
+
+		&-section-hero {
+			@include mq(lg, min, width) {
+				min-height: 100vh;
+			}
+
+			.sticky-content-lead {
+				@include mq(lg, min, width) {
+					justify-content: flex-start;
+				}
+
+				&:before {
+					@include mq(lg, max, width) {
+						position: absolute;
+						content: '';
+						width: 100vw;
+						height: 62%;
+						background-color: $brand-alpha;
+						z-index: 1;
+						top: 0;
+						left: 0;
+					}
+				}
+
+				.lead-content {
+					@include mq(lg, max, width) {
+						position: relative;
+						z-index: 2;
+					}
+				}
+
+				.video-wrapper {
+					@include mq(lg, max, width) {
+						@include pt-8;
+						padding-left: 5.62vw;
+						padding-right: 5.62vw;
+					}
+
+					@include mq(lg, min, width) {
+						@include mt-10;
+						@include mb-10;
+						margin-right: 5.62vw;
+						height: calc(100vh - 5.61866em - 5.61866em); // This is the vh - the top and bottom margins
+						overflow: hidden;
+					}
+				}
+
+				.hero-video {
+					object-fit: cover;
+					max-width: 100%;
+
+					@include mq(lg, min, width) {
+						height: 100%;
+					}
+				}
+			}
+
+			.sticky-content-main {
+				padding-top: 0;
+
+				@include mq(lg, min, width) {
+					grid-area: main;
+					@include pt-10;
+				}
+
+				> header.adm-hero-bannerbox-w-arrow {
+					margin: -1rem -1rem 0 -1rem; // This offsets the hero box to allow it to align with the adjacent elements on mobile
+				}
+			}
+		}
+
+		&-background {
+			@include mq(lg, max, width) {
+				display: none;
+			}
+
+			background-color: $brand-alpha;
+			pointer-events: none;
+			position: absolute;
+			top: 0;
+			bottom: 0;
+			left: 65%;
+			right: 0;
+			width: 35vw;
+			height: 100vh;
+			transition: all 0.5s ease;
+
+			&.alt {
+				background-color: var(--bg-lighter-gray);
+				width: 50vw;
+				height: 90vh;
+				top: 5vh;
+				bottom: 5vh;
+				left: 50%;
+				right: 0;
+			}
+		}
+	}
+	// This is all the magic that happens to make the lead and callout stick when this container is within the viewport
+	.sticky-content.is-stuck {
+		.sticky-content-lead {
+			> * {
+				@include mq(lg, min, width) {
+					position: fixed;
+					bottom: 0;
+					top: 0;
+					//right: 0; // -8px For some reason there is a slight layout shift on the image when it getst unstuck.
+				}
+			}
+		}
+
+		.sticky-content-callout {
+			> * {
+				@include mq(lg, min, width) {
+					position: fixed;
+					bottom: 0;
+				}
+			}
+		}
+
+		.sticky-content-background {
+			position: fixed;
+		}
+	}
+
+	.sticky-content.post-stuck {
+		.sticky-content-section:last-of-type {
+			.sticky-content-lead {
+				> * {
+					@include mq(lg, min, width) {
+						position: sticky;
+						bottom: 0;
+						//top: 0;
+						//right: 0; // -8px For some reason there is a slight layout shift on the image when it getst unstuck.
+					}
+				}
+			}
+
+		}
+
+		.sticky-content-background {
+			position: absolute;
+			top: unset;
+		}
+	}
+	// These are the styles to show/hide the lead and callout when their parent is active.
+	.sticky-content {
+		.sticky-content-section {
+			&:not(.active) {
+				.sticky-content-lead {
+					> * {
+						@include mq(lg, min, width) {
+							opacity: 0;
+							pointer-events: none;
+						}
+					}
+				}
+
+				.sticky-content-callout {
+					> * {
+						@include mq(lg, min, width) {
+							opacity: 0;
+							//width: 0;
+							height: 0;
+							padding: 0;
+							overflow: hidden;
+							z-index: 1;
+							//pointer-events: none;
+						}
+
+						> * {
+							@include mq(lg, min, width) {
+								opacity: 0;
+							}
+						}
+					}
+				}
+			}
+
+			&.active {
+				.sticky-content-lead {
+					> * {
+						@include mq(lg, min, width) {
+							opacity: 1;
+						}
+					}
+				}
+
+				.sticky-content-callout {
+					> * {
+						@include mq(lg, min, width) {
+							opacity: 1;
+						}
+					}
+				}
+			}
+		}
+	}
+	// The end section. Split content. Nothing Fancy here.
+	.split-content {
+		max-width: 100%;
+
+		&-section {
+			@include mq(lg, min, width) {
+				display: grid;
+				grid-template-areas: "main aside";
+				grid-template-columns: repeat(2, 1fr);
+				grid-template-rows: auto;
+				column-gap: $column-gap-lg;
+			}
+
+			@include mq(xl, min, width) {
+				column-gap: $column-gap-xl;
+			}
+		}
+
+		&-main {
+			grid-area: main;
+			@include pb-10;
+			padding-left: 5.62vw;
+
+			@include mq(lg, max, width) {
+				padding-right: 5.62vw;
+			}
+
+			@include mq(lg, min, width) {
+				@include pt-10;
+			}
+		}
+
+		&-aside {
+			grid-area: aside;
+		}
+	}
+}

@@ -1,0 +1,9 @@
+.unl {
+    .adm-bg {
+        &-darker-gray-at-dark {
+             @media (prefers-color-scheme: dark) {
+                background-color: #424240 !important;
+            }
+        }
+    }
+}

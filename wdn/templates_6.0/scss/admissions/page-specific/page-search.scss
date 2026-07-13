@@ -1,0 +1,18 @@
+﻿/* + outgoing footer links ( except address )
++ QA WDN message
++ mobile nav menu
+*/
+#dcf-footer > div.dcf-relative > div.dcf-wrapper:nth-child(1) > div:nth-child(2) > *:nth-child(n+2),
+#dcf-footer div.unl-wdn-qa,
+#dcf-nav-toggle-group {
+	display: none;
+}
+
+/* wdn elements that dont make sense for this type of endpoint */
+#dcf-idm,
+#dcf-search,
+#dcf-header > div.dcf-header-global > ul,
+#chat-form,
+#visitorChat {
+	display: none !important;
+}

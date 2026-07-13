@@ -1,0 +1,38 @@
+.adm-list {
+    &-striped {
+        list-style: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E");
+        padding-left: 0;
+        
+        >li {
+            @include pt-3;
+            @include pb-3;
+            @include pl-4;
+            @include pr-4;
+            margin-bottom: 0;
+            border-top: 1px solid var(--b-light-gray);
+
+            &:nth-of-type(2n) {
+                background-color: var(--bg-table-stripe);
+            }
+
+            &:last-child {
+                border-bottom: 1px solid var(--b-light-gray);
+            }
+        }
+    }
+}
+
+//For when the group of items you want striped isn't a list
+.adm-group {
+    &-striped {
+        .adm-group-item {
+            border-bottom: 1px solid var(--b);
+
+            &:nth-child(2n){
+                background-color: var(--bg-table-stripe);
+            }
+        }
+    }
+}
+
+

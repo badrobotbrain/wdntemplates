@@ -1,0 +1,65 @@
+﻿// ToDo: This file can be removed
+.adm-background-texture {
+	&-lightgray-halftone {
+		background-image: url('../images/bg/bg-lightgray-halftone.gif');
+		background-position: top center;
+		background-repeat: repeat-y;
+		background-size: 100% auto;
+
+		@media (prefers-color-scheme: dark) {
+			background-image: url('../images/bg/bg-black-halftone.gif');
+		}
+
+		@include mq(sm, max, width) {
+			background-size: 150% auto;
+		}
+	}
+
+	&-crimson-halftone {
+		background-image: url('../images/bg/bg-crimson-halftone.gif');
+		background-color: $brand-alpha;
+		background-position: top center;
+		background-repeat: repeat-y;
+		background-size: 100% auto;
+
+		@include mq(sm, max, width) {
+			background-size: 150% auto;
+		}
+	}
+
+	&-scarlet-plaid {
+		background-image: url('../images/bg/bg-pattern-scarlet-plaid.png');
+		background-color: $brand-alpha;
+		background-repeat: repeat;
+	}
+
+	
+}
+
+.adm-bg-tile-major-illustration {
+	background-image: url('../images/bg/bg-tile-major-illustrations.gif');
+	background-position: top center;
+	background-repeat: repeat;
+}
+
+//Extra dot patterns to fill out the ones available from UNL
+[class*="adm-bg-dots-"] {
+	background-size: .56rem !important;
+}
+.adm-bg-dots {
+
+	&-dark-gray {
+		background-image: url('../images/bg/bg-dots-dark-gray.svg') !important;
+	}
+}
+
+
+// HELPERS FOR BACKGROUND DOT-PATTERNS THAT ARE USED ON UNL.EDU TOP-LEVEL
+.adm-shadow-dots-l {
+	transform: translate(-1.78em,1em);
+}
+
+.adm-shadow-dots-r {
+	transform: translate(1.78em,1em);
+}
+

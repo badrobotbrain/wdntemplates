@@ -1,0 +1,24 @@
+// A button styled like a link, mostly useful when you want a modal trigger to look like a link
+
+.unl button.adm-btn-as-link {
+    padding: 0;
+    border: 0;
+    background-color: transparent;
+    color: var(--link);
+
+    &:hover {
+        color: var(--hover);
+    }
+
+    &:active {
+        color: var(--active);
+      }
+
+      &:focus {
+        outline: 2px solid var(--focus-outline);
+      }
+
+      &:focus:not(:focus-visible) {
+        outline: 3px solid transparent;
+      }
+}

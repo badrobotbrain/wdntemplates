@@ -1,0 +1,139 @@
+// This is the card style used on the Homepage's Why Nebraska section
+// ToDo this can be removed. We aren't using this style anymore.
+.adm-card-image-gradient {
+    position: relative;
+    z-index: 3;
+    background-color: $brand-beta;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 0 6px rgba($black, 0.2);
+    // This creates the innner border on the card. We used an inset shadow instead of a border to prevent elements shifting during the hover effect
+    &::before {
+        content: ' ';
+        z-index: 3;
+        position: absolute;
+        pointer-events: none;
+        top: 3px;
+        bottom: 3px;
+        left: 3px;
+        right: 3px;
+        border-radius: 4px;
+        box-shadow: inset 0px 0px 0px 2px $brand-alpha;
+        transition: all 300ms ease-in-out;
+        //Dark Mode Styles
+        @media (prefers-color-scheme: dark) {
+            box-shadow: inset 0px 0px 0px 2px $brand-beta;
+        }
+    }
+
+    &:hover,
+    &:focus,
+    &:focus-within {
+        &::before {
+            box-shadow: inset 0px 0px 0px 3px $brand-alpha;
+            //Dark Mode Styles
+            @media (prefers-color-scheme: dark) {
+                box-shadow: inset 0px 0px 0px 3px $brand-beta;
+            }
+        }
+    }
+
+    .adm-card {
+        &-content {
+            position: absolute;
+            z-index: 2;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            display: flex;
+            flex-flow: column nowrap;
+            justify-content: flex-end;
+            align-items: center;
+            text-align: center;
+            @include p-6;
+
+            @include mq (sm, min, width) {
+                @include p-7;
+            }
+
+            @include mq (1024px, min, width) {
+                @include pl-5;
+                @include pr-5;
+            }
+
+            @include mq (lg, min, width) {
+                @include pl-6;
+                @include pr-6;
+            }
+
+            > * {
+                position: relative;
+                z-index: 2;
+            }
+            // This is the gradient overlay on the card image
+            &::before {
+                content: ' ';
+                z-index: 1;
+                position: absolute;
+                pointer-events: none;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                opacity: 1;
+                background: rgba($brand-beta, 0.6);
+                background: linear-gradient(0deg, rgba($brand-beta, 0.9) 35%, rgba($brand-beta, 0) 75%);
+                //Dark Mode Styles
+
+                @media (prefers-color-scheme: dark) {
+                    background-color: rgba($darkest-gray, 0.6);
+                    background: linear-gradient(0deg, rgba($darkest-gray, 0.9) 35%, rgba($darkest-gray, 0) 75%);
+                }
+            }
+            // This is the white overlay that comes in on hover. Opacity is zero on normal and one on hover
+            &::after {
+                content: ' ';
+                z-index: 1;
+                position: absolute;
+                pointer-events: none;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                opacity: 0;
+                background: rgba($brand-beta, 0.6);
+                transition: all 450ms ease-in-out;
+
+                @media (prefers-color-scheme: dark) {
+                    background-color: rgba($darkest-gray, 0.6);
+                }
+            }
+
+            &:hover,
+            &:focus,
+            &:focus-within {
+                &::after {
+                    opacity: 1;
+                }
+            }
+        }
+
+        &-heading {
+            @include txt-h5;
+            @include lh-3;
+
+            @include mq(425px, min, width) {
+                @include txt-h4;
+            }
+
+            @include mq(1024px, min, width) {
+                @include txt-h6;
+            }
+
+            @include mq(lg, min, width) {
+                @include txt-h5;
+            }
+        }
+    }
+}

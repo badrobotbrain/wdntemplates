@@ -1,0 +1,129 @@
+// Used on the Admitted Student Day Confetti Hero
+
+/* Variables
+NOTES
+--------------------------------------------- */
+// Aspect Ratio Media Queries
+// @media (max-aspect-ratio: 3/4) { /*mobile*/
+// 	background-color: maroon;
+// }
+// @media (min-aspect-ratio: 3/4) and (max-aspect-ratio: 1/1) { /*tablet vert*/
+// 	background-color: orange;
+// }
+// @media (min-aspect-ratio: 1/1) and (max-aspect-ratio: 4/3) { /*weird desktop size*/
+// 	background-color: green;
+// }
+// @media (min-aspect-ratio: 4/3) { /*desktop*/
+// 	background-color: blue;
+// }
+
+
+/* Variables
+--------------------------------------------- */
+// Mobile Height
+:root {
+	--adm-parallax-hero-height: calc(100vh - 5.160493824rem);
+}
+
+// Tablet+ Height
+@media (min-width: 74.83em) {
+	:root {
+		--adm-parallax-hero-height: calc(80vh - 120px);
+	}
+}
+
+
+/* Body class to adjust elements outside of the hero like the Main Content
+--------------------------------------------- */
+.unl {
+
+	&.adm-layout-hero-parallax {
+		.dcf-header {
+			position: relative;
+			z-index: 1;
+			background: var(--bg-body);
+		}
+	
+		.dcf-main {
+			position: relative;
+		}
+	
+		.dcf-main-content {
+			background-color: var(--bg-body);
+			position: relative;
+			z-index: 1;
+		}
+
+		/* Parallax Hero base styles
+		--------------------------------------------- */
+		.adm-hero {
+			&.adm-hero-parallax {
+				position: relative;
+				overflow: hidden;
+				height: var(--adm-parallax-hero-height);
+				max-height: var(--adm-parallax-hero-height);
+		
+				.adm-parallax-wrapper {
+					width: 100%;
+					overflow: hidden;
+					position: relative;
+					z-index: 0;
+					display: grid;
+					grid-template-columns: 1fr;
+					grid-template-areas: "hero-wrap";
+					justify-content: stretch;
+					align-items: stretch;
+				}
+		
+				.adm-parallax-overlay {
+					grid-area: hero-wrap;
+					display: grid;
+					grid-template-columns: 1fr;
+					grid-template-rows: 1fr;
+					justify-content: stretch;
+					align-items: center;
+					overflow: hidden;
+					position: relative;
+					z-index: 99;
+				}
+		
+				.adm-parallax-layer {
+					grid-area: hero-wrap;
+					width: 100%;
+					position: fixed;
+					z-index: 0;
+					height: var(--adm-parallax-hero-height);
+					width: 100%;
+		
+					// Reduced motion to get parallaxed elements to align when GSAP scrollTrigger is disabled
+					@media (prefers-reduced-motion) {
+						position: relative;
+					  }
+					  
+					&.adm-parallax-layer-foreground {
+						z-index: 2;
+					}
+		
+					&.adm-parallax-layer-base {
+						z-index: 1;
+					}
+		
+					&.adm-parallax-layer-background {
+						z-index: -1;
+					}
+		
+					&.adm-parallax-layer-deep {
+						z-index: -2;
+					}
+		
+					.adm-parallax-layer-base {
+						position: relative;
+						z-index: -5;
+					}
+				}
+		
+			}
+		}
+	}
+	
+}

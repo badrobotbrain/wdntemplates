@@ -1,0 +1,36 @@
+// This is used for the Events layout. With the volume of pages we have under that node, it's easier to handle the layout with a single style sheet.
+.adm-layout-section-main-sidebars-right {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas: 
+        "aside-one"
+        "main-content"
+        "aside-two";
+    @include row-gap-6;
+
+    @include mq(md, min, width) {
+        grid-template-columns: 1fr 33% ;
+        grid-template-rows: auto 1fr;
+        grid-template-areas: 
+            "main-content aside-one"
+            "main-content aside-two";
+        column-gap: 5.62vw;
+    }
+
+    @include mq(xl, min, width) {
+        grid-template-columns: 1fr 25%;
+    }
+
+    .adm-block-sidebar-one {
+        grid-area: aside-one;
+    }
+
+    .adm-block-sidebar-two {
+        grid-area: aside-two;
+    }
+
+    .adm-block-content {
+        grid-area: main-content;
+    }
+}

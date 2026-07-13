@@ -1,0 +1,84 @@
+// Layout for the 23-24 scholarship filters
+// Used on the Major filters too
+.adm-grid-scholarship-filters {
+    //background-color: lightgreen;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas: "section-primary" "section-secondary";
+    column-gap: 3.16em;
+    row-gap: 1.78em;
+    justify-content: start;
+    align-items: start;
+
+    @include mq(lg, min, width) {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas: 
+        "section-primary section-secondary";
+    }
+
+    @include mq(lg, min, width) {
+        grid-template-columns: 3fr 1fr;
+        grid-template-areas: 
+        "section-primary section-secondary";
+    }
+
+    @include mq(xl, min, width) {
+        grid-template-columns: 4fr 1fr;
+        grid-template-areas: 
+        "section-primary section-secondary";
+    }
+
+    .adm-grid-section-primary {
+        //background-color: lemonchiffon;
+        grid-area: section-primary;
+    }
+
+    .adm-grid-section-secondary {
+        //background-color: lightblue;
+        grid-area: section-secondary;
+    }
+    
+    .adm-grid-scholarship-filter-list {
+        display: grid;
+        //grid-auto-flow: column;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        column-gap: 1.78em;
+        row-gap: .75em;
+
+        @include mq(sm, min, width) {
+            grid-auto-flow: column;
+            grid-template-columns: repeat(2, 1fr);
+            grid-template-rows: repeat(6, 1fr);
+        }
+
+        @include mq(md, min, width) {
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(4, 1fr);
+        }
+
+        @include mq(xl, min, width) {
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+        }    
+    }
+
+    .adm-grid-section-secondary {
+        display: grid;
+        column-gap: 1.78em;
+        row-gap: 1.78em;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+
+        @include mq(sm, min, width) {
+            grid-template-columns: repeat(2, 1fr);
+            align-items: end;
+        }
+
+        @include mq(lg, min, width) {
+            grid-template-columns: 1fr;
+            align-items: start;
+        }
+    }
+}

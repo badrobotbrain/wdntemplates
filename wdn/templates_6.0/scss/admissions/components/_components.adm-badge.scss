@@ -1,0 +1,47 @@
+.adm-badge {
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+    padding: 
+        var(--ms-6) 
+        var(--ms-4)
+        var(--ms-6) 
+        var(--ms-4);
+    line-height: 1;
+    border-radius: var(--radius-md);
+    border-radius: 3px;
+    background-color: var(--bg-lighter-gray);
+    color: var(--heading);
+    
+    &-pill {
+        border-radius: var(--ms05);
+        padding-left: var(--ms-2);
+        padding-right: var(--ms-2);
+    }
+
+    &-blue {
+        background-color: var(--bg-brand-eta);
+        color: #fefdfa;
+    }
+
+    &-dark-gray {
+        background-color: $dark-gray;
+        color: #fefdfa;
+    }
+
+    &-scarlet {
+        background-color: var(--bg-brand-alpha);
+        color: #fefdfa;
+    }
+
+    > svg {
+        height: 0.84em;
+        width: auto;
+        overflow: visible;
+        @include mr-1;
+
+        > * {
+            stroke-width: 1.5px !important;
+        }
+    }
+}

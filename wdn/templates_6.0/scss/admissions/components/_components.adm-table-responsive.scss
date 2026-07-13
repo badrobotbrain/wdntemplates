@@ -1,0 +1,26 @@
+//Polish styles for DCF responsive tables
+
+.unl {
+    // Clean up spacing on responsive table default styles
+    .dcf-table.dcf-table-responsive.adm-table-polished {
+        tr {
+            @include mq(md, max, width) {
+                padding-top: var(--ms-2);
+            }
+        }
+
+        th {
+            @include mq(md, max, width) {
+                padding-top: 0;
+                padding-bottom: 0;
+            }
+        }
+
+        td {
+            @include mq(md, max, width) {
+                padding-top: 0;
+                padding-bottom: 0;
+            }
+        }
+    }
+}

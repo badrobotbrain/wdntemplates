@@ -1,0 +1,67 @@
+﻿// ToDo: This can be removed. It's no longer in use.
+
+.adm-stat-grid-images {
+	display: grid;
+	grid-gap: 5px;
+	grid-template-columns: 1fr;
+
+	@include mq(sm, min, width) {
+		grid-template-columns: repeat(2,1fr);
+	}
+
+	@include mq(md, min, width) {
+		grid-template-columns: repeat(4,1fr);
+	}
+
+	> li {
+		display: grid;
+		grid-template-areas: "stat-item";
+		background-color: black;
+		margin-bottom: 0;
+
+
+		> * {
+			grid-area: stat-item;
+			justify-self: stretch;
+			align-self: stretch;
+		}
+
+		&::before {
+			content: '';
+			background-color: rgba(0,0,0, 0.6);
+			grid-area: stat-item;
+			justify-self: stretch;
+			align-self: stretch;
+			z-index: 1;
+		}
+
+		.stat-content {
+			z-index: 1;
+			display: grid;
+			grid-template-columns: 1fr;
+			grid-template-rows: auto 50%;
+			@include p-4;
+			text-align: center;
+			color: $brand-beta;
+
+			> * {
+				display: block;
+			}
+
+			.stat-value {
+				@include txt-xl;
+				@include lh-3;
+				font-weight: bold;
+				align-self: end;
+			}
+
+			.stat-description {
+				@include txt-sm;
+				@include lh-3;
+			}
+		}
+
+		.stat-image {
+		}
+	}
+}

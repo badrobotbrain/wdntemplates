@@ -1,0 +1,23 @@
+﻿// ToDo: This can be removed.
+
+//_objects.layouts-grids-gallery.scss
+.adm-gallery-grid {
+
+	&-sm1-md2 {
+		display: grid;
+		grid-template-columns: 1fr;
+		grid-template-rows: auto;
+
+		@include mq(md, min, width) {
+			grid-template-columns: repeat(2, 1fr);
+		}
+
+		@include mq(lg, min, width) {
+			grid-template-columns: 1fr;
+		}
+
+		@include mq(1400, min, width) {
+			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+}

@@ -1,0 +1,15 @@
+﻿// ToDo: This file can be removed
+
+.adm-bg {
+	&-cream90 {
+		background-color: rgba($brand-beta, 0.9) !important;
+		//Dark Mode Styles
+		@media (prefers-color-scheme: dark) {
+			background-color: rgba($darkest-gray, 0.9) !important;
+		}
+	}
+
+	&-navy {
+		background-color: #001738;
+	}
+}

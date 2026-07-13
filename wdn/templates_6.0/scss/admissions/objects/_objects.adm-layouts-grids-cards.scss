@@ -1,0 +1,135 @@
+// Utilitiy classes to define basic card grid layouts
+.adm-card-grid {
+    margin-bottom: 0;
+    list-style-type: none;
+    display: grid;
+    @include col-gap-vw;
+    @include row-gap-7;
+    justify-content: center;
+    
+    &-minmax {
+        grid-template-columns: 1fr;
+
+        @include mq(md, min, width) {
+            grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+        }
+    }
+
+    &-1fr {
+        grid-template-columns: 1fr;
+    }
+
+    &-sm1-md2-lg3 {
+        grid-template-columns: 1fr;
+        @include row-gap-5;
+
+        @include mq(md, min, width) {
+            grid-template-columns: repeat(2, 1fr);
+            @include row-gap-6;
+        }
+
+        @include mq(lg, min, width) {
+            grid-template-columns: repeat(3, 1fr);
+            @include row-gap-7;
+        }
+
+        @include mq(1900px, min, width) {
+            grid-template-columns: repeat(4, 1fr);
+        }
+    }
+
+    &-sm1-md2-2xl3 {
+        grid-template-columns: 1fr;
+        @include row-gap-5;
+
+        @include mq(md, min, width) {
+            grid-template-columns: repeat(2, 1fr);
+            @include row-gap-6;
+        }
+
+        @include mq(1900px, min, width) {
+            grid-template-columns: repeat(3, 1fr);
+        }
+    }
+
+    &-sm1-md2-2xl4 {
+        grid-template-columns: 1fr;
+        @include row-gap-5;
+
+        @include mq(md, min, width) {
+            grid-template-columns: repeat(2, 1fr);
+            @include row-gap-6;
+        }
+
+        @include mq(1900px, min, width) {
+            grid-template-columns: repeat(4, 1fr);
+        }
+    }
+
+    &-sm1-md2-lg4 {
+        grid-template-columns: 1fr;
+        @include row-gap-5;
+
+        @include mq(sm, min, width) {
+            grid-template-columns: repeat(2, 1fr);
+            @include row-gap-6;
+        }
+
+        @include mq(lg, min, width) {
+            grid-template-columns: repeat(4, 1fr);
+            @include row-gap-7;
+        }
+    }
+
+    &-sm1-md2-xl4 {
+        grid-template-columns: 1fr;
+        @include row-gap-5;
+
+        @include mq(sm, min, width) {
+            grid-template-columns: repeat(2, 1fr);
+            @include row-gap-6;
+        }
+
+        @include mq(xl, min, width) {
+            grid-template-columns: repeat(4, 1fr);
+            @include row-gap-7;
+        }
+    }
+
+    &-sm1-md2 {
+        grid-template-columns: minmax(280PX, 400px);
+        // Against WDN breakpoint recommendations, this layout changes at the size specific to ipads in landscape orientation
+        @include mq(1024px, min, width) {
+            grid-template-columns: repeat(2,minmax(280px, 480px));
+        }
+    }
+
+    &-sm1-md3 {
+        grid-template-columns: minmax(280PX, 400px);
+        // Against WDN breakpoint recommendations, this layout changes at the size specific to ipads in landscape orientation
+        @include mq(1024px, min, width) {
+            grid-template-columns: repeat(3,minmax(280px, 480px));
+        }
+    }
+
+    &-sm1-lg3 {
+        grid-template-columns: minmax(280PX, 56.12rem);
+        @include mq(lg, min, width) {
+            grid-template-columns: repeat(3,minmax(280px, 480px));
+        }
+    }
+
+    > li {
+        margin: 0;
+        list-style: none;
+    }
+
+    &-cq { //Initializes container query 
+        container: card-grid / inline-size;
+    }
+}
+
+// sometimes you need to make an element exactly the same size as the card grid - mb
+.adm-w-card-max {
+    max-width: calc(480px * 3 + 3.16049vw + 3.16049vw);
+}

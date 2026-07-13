@@ -1,0 +1,131 @@
+﻿// Used on Scholarship page
+
+// Color mix for the inactive control hover state.
+$mix-light-blue: mix($brand-eta, $lightest-gray);
+.unl {
+	.adm-filter-btn {
+		display: grid;
+		grid-template-columns: 1.5em auto;
+		grid-template-rows: 1fr;
+		grid-template-areas: "icon label";
+		align-items: center;
+		width: fit-content;
+		color: var(--btn-secondary) !important;
+		text-decoration: none;
+		border-radius: 3px;
+		box-shadow: 0 0 0 0 var(--bg-body);
+		transition: box-shadow .2s ease-out,-webkit-box-shadow .2s ease-out;
+	
+		&:focus,
+		&:focus-within {
+			box-shadow: 0 0 0 3px var(--bg-body),0 0 0 5px var(--b-input-focus);
+		}
+	
+		@media (hover: hover) {
+			&:hover {
+				//color: $brand-eta !important;
+				color: var(--btn-secondary-tertiary-hover);
+	
+				.adm-filter-btn-label {
+					background-color: var(--bg-btn-secondary-tertiary-hover);
+				}
+			}
+		}
+	
+		&-input {
+			grid-area: icon;
+			opacity: 0;
+		}
+	
+		&-label {
+			grid-column-start: icon;
+			grid-column-end: label;
+			grid-row: 1;
+			border-width: 2px;
+			border-style: solid;
+			border-radius: 3px;
+			@include p-1;
+			padding-left: 1.42188em;
+			@include txt-sm;
+			line-height: 1;
+			cursor: pointer;
+			z-index: 1;
+			transition: all .25s ease-in-out;
+			background-color: var(--bg-btn-secondary);
+			border-color: currentColor;
+			color: inherit;
+		}
+	
+		&-icon {
+			grid-area: icon;
+			display: flex;
+			align-items: center;
+			justify-content: flex-start;
+			@include pl-1;
+			padding-bottom: 0.11em;
+			z-index: 2;
+			color: inherit;
+			opacity: 1;
+			transition: all .25s ease-in-out;
+		}
+	
+		.adm-filter-btn-input {
+			&:not(checked) ~ {
+	
+				& .adm-filter-btn-label {
+				}
+	
+				& .adm-filter-btn-icon {
+	
+					&.inactive {
+						opacity: 1;
+					}
+	
+					&.active {
+						opacity: 0;
+					}
+	
+					&.deactive {
+						opacity: 0;
+					}
+				}
+			}
+	
+			&:checked ~ {
+	
+				& .adm-filter-btn-label {
+					background-color: var(--bg-btn-primary);
+					border-color: var(--b-btn-primary);
+					color: var(--btn-primary);
+	
+					@media (hover: hover) {
+						&:hover {
+							background-color: var(--bg-btn-primary-hover);
+						}
+					}
+				}
+	
+				& .adm-filter-btn-icon {
+					color: var(--btn-primary);
+	
+					svg {
+						overflow: visible;
+						stroke-width: 1.5;
+					}
+	
+					&.inactive {
+						opacity: 0;
+					}
+	
+					&.active {
+						opacity: 1;
+					}
+	
+					&.deactive {
+						opacity: 0;
+					}
+				}
+			}
+		}
+	}
+}

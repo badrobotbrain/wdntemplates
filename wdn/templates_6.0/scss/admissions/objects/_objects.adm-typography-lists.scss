@@ -1,0 +1,36 @@
+﻿//Extending the styles of WDN lists with changes that have become repetative
+
+.dcf-list-bare {
+	// ToDo: This can be removed
+	// This collapses the top margin of the list and the bottom margin of the list items
+	&.adm-bare-list-condensed {
+		@include mt-0;
+
+		> li {
+			@include mb-0;
+		}
+	}
+
+	// ToDo: This can be removed
+	&.adm-bare-list-items-extended {
+		// Adds extra margin to the bottom of the list items
+		> li {
+			@include mb-5;
+		}
+	}
+
+	// Styles the list similar to dcf-inline except it displays the items in flex to allow items to go full-width
+	&.adm-meta-list {
+		display: flex;
+		flex-flow: row wrap;
+		justify-content: flex-start;
+		align-items: flex-start;
+		@include mt-0;
+		@include mb-3;
+		@include txt-sm;
+
+		> li:not(:last-child) {
+			@include mr-3;
+		}
+	}
+}

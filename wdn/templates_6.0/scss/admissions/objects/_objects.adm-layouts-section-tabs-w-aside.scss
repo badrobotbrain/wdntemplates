@@ -1,0 +1,33 @@
+//This is a custom layout to account for a flex+grid rendering bug in Safari 16.4 - MB
+
+.adm-section-tabs-w-aside {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-row-gap: 3.16em;
+    grid-template-areas: "tab-nav" "tab-content" "tab-aside";
+
+    @include mq(lg, min, width) {
+        grid-template-columns: 67% auto;
+        grid-column-gap: 3.16vw;
+        grid-template-areas: "tab-nav tab-nav" "tab-content tab-aside";
+    }
+
+    @include mq(xl, min, width) {
+        grid-column-gap: 4.21em;
+    }
+
+    .adm-grid-area {
+        &-tab-nav {
+            grid-area: tab-nav;
+        }
+
+        &-tab-content {
+            grid-area: tab-content;
+        }
+
+        &-tab-aside {
+            grid-area: tab-aside;
+        }
+    }
+}

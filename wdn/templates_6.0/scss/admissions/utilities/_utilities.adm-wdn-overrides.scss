@@ -1,0 +1,77 @@
+// A minimal number of "fixes" to resolve conflicts between the admissions site and WDN styles
+// Every effort should be made to get Admissions looking right with WDN styles, but sometimes there is a conflict. This is where we will resolve them.
+
+// This also makes the Main Form go full-width by applying the dcf-bleed styles directly to our content's main wrapper
+.dcf-wrapper {
+    &:focus,
+    &:focus-within {
+        outline: none;
+    }
+
+    > #aspnetForm.main-form {
+        left: 50%;
+        margin-left: -50vw;
+        margin-right: -50vw;
+        position: relative;
+        right: 50%;
+        width: 100vw;
+        margin-bottom: 0;
+        outline: none;
+    
+        &:focus {
+            outline: none;
+        }
+    }
+}
+
+// Fixes double links in th Apply/Give/Visit cta header menu 
+#dcf-visit-options li:last-child,
+#dcf-apply-options li:last-child,
+#dcf-give-options li:last-child,
+#dcf-nav-menu-child > ul.dcf-list-bare > li > ul > li:last-child {
+    display: none !important;
+}
+
+ul.dcf-cta.dcf-cta-nav ul.dcf-list-cta > li:last-child {
+    display: none !important;
+}
+
+// Move the Footer above other elements with defined z-indexes 
+#dcf-footer {
+    position: relative;
+    z-index: 10;
+}
+
+// Remove DCF Hero Bottom Padding
+// 
+.unl .dcf-hero.dcf-hero-default {
+    padding-bottom: 0 !important;
+    overflow-y: auto;
+
+    .dcf-breadcrumbs {
+        margin-bottom: 0;
+        
+        >ol {
+            @include mq(md, min, width) {
+                margin-bottom: 1.33em;
+            }
+        }
+    }
+
+    .dcf-page-title {
+        margin-bottom: 1.33em;
+    }
+}
+
+//Hides the Breadcrumbs. Useful for search pages
+.adm-nocrumbs {
+    .dcf-breadcrumbs-wrapper {
+        display: none !important;
+    }
+}
+
+// disable Alerts
+html.adm-disable-dcf-alerts #unlalert {
+	display: none !important;
+	visibility: hidden;
+}

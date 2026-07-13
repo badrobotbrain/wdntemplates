@@ -1,0 +1,24 @@
+﻿.adm-form-name-row {
+	//background-color: pink;
+	grid-template-columns: auto 7.49em;
+	grid-template-areas:
+		"fname midinitial" "lname lname";
+
+	@include mq(md, min, width) {
+		grid-template-columns: auto 7.49em auto;
+		grid-template-areas:
+			"fname midinitial lname";
+	}
+
+	.adm-form-fname {
+		grid-area: fname;
+	}
+
+	.adm-form-midinitial {
+		grid-area: midinitial;
+	}
+
+	.adm-form-lname {
+		grid-area: lname;
+	}
+}

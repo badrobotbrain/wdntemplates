@@ -1,0 +1,28 @@
+﻿.unl {
+	.adm-circle {
+		&-at-md {
+			@include mq (md, min, width) {
+				border-radius: 50% !important;
+			}
+		}
+	
+		&-at-lg {
+			@include mq (lg, min, width) {
+				border-radius: 50% !important;
+			}
+		}
+	}
+	
+	.adm-squared {
+		border-radius: 0 !important;
+	}
+
+	.adm-rounded {
+		&-at-md {
+			@include mq (md, min, width) {
+				border-radius: 3px !important;
+			}
+		}
+	}
+}
+

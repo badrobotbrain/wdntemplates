@@ -1,0 +1,83 @@
+// Used on the PTK nomination form
+.unl {
+    .adm-list-sortable {
+        display: table;
+        border-collapse: collapse;
+        width: 100%;
+        margin-bottom: 0;
+
+        > li {
+            display: table-row;
+            border-top: 1px solid var(--b-light-gray);
+           
+            &:nth-child(2n){
+                background-color: var(--bg-table-stripe);
+            }
+
+            &:first-child {
+                border-top: none;
+            }
+
+            &.ui-sortable-handle {
+                cursor: move;
+            }
+
+            &.ui-sortable-helper {
+                cursor: grabbing !important;
+                background-color: var(--bg-brand-light-eta);
+                border: solid 1px var(--focus-outline);
+                border-radius: 3px;
+                box-shadow: 0 0 6px rgba($black, 0.2);
+
+            }
+            
+            > div {
+                padding: var(--ms00) var(--ms00);
+                display: table-cell;
+                vertical-align: middle;
+            }
+
+            //Styles for the first and last sorting buttons
+            &:first-child {
+                .adm-list-sortable-btn-grp {
+                    button:first-child {
+                        color: var(--b-input);
+                        cursor: not-allowed;
+                    }
+                }
+            }
+            
+            &:last-child {
+                .adm-list-sortable-btn-grp {
+                    button:last-child {
+                        color: var(--b-input);
+                        cursor: not-allowed;
+                    }
+                }
+            }
+        }
+
+        &-label {
+            font-weight: 700;
+            text-align: center;
+        }
+
+        &-btn-grp {
+            display: flex;
+            flex-flow: column;
+            align-items: center;
+            justify-content: center;
+            
+            > button {
+                display: block;
+                transform: scale(2, 1);
+                line-height: 1;
+
+                &:active {
+                    color: var(--active);
+                    filter: brightness(0.7);
+                }
+            }
+        }
+    }
+}

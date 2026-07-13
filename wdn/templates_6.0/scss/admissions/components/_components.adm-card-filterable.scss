@@ -1,0 +1,12 @@
+﻿.adm-card {
+	&-filterable {
+		
+		&:not(.visible) {
+			display: none;
+
+			> * {
+				display: none;
+			}
+		}
+	}
+}

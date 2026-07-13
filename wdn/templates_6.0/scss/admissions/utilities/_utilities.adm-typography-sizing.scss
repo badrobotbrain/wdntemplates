@@ -1,0 +1,79 @@
+﻿.unl {
+	.adm-txt {
+		&-sm {
+			&-sm-down {
+				@include mq(md, max, width) {
+					@include txt-sm;
+				}
+			}
+			
+			&-lg-up {
+				@include mq(lg, min, width) {
+					font-size: 0.8438em !important;
+				}
+			}
+		}
+
+		&-h2 {
+			&-sm-down {
+				@include mq(md, max, width) {
+					font-size: 1.78em !important;
+				}
+			}
+		}
+
+		&-h3 {
+			&-xs-down {
+				@include mq (380px, max, width) {
+					font-size: 1.78em !important;
+				}
+			}
+			
+			&-md-up {
+				@include mq (md, min, width) {
+					font-size: 1.78em !important;
+				}
+			}
+		}
+
+		&-xl {
+			&-lg-up {
+				@include mq(lg, min, width) {
+					font-size: 2.67em !important;
+				}
+			}
+		}
+
+		&-2xl {
+			&-md-up {
+				@include mq(md, min, width) {
+					font-size: 3.16em !important;
+				}
+			}
+
+			&-xl-up {
+				@include mq(xl, min, width) {
+					font-size: 3.16em !important;
+				}
+			}
+		}
+
+		&-4xl {
+			&-at-lg {
+				@include mq(lg, min, width) {
+					font-size: 4.74em !important;
+				}
+			}
+		}
+
+		// have to do this to override some !important declarations in WDN
+		// Using this in heroes.
+		&-h4-sm-h2-md {
+			@include txt-h4;
+
+			@include mq(md, min, width) {
+				font-size: 2em !important;
+			}
+		}
+	}
+}

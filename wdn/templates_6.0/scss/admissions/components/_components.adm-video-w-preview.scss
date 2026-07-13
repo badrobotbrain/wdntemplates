@@ -1,0 +1,321 @@
+//This component provides a cover image and descriptive heading for video embeds. 
+//Clicking the "Play" button on the preview pane will bring the embedded video forward. 
+//Clicking the "Close" button on the video pane will stop the video and bring the preview forward
+
+.adm-video{
+    //overflow: hidden;
+    background-color: $darkest-gray;
+
+    &-vertical {
+        aspect-ratio: 9 / 16;
+
+        .adm-video-embed {
+            aspect-ratio: 9 / 16;
+        }
+    }
+
+    &-horizontal {
+        aspect-ratio: 16 / 9;
+        
+        .adm-video-embed {
+            aspect-ratio: 16 / 9;
+        }
+    }
+
+    &-w-preview {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+        grid-template-areas: "wrapper";
+        justify-items: stretch;
+        align-items: stretch;
+
+        &:not(.adm-video-w-quote) {
+            overflow: hidden;
+        }
+        .adm-preview-pane {
+            grid-area: wrapper;
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: 1fr;
+            grid-template-areas: "content-pane";
+            justify-items: center;
+            align-items: center;
+            
+            > * {
+                position: relative;
+            }
+
+            .adm-preview-content {
+                grid-area: content-pane;
+                align-self: end;
+                justify-self: stretch;
+                z-index: 4;
+                display: flex;
+                flex-flow: column;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+                max-height: 45%;
+                @include gap-4;
+                @include p-4;
+                @include pb-6;
+                
+                
+                > :is(h1, h2, h3, h4, h5, h6) {
+                    color: $brand-beta !important;
+                    background-color: rgba($darkest-gray, 0.6);
+                    padding: .42em .56em;
+                    @include mb-0;
+                }
+                
+                > *:not(.adm-preview-quote) {
+                    color: $brand-beta;
+                }
+
+                > .adm-preview-quote {
+                    position: absolute;
+                    bottom: 0;
+                    width: calc(100% + 2em);
+                    text-align: left;
+                    border-width: 2px;
+                    border-top-width: 0px;
+                    border-style: solid;
+                    @include p-4;
+
+                    transform: translate(0,3.16em);
+
+                    @include mq(md, min, width) { 
+                        width: 125%;
+                    }
+
+                    > *:last-child {
+                        margin-bottom: 0;
+                    }
+
+                    &-left {
+                        
+                        @include mq(lg, min, width) {
+                            right: 0;
+                            border-right-width: 0px;
+                            transform: translate(-1.78em,1.78em);
+                        }
+                    
+                    }
+
+                    &-right {
+                        
+                        @include mq(lg, min, width) {
+                            left: 0;
+                            border-left-width: 0px;
+                            transform: translate(1.78em,1.78em);
+                        }
+                    }
+
+                    &-light {
+                        background-color: var(--bg-card);
+                        border-color: var(--bg-light-gray);
+                    }
+
+                    &-dark {
+                        background-color: var(--bg-brand-alpha);
+                        border-color: var(--bg-darker-gray);
+
+                        > * {
+                            color: #fefdfa !important;
+                        }
+                    }
+                }
+                
+            }
+            
+            .adm-btn-video-play {
+                grid-area: content-pane;
+                z-index: 5;
+                position: absolute;
+                top: 0;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                display: grid;
+                align-items: center;
+                justify-content: center;
+                background-color: unset;
+                border: none;
+
+                
+                //margin-top: 60px;
+
+                > svg {
+                    margin-top: var(--ms09);
+                    overflow: visible;
+                    background: white;
+                    padding: var(--ms-4);
+                    width: var(--ms08);
+                    height: var(--ms08);
+                    border-radius: 50%;
+                    transition: background-color .4s ease-out,
+                        border-color .4s ease-out, 
+                        box-shadow .4s ease-out,color .4s ease-out,-webkit-box-shadow .4s ease-out;
+                    border: 1px solid currentColor;
+                    background-color: var(--bg-btn-inverse-primary);
+                    color: var(--btn-inverse-primary);
+                }
+
+                &:not(:disabled):active, 
+                &:not(:disabled):hover {
+                    background-color: unset;
+                    border-color: unset;
+                    
+                    > svg {
+                        background-color: #fff;
+                        border-color: #fff;
+                    }
+                }
+
+                &:focus {
+                    box-shadow: unset;
+                    
+                    > svg {
+                        -webkit-box-shadow: 0 0 0 3px var(--b-input-focus),0 0 0 5px #ebebea;
+                        box-shadow: 0 0 0 3px var(--b-input-focus),0 0 0 5px #ebebea;
+                    }
+                }
+
+                &::active {
+                    > svg {
+                          box-shadow: 0 0 0 3px #9d0000,0 0 0 5px #ebebea;
+                    }
+                }
+
+
+            }
+
+            .adm-preview-overlay {
+                grid-area: content-pane;
+                align-self: stretch;
+                justify-self: stretch;
+                z-index: 3;
+                
+                &::before {
+                    content: ' ';
+                    z-index: -1;
+                    position: absolute;
+                    pointer-events: none;
+                    top: 0;
+                    bottom: 0;
+                    left: 0;
+                    right: 0;
+                    opacity: 0.8;
+                    background: linear-gradient(0deg, rgba($darkest-gray, 0.4) 6%, rgba($darkest-gray, 0) 35%);
+                    transition: all 400ms ease-in;
+                }
+
+                &::after {
+                    content: ' ';
+                    z-index: 1;
+                    position: absolute;
+                    pointer-events: none;
+                    top: 0.5rem;
+                    bottom: 0.5rem;
+                    left: 0.5rem;
+                    right: 0.5rem;
+                    opacity: 0;
+                    box-shadow: inset 0px 0px 0px 2px rgba($brand-beta, 0.5);
+                    transition: all 300ms ease-in;
+                }
+            }
+
+            .adm-preview-image {
+                grid-area: content-pane;
+                align-self: stretch;
+                justify-self: stretch;
+                z-index: 1;
+                overflow: hidden;
+                
+                > img {
+                    display: block;
+                    object-fit: cover;
+                    transform: scale(1.01); // The thumb is blown up just a hair to prevent the background color from leaking around the edges
+                    transition: all 300ms ease-in-out;
+                    width: 100%;
+                }
+            }
+
+            &:hover,
+            &:focus,
+            &:focus-within {
+                .adm-preview-overlay {
+                    &::before {
+                        opacity: 1;
+                    }
+                    &::after {
+                        opacity: 1;
+                        box-shadow: inset 0px 0px 0px 3px rgba($brand-beta, 0.9);
+                    }
+                }
+                .adm-preview-image {
+                    > img{
+                        transform: scale(1.1);
+                    }
+                }
+            }
+        }
+
+        &.adm-video-vertical .adm-preview-pane .adm-preview-content {
+            justify-content: flex-start;
+            @include pb-6;
+        }
+
+        .adm-video-pane {
+            overflow: hidden;
+            grid-area: wrapper;
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: 1fr;
+            grid-template-areas: "video-pane";
+            opacity: 0; // for demo Change to 0 in final
+            transition: opacity 200ms ease-in;
+
+            .adm-btn-video-close {
+                grid-area: video-pane;
+                z-index: 2;
+                justify-self: end;
+                align-self: start;
+                @include m-4;
+                @include mt-8;
+
+            }
+
+            .adm-video-embed {
+                grid-area: video-pane;
+                z-index: 1;
+                justify-self: start;
+                align-self: start;
+                width: 100%;
+                height: auto;
+                border-width: 0;
+            }
+        }
+
+        &.adm-video-active .adm-video-pane {
+            opacity: 1;
+            z-index: 3;
+        }
+    }
+
+}
+
+.adm-video-w-quote-spacing-fix { //Does exactly what it sounds like it should do. Adds a bottom margin on the video's parent to account for the offset quote
+    margin-bottom: 3.16em;
+
+    @include mq(md, min, width) {
+        margin-bottom: 1.78em;
+    }
+
+}

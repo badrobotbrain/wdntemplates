@@ -1,0 +1,17 @@
+.adm-event-teaser {
+    display:grid;
+    grid-template:"a b" auto "a c" 1fr/3.16em 1fr;
+    @include row-gap-1;
+    
+    &-title {
+        grid-area:b;
+    }
+
+    &-date {
+        grid-area:a;
+    }
+
+    &-details {
+        grid-area:c;
+    }
+}

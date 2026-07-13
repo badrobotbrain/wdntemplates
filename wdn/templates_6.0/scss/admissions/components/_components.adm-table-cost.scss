@@ -1,0 +1,50 @@
+﻿.unl {
+	.adm-table-cost {
+		tr {
+			border-top: 1px solid $light-gray;
+			border-bottom: none;
+
+
+			&:nth-child(2) {
+				border-top: 0px;
+			}
+
+			&.adm-table-cost-row-accent {
+				border-top: 3px solid $light-gray;
+			}
+			
+			&.adm-table-cost-row-highlight {
+				border-top: 3px solid $brand-epsilon;
+				font-weight: bold;
+			}
+		}
+
+		td {
+			@include pt-2;
+			@include pb-2;
+			@include pr-4;
+			line-height: 1;
+
+			&:last-child {
+				@include pr-0;
+			}
+		}
+
+		&-icon {
+			text-align: center;
+
+			> svg {
+				height: 1.25rem;
+				width: auto;
+			}
+		}
+
+		&-label {
+			text-align: left;
+		}
+
+		&-value {
+			text-align: right;
+		}
+	}
+}

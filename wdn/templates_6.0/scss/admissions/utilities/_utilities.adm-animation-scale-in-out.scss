@@ -1,0 +1,38 @@
+﻿.js-no-height {
+	height: 0;
+	overflow: hidden;
+}
+
+.scale-in {
+	animation: scale-in 0.3s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
+}
+
+.scale-out {
+	animation: scale-out 0.3s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+
+
+@keyframes scale-in {
+	0% {
+		transform: scale(0.5);
+		opacity: 0;
+	}
+
+	100% {
+		transform: scale(1);
+		opacity: 1;
+	}
+}
+
+@keyframes scale-out {
+	0% {
+		transform: scale(1);
+		opacity: 1;
+	}
+
+	100% {
+		transform: scale(0.5);
+		opacity: 0;
+	}
+}

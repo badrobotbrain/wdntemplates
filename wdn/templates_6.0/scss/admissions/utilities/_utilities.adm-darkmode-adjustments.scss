@@ -1,0 +1,54 @@
+﻿// Reusable classes to fix recurring issues with dark mode
+.unl {
+	.opacity-on-dark {
+		&-20 {
+			@media (prefers-color-scheme: dark) {
+				opacity: 0.2;
+			}
+		}
+
+		&-50 {
+			@media (prefers-color-scheme: dark) {
+				opacity: 0.2;
+			}
+		}
+	}
+
+
+	// Remove image dimming in dark mode
+	.adm-image-fullbright-on-dark {
+		@media (prefers-color-scheme: dark) {
+			-webkit-filter: brightness(1) contrast(1);
+			filter: brightness(1) contrast(1);
+		}
+	}
+
+	// Sets Image blend mode to overlay in dark mode
+	.adm-overlay-dark {
+		@media (prefers-color-scheme: dark) {
+			mix-blend-mode: overlay;
+		}
+	}
+
+	// Sets Image blend mode to Multiply in Light Mode
+	.adm-multiply-light {
+		mix-blend-mode: multiply;
+
+		@media (prefers-color-scheme: dark) {
+			mix-blend-mode: normal;
+		}
+	}
+
+	// Needed something darker than darkest gray but not quite black at dark this is the value of the --bg-input at dark color variable
+	.adm-darkerest-gray-at-dark {
+		@media (prefers-color-scheme: dark) {
+			background-color: #1f1f1e !important;
+		}
+	}
+
+	.unl .unl-bg-blue {
+		@media (prefers-color-scheme: dark) {
+			background-color: #007197 !important;
+		}
+	}
+}

@@ -178,6 +178,8 @@ export default ({ mode }) => {
                     'deprecated-5x' : 'wdn/templates_6.0/scss/deprecated-5x.scss',
                     'main'          : 'wdn/templates_6.0/scss/main.scss',
                     'print'         : 'wdn/templates_6.0/scss/print.scss',
+                    'adm'           : 'wdn/templates_6.0/scss/adm.scss',
+                    'adm-common'    : 'wdn/templates_6.0/scss/admissions-common.scss',
                 },
 
                 // We are building for ES modules

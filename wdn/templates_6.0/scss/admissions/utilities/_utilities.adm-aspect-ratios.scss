@@ -1,0 +1,38 @@
+// More aspect ratios because sometimes the WDN defaults aren't enough
+// most of this is copied from DCF/_mixins.aspect-ratios.scss
+// These are primarily used on Heroes. ToDo: work styles into the hero instead of using these utility classes
+.unl {
+    .adm-aspect-ratio {
+        &-21x9-lg {
+            &::before {
+                @include mq (lg, min, width) {
+                    padding-top: 42.86% !important;
+                }
+            }
+        }
+
+        &-21x9-xl {
+            &::before {
+                @include mq (xl, min, width) {
+                    padding-top: 42.86% !important;
+                }
+            }
+        }
+
+        &-35x1-xs {
+            &::before {
+                @include mq(sm, max, width) {
+                    padding-top: 35% !important;
+                }
+            }
+        }
+
+        &-35x1-xl {
+            &::before {
+                @include mq (xl, min, width) {
+                    padding-top: 35% !important;
+                }
+            }
+        }
+    }
+}

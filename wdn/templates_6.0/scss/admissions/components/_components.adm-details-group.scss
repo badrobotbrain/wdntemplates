@@ -1,0 +1,56 @@
+.unl {
+    .adm-details {
+        &-group {
+            &-striped {
+                details:nth-of-type(2n) {
+                    background-color: var(--bg-table-stripe);
+                }
+            }
+        }
+    }
+    
+    details {
+        &.adm-details-group-item {
+            @include pt-0;
+            @include pb-0;
+            @include pl-0;
+            @include pr-0;
+            
+            summary {   
+                &.adm-details-summary {
+                    font-size: 1rem;
+                    color: var(--link);
+                    font-weight: 600; // This fixes the too-bold font 
+                    
+                    @include pt-3;
+                    @include pb-3;
+                    @include pl-4;
+                    @include pr-4;
+                }
+                
+                > .adm-details-heading {
+                    @include txt-h6;
+                }
+                
+                > .adm-details-subheading {
+                    @include txt-xs;
+                    display: block;
+                    color: var(--body);
+                    font-weight: normal;
+                    padding-left: 1.19rem; //Roughly the space of the marker and whitespace
+                }
+                
+            }
+
+            .adm-details-content {
+                @include pt-0;
+                @include pb-6;
+                @include pl-4;
+                @include pr-4;
+            }
+        }
+
+        
+        
+    }
+}

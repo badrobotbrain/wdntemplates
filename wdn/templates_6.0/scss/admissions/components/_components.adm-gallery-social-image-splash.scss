@@ -1,0 +1,80 @@
+﻿// This was used on the diversity page and modelled after the UNL top level social media band. 
+// ToDo: This can be removed since it's no longer used.
+.gallery-social-image-splash {
+	//background-color: lightpink;
+
+	.gallery-row {
+		//background-color: lightgreen;
+		display: flex;
+		flex-flow: row wrap;
+		gap: 1em;
+		row-gap: 3.16em;
+		align-items: center;
+		justify-content: space-evenly;
+	}
+
+	.gallery-item {
+		width: 33%;
+		max-width: 17.76rem !important;
+
+		&:nth-of-type(1) {
+			transform: rotate(-4deg) translateY(3em);
+		}
+
+		&:nth-of-type(2) {
+			transform: rotate(2deg) translateY(2em);
+		}
+
+		&:nth-of-type(3) {
+			transform: rotate(-1deg) translateY(1em);
+		}
+
+		&:nth-of-type(4) {
+			transform: rotate(5deg);
+		}
+
+
+		&-fig {
+			display: grid;
+			grid-template-columns: 1fr;
+			grid-template-areas: "item";
+			justify-content: start;
+			align-items: end;
+			position: relative;
+		}
+
+		&-image {
+			grid-area: item;
+			z-index: 1;
+		}
+
+		&-caption {
+			//background-color: lightblue;
+			grid-area: item;
+			display: flex;
+			flex-flow: row nowrap;
+			justify-content: start;
+			align-items: center;
+			@include p-2;
+			z-index: 2;
+		}
+
+		&-icon {
+			display: block;
+			height: 1.33em;
+			width: 1.33em;
+			margin-right: .56em;
+		}
+
+		&-link {
+			grid-area: item;
+			display: block;
+			width: 100%;
+			height: 100%;
+			position: absolute;
+			top: 0;
+			left: 0;
+			z-index: 3;
+		}
+	}
+}

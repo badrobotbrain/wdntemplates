@@ -1,0 +1,195 @@
+﻿// Sometimes it's easier to throw another utility class to adjust spacing on a single element than it is to write a component specific stylesheet for one thing that doesn't fit in the framework.
+.unl {
+	.dcf-p {
+		&-6-at-md {
+			@include mq(md, min, width) {
+				@include p-6;
+			}
+		}
+	
+		&-6-at-lg {
+			@include mq(lg, min, width) {
+				@include p-6;
+			}
+		}
+	
+		&-8-at-xl {
+			@include mq(xl, min, width) {
+				padding: 3.16em !important;
+			}
+		}
+	}
+	
+	.dcf-pt {
+		&-8-at-lg {
+			@include mq(lg, min, width) {
+				padding-top: 3.16em !important;
+			}
+		}
+	
+	&-10-at-md {
+		@include mq(md, min, width) {
+			padding-top: 5.62em !important;
+		}
+	}
+
+		&-10-at-lg {
+			@include mq(lg, min, width) {
+				padding-top: 5.62em !important;
+			}
+		}
+	
+		&-10-at-xl {
+			@include mq(xl, min, width) {
+				padding-top: 5.62em !important;
+			}
+		}
+	
+		&-12-at-lg {
+			@include mq(xl, min, width) {
+				padding-top: 10em !important;
+			}
+		}
+	}
+	
+	
+	.dcf-pb {
+		&-8-at-md {
+			@include mq(md, min, width) {
+				padding-bottom: 3.16em !important;
+			}
+		}
+	
+		&-8-at-lg {
+			@include mq(lg, min, width) {
+				padding-bottom: 3.16em !important;
+			}
+		}
+	
+		&-8-at-xl {
+			@include mq(xl, min, width) {
+				padding-bottom: 3.16em !important;
+			}
+		}
+	
+		&-10-at-md {
+		@include mq(md, min, width) {
+			padding-bottom: 5.62em !important;
+		}
+	}
+	&-10-at-lg {
+			@include mq(lg, min, width) {
+				padding-bottom: 5.62em !important;
+			}
+		}
+	
+		&-10-at-xl {
+			@include mq(xl, min, width) {
+				padding-bottom: 5.62em !important;
+			}
+		}
+	
+		&-11-at-md {
+			@include mq(md, min, width) {
+				padding-bottom: 7.49em !important;
+			}
+		}
+	
+		&-12-at-lg {
+			@include mq(xl, min, width) {
+				padding-bottom: 10em !important;
+			}
+		}
+	}
+	
+	.dcf-pl {
+		&-0-sm-down {
+			@include mq(md, max, width) {
+				padding-left: 0 !important;
+			}
+		}
+	}
+	
+	.dcf-pr {
+		&-0-sm-down {
+			@include mq(md, max, width) {
+				padding-right: 0 !important;
+			}
+		}
+	}
+	
+	.dcf-mb {
+		&-0-at-sm {
+			@include mq(sm, min, width) {
+				margin-bottom: 0 !important;
+			}
+		}
+	}
+	
+	// Extending the DCF Wrapper class so it can be applied at specific sizes. Add more as needed
+	
+	.dcf-wrapper {
+		&-at-sm-down {
+			@include mq(md, max, width) {
+				padding-left: 5.62vw !important;
+				padding-right: 5.62vw !important;
+			}
+		}
+	
+		&-at-md-down {
+			@include mq(lg, max, width) {
+				padding-left: 5.62vw !important;
+				padding-right: 5.62vw !important;
+			}
+		}
+	
+		&-at-md-up {
+			@include mq(md, min, width) {
+				padding-left: 5.62vw !important;
+				padding-right: 5.62vw !important;
+			}
+		}
+	
+		&-at-lg-up {
+			@include mq(lg, min, width) {
+				padding-left: 5.62vw !important;
+				padding-right: 5.62vw !important;
+			}
+		}
+	}
+	
+	// GAP SPACING
+	.dcf-col-gap-vw {
+		&-xs-down {
+			@include mq(sm, max, width) {
+				grid-column-gap: 3.16vw !important;
+			}
+		}
+	
+		&-sm-down {
+			@include mq(md, max, width) {
+				grid-column-gap: 3.16vw !important;
+			}
+		}
+	
+		&-md-down {
+			@include mq(lg, max, width) {
+				grid-column-gap: 3.16vw !important;
+			}
+		}
+	
+		&-lg-down {
+			@include mq(xl, max, width) {
+				grid-column-gap: 3.16vw !important;
+			}
+		}
+	}
+	
+	.dcf-col-gap-10 {
+		&-at-xl {
+			@include mq(xl, min, width) {
+				grid-column-gap: 5.62em !important;
+			}
+		}
+	}
+}

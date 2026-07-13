@@ -1,0 +1,170 @@
+
+/* ASD Celebration hero styles that pair with component.hero-parallax.scss
+	Gets all of the elements aligned just right
+--------------------------------------------- */
+.unl {
+	.adm-hero {
+		&.adm-hero-parallax {
+			&.adm-hero-asd {
+				.adm-parallax-layer-foreground {
+					display: flex;
+					padding-left: 2vw;
+					padding-right: 2vw;
+		
+					@media (max-aspect-ratio: 3/4) {
+						/*mobile*/
+						flex-flow: column;
+						justify-content: end;
+						align-items: center;
+					}
+		
+					@media (min-aspect-ratio: 3/4) and (max-aspect-ratio: 1/1) {
+						/*tablet vert*/
+						flex-flow: column;
+						justify-content: end;
+						align-items: end;
+					}
+		
+					@media (min-aspect-ratio: 1/1) and (max-aspect-ratio: 4/3) {
+						/*weird desktop size*/
+						flex-flow: row nowrap;
+						justify-content: end;
+						align-items: end;
+						padding-left: 5.6186556843vw;
+						padding-right: 5.6186556843vw;
+					}
+		
+					@media (min-aspect-ratio: 4/3) {
+						/*desktop*/
+						flex-flow: row nowrap;
+						justify-content: end;
+						align-items: start;
+						padding-left: 5.6186556843vw;
+						padding-right: 5.6186556843vw;
+						padding-top: var(--ms01);
+					}
+		
+					.adm-foreground-herbie {
+						width: auto;
+						object-fit: contain;
+						object-position: top;
+						aspect-ratio: 8 / 10;
+		
+						@media (max-aspect-ratio: 3/4) {
+							/*mobile*/
+							max-height: 60vh;
+						}
+		
+						@media (min-aspect-ratio: 3/4) and (max-aspect-ratio: 1/1) {
+							/*tablet vert*/
+							max-width: 70%;
+						}
+		
+						@media (min-aspect-ratio: 1/1) and (max-aspect-ratio: 4/3) {
+							/*weird desktop size*/
+							max-width: 60%;
+							max-height: 95%;
+						}
+		
+						@media (min-aspect-ratio: 4/3) {
+							/*desktop*/
+							min-height: var(--adm-parallax-hero-height);
+							max-width: 55%;
+						}
+					}
+				}
+		
+				.adm-parallax-layer-base {
+					display: flex;
+					display: flex;
+					padding-left: 5.6186556843vw;
+					padding-right: 5.6186556843vw;
+					padding-top: var(--ms04);
+		
+					@media (max-aspect-ratio: 3/4) {
+						/*mobile*/
+						flex-flow: column;
+						justify-content: start;
+						align-items: center;
+					}
+		
+					@media (min-aspect-ratio: 3/4) and (max-aspect-ratio: 1/1) {
+						/*tablet vert*/
+						flex-flow: column;
+						justify-content: start;
+						align-items: start;
+						width: 70vw;
+					}
+		
+					@media (min-aspect-ratio: 1/1) and (max-aspect-ratio: 4/3) {
+						/*weird desktop size*/
+						flex-flow: row nowrap;
+						justify-content: start;
+						align-items: center;
+						padding-right: 0;
+						width: 60vw;
+					}
+		
+					@media (min-aspect-ratio: 4/3) {
+						/*desktop*/
+						flex-flow: row nowrap;
+						justify-content: start;
+						align-items: start;
+						padding-right: 0;
+						padding-top: var(--ms06);
+						width: 50vw;
+					}
+		
+					.adm-base-logo {
+						height: auto;
+						width: auto;
+		
+						@media (max-aspect-ratio: 3/4) {
+							/*mobile*/
+							width: 100%;
+							max-height: 30vh;
+						}
+		
+						//@media (min-aspect-ratio: 3/4) and (max-aspect-ratio: 1/1) {
+							/*tablet vert*/
+						//}
+		
+						@media (min-aspect-ratio: 1/1) and (max-aspect-ratio: 4/3) {
+							/*weird desktop size*/
+							// max-width: 60%;
+							height: 50vh;
+						}
+		
+						@media (min-aspect-ratio: 4/3) {
+							/*desktop*/
+							height: 55vh;
+						}
+					}
+				}
+		
+				.adm-parallax-background-end {
+					grid-area: hero-wrap;
+					display: flex;
+					flex-flow: row nowrap;
+					justify-content: end;
+					align-items: center;
+					overflow: hidden;
+		
+					.adm-bg-vector {
+						height: 100%;
+						width: auto;
+					}
+		
+					// Corn Cob Background image
+					.adm-parallax-bg-img {
+						opacity: .4;
+						height: 100%;
+						width: auto;
+						object-fit: cover;
+						overflow: hidden;
+					}
+				}
+			}
+		}
+	}
+}

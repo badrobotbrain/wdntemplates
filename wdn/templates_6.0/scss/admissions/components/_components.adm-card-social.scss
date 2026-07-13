@@ -1,0 +1,67 @@
+﻿// ToDo: This can be removed. It was last used on the Admitted Student page in 2024
+
+.adm-card-social {
+	display: flex; // This makes the multi-columns work when it's wrapped in _components.card-grid-read-more.scss
+	flex-flow: column nowrap;
+
+
+	.adm-card {
+		&-header {
+			display: grid;
+			grid-template-columns: 2rem auto;
+			grid-column-gap: .75em;
+			align-items: center;
+		}
+
+		&-icon {
+			width: 2rem;
+			height: 2rem;
+			background-color: var(--bg-light-gray);
+			color: var(--body);
+			border-radius: 50%;
+			display: flex;
+			flex-flow: column nowrap;
+			justify-content: center;
+			align-items: center;
+
+			> svg {
+				width: 50% !important;
+				height: auto !important;
+			}
+		}
+
+		&-heading {
+			@include mq(md, min, width){
+				@include txt-sm;
+
+			}
+
+			:is(h1, h2, h3, h4, h5, h6) {
+				@include txt-md;
+				@include mb-0;
+			}
+
+			a {
+				@include txt-sm;
+				color: var(--dark-gray);
+				text-decoration: none;
+			}
+		}
+
+		&-content {
+			@include txt-sm;
+
+			*:last-child {
+				margin-bottom: 0;
+			}
+		}
+
+		&-action {
+			@include txt-sm;
+
+			a {
+				font-weight: bold;
+			}
+		}
+	}
+}

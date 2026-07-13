@@ -1,0 +1,12 @@
+////////////////////
+// THEME / ADMISSIONS TEST
+////////////////////
+
+
+@use "sass:meta";
+
+
+@layer custom {
+  // @include meta.load-css("@dcf/scss/adm-test/");
+  @include meta.load-css("./test");
+};

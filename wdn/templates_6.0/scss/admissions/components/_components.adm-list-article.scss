@@ -1,0 +1,70 @@
+.adm-article-list {
+    @include mb-0;
+
+    &-item {
+        display: grid;
+        @include col-gap-5;
+        grid-template-columns: 1fr;
+        border-bottom: 1px solid $brand-gamma;
+        @include mb-0;
+        @include pt-6;
+        @include pb-6;
+
+        @include mq(lg, min, width) {
+            grid-template-columns: 1fr 2fr;
+            @include pt-7;
+            @include pb-7;
+        }
+
+        &:first-child {
+            @include pt-0;
+        }
+
+        &:last-child {
+            border-bottom: none;
+            @include pb-0;
+        }
+    }
+
+    &-meta {
+        display: flex;
+        flex-flow: row wrap;
+        justify-content: flex-start;
+        align-items: flex-start;
+        @include mt-0;
+        @include mb-3;
+        @include txt-sm;
+
+        > li:not(:last-child) {
+            @include mr-3;
+        }
+    }
+
+    &-content {
+        grid-column-start: 1;
+        grid-row-start: 2;
+        @include pt-6;
+
+        @include mq(lg, min, width) {
+            grid-column-start: 2;
+            grid-column-end: 2;
+            grid-row-start: 1;
+            @include pt-0;
+        }
+    }
+
+    &-image {
+        grid-column-start: 1;
+        grid-row-start: 1;
+
+        @include mq(lg, min, width) {
+            grid-column-start: 1;
+            grid-column-end: 1;
+            grid-row-start: 1;
+        }
+
+        img {
+            border-radius: 3px;
+        }
+    }
+}

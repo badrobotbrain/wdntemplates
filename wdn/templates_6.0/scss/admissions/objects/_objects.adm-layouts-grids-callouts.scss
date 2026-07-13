@@ -1,0 +1,32 @@
+﻿// ToDo: This can be removed. It's no longer in use.
+// Utility classes to define basic callout grid layouts
+.adm-callout-grid {
+	margin-bottom: 0;
+	list-style-type: none;
+	display: grid;
+	@include col-gap-vw;
+	@include row-gap-7;
+	justify-content: center;
+
+	&-sm1-md2-xl4 {
+		grid-template-columns: 1fr;
+		@include row-gap-7;
+
+		@include mq(sm, min, width) {
+			grid-template-columns: repeat(2, 1fr);
+			@include col-gap-8;
+			@include row-gap-8;
+		}
+
+		@include mq(1440px, min, width) { // Not technically WDN XL, this uses the MPB 15 width as the guide ~ MB
+			grid-template-columns: repeat(4, 1fr);
+			//grid-template-columns: repeat(4, minmax(1fr, 325px));
+			//grid-template-columns: repeat(auto-fill, minmax(325px, 1fr) );
+		}
+	}
+
+	> li {
+		margin: 0;
+		list-style: none;
+	}
+}

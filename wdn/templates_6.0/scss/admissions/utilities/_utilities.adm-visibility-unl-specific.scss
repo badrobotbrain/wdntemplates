@@ -1,0 +1,17 @@
+﻿// This replaces the style found in  WDN's depricated styles
+.hide-pagetitle {
+	.dcf-hero-default {
+		@include mb-0;
+	}
+
+	#dcf-page-title {
+		clip: rect(0 0 0 0);
+		-webkit-clip-path: inset(50%);
+		clip-path: inset(50%);
+		height: 1px;
+		overflow: hidden;
+		position: absolute;
+		width: 1px;
+		white-space: nowrap;
+	}
+}
