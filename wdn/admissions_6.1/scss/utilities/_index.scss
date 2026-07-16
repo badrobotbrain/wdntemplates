@@ -1,0 +1,31 @@
+////////////////////
+// THEME / UTILITIES
+////////////////////
+
+
+@use "sass:meta";
+
+
+@layer utilities {
+  @include meta.load-css("@dcf/scss/utilities/");
+  @include meta.load-css("./utilities.adm-animation-scale-in-out.scss");
+  @include meta.load-css("./utilities.adm-aspect-ratios.scss");
+  @include meta.load-css("./utilities.adm-background-colors.scss");
+  @include meta.load-css("./utilities.adm-border-radius.scss");
+  @include meta.load-css("./utilities.adm-darkmode-adjustments.scss");
+  @include meta.load-css("./utilities.adm-flex-grid-responsive.scss");
+  @include meta.load-css("./utilities.adm-height-width-helpers.scss");
+  @include meta.load-css("./utilities.adm-opacity.scss");
+  @include meta.load-css("./utilities.adm-positioning.scss");
+  @include meta.load-css("./utilities.adm-spacing-adjustments.scss");
+  @include meta.load-css("./utilities.adm-spacing-collapse.scss");
+  @include meta.load-css("./utilities.adm-spacing-responsive-overrides.scss");
+  @include meta.load-css("./utilities.adm-typography-alignment-responsive.scss");
+  @include meta.load-css("./utilities.adm-typography-colors.scss");
+  @include meta.load-css("./utilities.adm-typography-shadows.scss");
+  @include meta.load-css("./utilities.adm-typography-sizing.scss");
+  @include meta.load-css("./utilities.adm-visibility-helpers.scss");
+  @include meta.load-css("./utilities.adm-visibility-responsive.scss");
+  @include meta.load-css("./utilities.adm-visibility-unl-specific.scss");
+  @include meta.load-css("./utilities.adm-wdn-overrides.scss");
+};

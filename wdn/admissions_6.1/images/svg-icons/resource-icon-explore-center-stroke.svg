@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>A compass icon</title>
+	<circle stroke="currentColor" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="40" cy="40" r="38"/>
+	<polygon stroke="currentColor" stroke-linecap="round" fill="none" stroke-linejoin="round" points="48.26 48.26 31.74 31.74 59.83 20.17 48.26 48.26"/>
+	<polygon stroke="currentColor" stroke-linecap="round" fill="none" stroke-linejoin="round" points="48.26 48.26 31.74 31.74 20.17 59.83 48.26 48.26"/>
+</svg>

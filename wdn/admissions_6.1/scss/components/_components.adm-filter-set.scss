@@ -1,54 +1,52 @@
 //For use on the scholarship finder in Cycle 23-24
 
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
-.adm-filter-control.dcf-form {
-    
-    >fieldset.adm-filter-control-wrapper {
-        padding: 0;
-        border: none;
-        border-radius: 0;
+.unl {
+    .adm-filter-control.dcf-form {
 
-        >legend {
-            margin-left: 0;
+        >fieldset.adm-filter-control-wrapper {
             padding: 0;
-        }
-    }
-}
+            border: none;
+            border-radius: 0;
 
-.adm-filter-set {
-    display: flex;
-    // flex-flow: column nowrap;
-    flex-flow: row wrap;
-    @include row-gap-5;
-    @include col-gap-8;
-    width: 100%;
-    //background-color: lightgreen;
-
-    @include mixins.mq(sm, min, width) {
-    }
-
-    > fieldset {
-        padding: 0;
-        margin-bottom: 0 !important;
-        border: none;
-        border-radius: 0;
-        display: flex;
-       // background-color: lightpink;
-        
-        > legend {
-            margin-left: 0;
-            padding: 0;
-            font-weight: 600;
-            @include mixins.mb-2;
+            >legend {
+                margin-left: 0;
+                padding: 0;
+            }
         }
     }
 
-    &-button-group {
+    .adm-filter-set {
         display: flex;
         flex-flow: row wrap;
-        justify-content: start;
-        align-items: end;
-        @include gap-4;
-    }
+        width: 100%;
+        @include mixins.row-gap-5;
+        @include mixins.col-gap-8;
+        @include mixins.mq(sm, min, width) {}
 
+        >fieldset {
+            padding: 0;
+            margin-bottom: 0 !important;
+            border: none;
+            border-radius: 0;
+            display: flex;
+
+            >legend {
+                margin-left: 0;
+                padding: 0;
+                font-weight: 600;
+                @include mixins.mb-2;
+            }
+        }
+
+        &-button-group {
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: start;
+            align-items: end;
+            @include mixins.gap-4;
+        }
+    }
 }

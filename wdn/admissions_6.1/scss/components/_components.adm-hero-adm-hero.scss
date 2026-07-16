@@ -1,10 +1,13 @@
-﻿.unl {
+﻿@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
+.unl {
 	.adm-hero {
 		display: grid;
 		grid-template-columns: 1fr;
 		grid-template-rows: 1fr;
 		grid-template-areas: "hero-box";
-		background-color: $darkest-gray;
+		background-color: var.$darkest-gray;
 		align-items: stretch;
 		justify-content: stretch;
 
@@ -43,11 +46,10 @@
 				flex-flow: column nowrap;
 				align-items: center;
 				justify-content: center;
-				@include mixins.pt-8;
-				//@include mixins.pb-8;
 				padding-left: 5.62vw;
 				padding-right: 5.62vw;
 				text-align: center;
+				@include mixins.pt-8;
 			}
 
 			&-background {
@@ -64,12 +66,14 @@
 		// Alternate Style to this component - MB
 		//
 		//ALIGN TEXT TO BOTTOM
-		&-txt-bottom { // .adm-hero-txt-bottom
+		// .adm-hero-txt-bottom
+		&-txt-bottom { 
 			.adm-hero-foreground {
 				justify-content: flex-end;
 			}
 
-			&-lg-up { // .adm-hero-txt-bottom-lg-up
+			// .adm-hero-txt-bottom-lg-up
+			&-lg-up {
 				.adm-hero-foreground {
 					@include mixins.mq(lg, min, width) {
 						justify-content: flex-end;
@@ -77,6 +81,7 @@
 				}
 			}
 		}
+
 		//ALIGN TEXT LEFT
 		&-txt-left {
 			.adm-hero-foreground {
@@ -84,7 +89,8 @@
 				align-items: flex-start;
 			}
 
-			&-lg-up { // .adm-hero-txt-left-lg-up
+			// .adm-hero-txt-left-lg-up
+			&-lg-up { 
 				.adm-hero-foreground {
 					@include mixins.mq(lg, min, width) {
 						text-align: left;
@@ -93,6 +99,7 @@
 				}
 			}
 		}
+
 		//ALIGN TEXT RIGHT
 		&-txt-right {
 			.adm-hero-foreground {
@@ -100,7 +107,8 @@
 				align-items: flex-end;
 			}
 
-			&-lg-up { // .adm-hero-txt-right-lg-up
+			// .adm-hero-txt-right-lg-up
+			&-lg-up { 
 				.adm-hero-foreground {
 					@include mixins.mq(lg, min, width) {
 						text-align: right;
@@ -109,9 +117,11 @@
 				}
 			}
 		}
+
 		//TEXT HALF-WIDTH
 		&-txt-half {
-			&-lg-up { // .adm-hero-txt-half-lg-up
+			// .adm-hero-txt-half-lg-up
+			&-lg-up { 
 				.adm-hero-foreground {
 					@include mixins.mq(lg, min, width) {
 						max-width: 63vw;
@@ -120,67 +130,71 @@
 
 				.adm-hero-heading {
 					@include mixins.mq(md, min, width) {
-						@include mixins.mixins.txt-4xl;
+						@include mixins.txt-4xl;
 					}
 
 					@include mixins.mq(xl, min, width) {
-						@include mixins.mixins.txt-5xl;
+						@include mixins.txt-5xl;
 					}
 
-					@include mixins.mq(1920px, min, width) {
-						@include mixins.mixins.txt-6xl;
+					@media screen and (min-width: 1920px) {
+						@include mixins.txt-6xl;
 					}
-				}
-			}
-		}
-		//TEXT SMALLER HEADING
-		&-txt-smaller-heading { // .adm-hero-txt-smaller-heading
-			.adm-hero-heading {
-				@include mixins.mixins.txt-xl;
-
-				@include mixins.mq(sm, min, width) {
-					@include mixins.mixins.txt-3xl;
-				}
-
-				@include mixins.mq(md, min, width) {
-					@include mixins.mixins.txt-4xl;
-				}
-
-				@include mixins.mq(lg, min, width) {
-					@include mixins.mixins.txt-3xl;
-				}
-
-				@include mixins.mq(xl, min, width) {
-					@include mixins.mixins.txt-4xl;
 				}
 			}
 		}
 
 		//TEXT SMALLER HEADING
-		&-txt-extra-small-heading { // .adm-hero-txt-extra-small-heading
+		// .adm-hero-txt-smaller-heading
+		&-txt-smaller-heading { 
 			.adm-hero-heading {
-				@include mixins.mixins.txt-h1;
+				@include mixins.txt-xl;
 
 				@include mixins.mq(sm, min, width) {
-					@include mixins.mixins.txt-xl;
+					@include mixins.txt-3xl;
 				}
 
 				@include mixins.mq(md, min, width) {
-					@include mixins.mixins.txt-2xl;
+					@include mixins.txt-4xl;
 				}
 
 				@include mixins.mq(lg, min, width) {
-					@include mixins.mixins.txt-2xl;
+					@include mixins.txt-3xl;
 				}
 
 				@include mixins.mq(xl, min, width) {
-					@include mixins.mixins.txt-3xl;
+					@include mixins.txt-4xl;
+				}
+			}
+		}
+
+		//TEXT SMALLER HEADING
+		// .adm-hero-txt-extra-small-heading
+		&-txt-extra-small-heading { 
+			.adm-hero-heading {
+				@include mixins.txt-h1;
+
+				@include mixins.mq(sm, min, width) {
+					@include mixins.txt-xl;
+				}
+
+				@include mixins.mq(md, min, width) {
+					@include mixins.txt-2xl;
+				}
+
+				@include mixins.mq(lg, min, width) {
+					@include mixins.txt-2xl;
+				}
+
+				@include mixins.mq(xl, min, width) {
+					@include mixins.txt-3xl;
 				}
 			}
 		}
 
 		//HAS BOX THAT OVERLAPS ON THE BOTTOM
-		&-overlap-bottom { // .adm-hero-overlap-bottom
+		// .adm-hero-overlap-bottom
+		&-overlap-bottom { 
 			.adm-hero-foreground {
 				@include mixins.pb-10;
 			}
@@ -188,38 +202,38 @@
 	}
 
 	.adm-hero-heading {
-		@include mixins.mixins.txt-2xl;
-		@include mixins.mb-0;
+		margin-bottom: 0 !important;
+		@include mixins.txt-2xl;
 
-		@include mixins.mq(400px, min, width) {
-			@include mixins.mixins.txt-3xl;
+		@media screen and (min-width: 400px) {
+			@include mixins.txt-3xl;
 		}
 
 		@include mixins.mq(sm, min, width) {
-			@include mixins.mixins.txt-4xl;
+			@include mixins.txt-4xl;
 		}
 
 		@include mixins.mq(md, min, width) {
-			@include mixins.mixins.txt-5xl;
+			@include mixins.txt-5xl;
 		}
 
 		&-small {
-			@include mixins.mixins.txt-h1;
+			@include mixins.txt-h1;
 
 			@include mixins.mq(sm, min, width) {
-				@include mixins.mixins.txt-2xl;
+				@include mixins.txt-2xl;
 			}
 
 			@include mixins.mq(md, min, width) {
-				@include mixins.mixins.txt-4xl;
+				@include mixins.txt-4xl;
 			}
 
 			@include mixins.mq(xl, min, width) {
-				@include mixins.mixins.txt-5xl;
+				@include mixins.txt-5xl;
 			}
 
-			@include mixins.mq(1920px, min, width) {
-				@include mixins.mixins.txt-6xl;
+			@media screen and (min-width: 1920px) {
+				@include mixins.txt-6xl;
 			}
 		}
 	}

@@ -1,126 +1,132 @@
 // Carried over from Deprecated form styles to fix unset widths on inputs in base WDN 5.0
-.dcf-form {
-    input[type=email], 
-    input[type=number], 
-    input[type=password], 
-    input[type=search], 
-    input[type=tel], 
-    input[type=text], 
-    input[type=url], 
-    textarea {
-        width: 100%;
-    }
-}
-
-// Removes default styles from a fieldset to account for times when you need that sort of thing.
-.dcf-form .adm-fieldset-unstyled {
-	border: none !important;
-	padding: 0 !important;
-
-    > legend.dcf-invisible {
-        width: 0;
-        height: 0;
-        margin: 0;
-        padding: 0;
-    }
-}
-
-// This overrides the above override because we are using the same long form on both full-width and narrow columns for some reason. -mb
-.adm-form-fieldset-reset .dcf-form .adm-fieldset-unstyled {
-        border: 1px solid var(--b-fieldset) !important;
-        border-radius: 3px !important;
-        padding: 1em 3.160493824vw !important;
-}
-
-// ToDo: Temporary Fix: Input height for the Date of Birth Input Height on the interim contact form on the homepage.
-div.dcf-main-content .dcf-form .js-data-input.form-control {
-	height: auto !important;
-}
-
-div.dcf-main-content .dcf-form .js-data-input.form-control::-webkit-input-placeholder {
-	color: transparent;
-}
-
-div.dcf-main-content .dcf-form .js-data-input.form-control:-moz-placeholder { /* Firefox 18- */
-	color: transparent;
-}
-
-div.dcf-main-content .dcf-form .js-data-input.form-control::-moz-placeholder { /* Firefox 19+ */
-	color: transparent;
-}
-
-div.dcf-main-content .dcf-form .js-data-input.form-control:-ms-input-placeholder {
-	color: transparent;
-}
-
-// ToDo: Temporary Fix: for the date position and styles on DFC forms
-div.dcf-main-content .dcf-form .js-date-status {
-	position: relative !important;
-	text-indent: 0 !important;
-	color: var(--form-help);
-	display: inline-block;
-	font-size: .75em;
-	line-height: 1.33;
-	margin-top: .42em;
-	padding-right: 0 !important;
-	top: 0 !important;
-	left: 0;
-}
-
-//ToDo: Temporary Fix: better positioning for the gritter error loader until the forms are rebuilt
-.inline-notification-summary {
-    @include mixins.mb-8;
-    @include mixins.p-6;
-    border-style: solid;
-    border-width: 2px;
-    border-radius: 3px;
-    border-color: $brand-iota;
-    background-color: rgba($brand-iota, 0.1);
-
-    button.close {
-        display: none;
-    }
-
-    > *:last-child {
-        @include mixins.mb-0;
-    }
-
-    &:focus {
-        outline: 0px solid transparent;
-    }
-}
-
-// Added a CTA to the end of the form used on search pages. this displays the CTA when there is a specific class on the container
-
-
-#adm-form-success-cta {
-    display: none;
-
-    .adm-form-success-cta-visible & {
-        display: block;
-    }
-
-}
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
 .unl {
-    .dcf-input-checkbox.adm-input-checkbox-sm {
-        font-size: var(--ms00);
-    
-        label {
-            padding-left: var(--ms04);
-            &::before {
-                font-size: var(--ms-3);
-                top: 20%
-            }
-            &::after {
-                font-size: var(--ms-3);
-                border-width: 0 0 var(--ms-9) var(--ms-9);
-                top: 70%;
-            }
+    .dcf-form {
+        input[type=email],
+        input[type=number],
+        input[type=password],
+        input[type=search],
+        input[type=tel],
+        input[type=text],
+        input[type=url],
+        textarea {
+            width: 100%;
         }
     }
 
-    .adm-sticky-filter-controls {
+    // Removes default styles from a fieldset to account for times when you need that sort of thing.
+    .dcf-form .adm-fieldset-unstyled {
+        border: none !important;
+        padding: 0 !important;
+
+        >legend.dcf-invisible {
+            width: 0;
+            height: 0;
+            margin: 0;
+            padding: 0;
+        }
+    }
+
+    // This overrides the above override because we are using the same long form on both full-width and narrow columns for some reason. -mb
+    .adm-form-fieldset-reset .dcf-form .adm-fieldset-unstyled {
+        border: 1px solid var(--b-fieldset) !important;
+        border-radius: 3px !important;
+        padding: 1em 3.160493824vw !important;
+    }
+
+    // ToDo: Temporary Fix: Input height for the Date of Birth Input Height on the interim contact form on the homepage.
+    div.dcf-main-content .dcf-form .js-data-input.form-control {
+        height: auto !important;
+    }
+
+    div.dcf-main-content .dcf-form .js-data-input.form-control::-webkit-input-placeholder {
+        color: transparent;
+    }
+
+    div.dcf-main-content .dcf-form .js-data-input.form-control:-moz-placeholder {
+        /* Firefox 18- */
+        color: transparent;
+    }
+
+    div.dcf-main-content .dcf-form .js-data-input.form-control::-moz-placeholder {
+        /* Firefox 19+ */
+        color: transparent;
+    }
+
+    div.dcf-main-content .dcf-form .js-data-input.form-control:-ms-input-placeholder {
+        color: transparent;
+    }
+
+    // ToDo: Temporary Fix: for the date position and styles on DFC forms
+    div.dcf-main-content .dcf-form .js-date-status {
+        position: relative !important;
+        text-indent: 0 !important;
+        color: var(--form-help);
+        display: inline-block;
+        font-size: .75em;
+        line-height: 1.33;
+        margin-top: .42em;
+        padding-right: 0 !important;
+        top: 0 !important;
+        left: 0;
+    }
+
+    //ToDo: Temporary Fix: better positioning for the gritter error loader until the forms are rebuilt
+    .inline-notification-summary {
+        @include mixins.mb-8;
+        @include mixins.p-6;
+        border-style: solid;
+        border-width: 2px;
+        border-radius: 3px;
+        border-color: var.$brand-iota;
+        background-color: rgba(var.$brand-iota, 0.1);
+
+        button.close {
+            display: none;
+        }
+
+        >*:last-child {
+            margin-bottom: 0 !important;
+        }
+
+        &:focus {
+            outline: 0px solid transparent;
+        }
+    }
+
+    // Added a CTA to the end of the form used on search pages. this displays the CTA when there is a specific class on the container
+    #adm-form-success-cta {
+        display: none;
+
+        .adm-form-success-cta-visible & {
+            display: block;
+        }
+
+    }
+
+    .unl {
+        .dcf-input-checkbox.adm-input-checkbox-sm {
+            font-size: var(--ms00);
+
+            label {
+                padding-left: var(--ms04);
+
+                &::before {
+                    font-size: var(--ms-3);
+                    top: 20%
+                }
+
+                &::after {
+                    font-size: var(--ms-3);
+                    border-width: 0 0 var(--ms-9) var(--ms-9);
+                    top: 70%;
+                }
+            }
+        }
+
+        .adm-sticky-filter-controls {
             @include mixins.mq(md, min, width) {
                 position: sticky;
                 top: 20px;
@@ -128,48 +134,47 @@ div.dcf-main-content .dcf-form .js-date-status {
                 overflow-x: auto;
                 padding-bottom: var(--ms04);
             }
-    }
-
-}
-
-.unl {
-    .adm-bg-darker-gray-at-dark {
-        fieldset {
-            @media (prefers-color-scheme: dark) {
-                border-color: var(--body) !important;
-		    }
-        }
-
-        .dcf-form-help, 
-        .js-date-status {
-            @media (prefers-color-scheme: dark) {
-                color: var(--body) !important;
-		    }
-        }
-
-        hr {
-            @media (prefers-color-scheme: dark) {
-                border-color: var(--body) !important;
-		    }
         }
     }
 
-    .dcf-form fieldset.adm-fieldset-boxedin {
-	border-top: 0 !important;
-    border-right: 0 !important;
-    border-left: 0 !important;
-    border-radius: 0 !important;
-	padding: 0;
-    margin-bottom: 1.7777777769em;
+    .unl {
+        .adm-bg-darker-gray-at-dark {
+            fieldset {
+                @media (prefers-color-scheme: dark) {
+                    border-color: var(--body) !important;
+                }
+            }
 
-    > :last-child {
-        margin-bottom: 1.7777777769em;
+            .dcf-form-help,
+            .js-date-status {
+                @media (prefers-color-scheme: dark) {
+                    color: var(--body) !important;
+                }
+            }
+
+            hr {
+                @media (prefers-color-scheme: dark) {
+                    border-color: var(--body) !important;
+                }
+            }
+        }
+
+        .dcf-form fieldset.adm-fieldset-boxedin {
+            border-top: 0 !important;
+            border-right: 0 !important;
+            border-left: 0 !important;
+            border-radius: 0 !important;
+            padding: 0;
+            margin-bottom: 1.7777777769em;
+
+            > :last-child {
+                margin-bottom: 1.7777777769em;
+            }
+
+            >legend:first-child {
+                font-size: 1em;
+                margin-bottom: .5625000003em;
+            }
+        }
     }
-
-    > legend:first-child {
-        font-size: 1em;
-    	margin-bottom: .5625000003em;
-    }
-}
-
 }

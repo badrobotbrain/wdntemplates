@@ -193,6 +193,14 @@ export default ({ mode }) => {
                     'main'          : 'wdn/templates_6.1/scss/main.scss',
                     'print'         : 'wdn/templates_6.1/scss/print.scss',
                     'adm-common'    : 'wdn/admissions_6.1/scss/adm-common.scss',
+
+                    // 'plugins/form-submission-timer' : 'wdn/admissions_6.1/scss/plugins/form-submission-timer/form-submission-timer.scss',
+                    // 'plugins/slick-basic'  : 'wdn/admissions_6.1/scss/plugins/slick-slider/slick-basic.scss',
+                    // 'plugins/slick-theme-basic'  : 'wdn/admissions_6.1/scss/plugins/slick-slider/slick-theme-basic.scss',
+
+                    // 'page-specific/page-asd-celebration-hero' : 'wdn/admissions_6.1/scss/page-specific/page-asd-celebration-hero.scss',
+                    // 'page-specific/page-search' : 'wdn/admissions_6.1/scss/page-specific/page-search.scss',
+
                 },
 
                 // We are building for ES modules

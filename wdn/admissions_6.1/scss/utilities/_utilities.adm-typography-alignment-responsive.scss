@@ -1,4 +1,6 @@
 ﻿// Tiny helpers for responsive text alignment
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
 .unl {
 	.adm-txt {
 		&-center {

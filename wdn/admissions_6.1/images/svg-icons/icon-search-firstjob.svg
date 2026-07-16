@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+	<title>Toolbox Settings</title>
+	<g>
+		<path fill="currentColor" d="M22.5 7h-6.051C16.197 4.756 14.311 3 12 3S7.803 4.756 7.551 7H1.5a.5.5 0 0 0-.5.5v14a.5.5 0 0 0 .5.5h21a.5.5 0 0 0 .5-.5v-14a.5.5 0 0 0-.5-.5zM12 4c1.759 0 3.204 1.309 3.449 3H8.551c.245-1.691 1.69-3 3.449-3zm10 4v4h-8v-.5a.5.5 0 0 0-.5-.5h-3a.5.5 0 0 0-.5.5v.5H2V8h20zm-11 4h2v3h-2v-3zm-9 9v-8h8v2.5a.5.5 0 0 0 .5.5h3a.5.5 0 0 0 .5-.5V13h8v8H2z"/>
+		<path fill="none" d="M0 0h24v24H0z"/>
+	</g>
+</svg>

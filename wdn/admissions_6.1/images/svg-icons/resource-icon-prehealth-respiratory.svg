@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" height="80" width="80" aria-hidden="true">
+	<title>Icon of lungs</title>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M19.65,20.98C6.96,28.24,2.64,45.44,2,71.33c-.14,3.54,2.63,6.52,6.17,6.66.27.01.53,0,.79-.02l19.38-1.98c3.54-.41,6.07-3.62,5.65-7.15,0-.08-.02-.17-.03-.25l-1.75-11.97c-1.48-10.07-2.57-20.19-3.28-30.35-.17-3.49-3.13-6.18-6.61-6.01-.93.04-1.84.29-2.67.73Z"/>
+	<polyline fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" points="40 2.01 40 30.09 11.92 51.57"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="21.28" y1="44.41" x2="15.22" y2="38.35"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="18.5" y1="46.54" x2="21.83" y2="54.87"/>
+	<polyline fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" points="18.53 59.83 21.83 54.87 25.13 56.53"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M60.35,20.98c12.71,7.27,17.01,24.47,17.64,50.35.14,3.54-2.63,6.52-6.17,6.66-.27.01-.53,0-.79-.02l-19.38-1.98c-3.54-.41-6.07-3.62-5.65-7.15,0-.08.02-.17.03-.25l1.75-11.97c1.48-10.07,2.57-20.19,3.28-30.35.16-3.49,3.12-6.18,6.61-6.01.93.04,1.85.3,2.67.74Z"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="40" y1="30.09" x2="68.09" y2="51.57"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="58.73" y1="44.41" x2="64.78" y2="38.35"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="61.51" y1="46.54" x2="58.17" y2="54.87"/>
+	<polyline fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" points="61.48 59.83 58.17 54.87 54.87 56.53"/>
+</svg>

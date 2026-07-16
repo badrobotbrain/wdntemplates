@@ -1,5 +1,15 @@
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
 .unl {
     .adm-proof-point {
+        display: flex;
+        flex-flow: column nowrap;
+        align-items: center;
+        justify-content: start;
+        row-gap: var(--ms-2);
+        text-align: center;
+        
         @include mixins.mq(md, max, width) {
             padding: var(--ms02) 5.62vw;
         }
@@ -12,13 +22,6 @@
         * *:last-child {
             margin-bottom: 0;
         }
-
-        display: flex;
-        flex-flow: column nowrap;
-        align-items: center;
-        justify-content: start;
-        row-gap: var(--ms-2);
-        text-align: center;
 
         .adm-proof-body {
             font-weight: 600;
@@ -76,7 +79,6 @@
                     
                     @include mixins.mq(md, min, width) {
                         border-width: 0 0.5rem 0 0;
-                        //padding-bottom: calc(5.62vw - 0.5rem);
                     }
                 }
             }
@@ -93,6 +95,5 @@
                 border-color: #242423;
             }
         }
-
     }
 }

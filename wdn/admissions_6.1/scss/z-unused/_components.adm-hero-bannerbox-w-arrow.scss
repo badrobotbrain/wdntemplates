@@ -1,0 +1,75 @@
+﻿// ToDo: This can be removed. No longer in use. 
+.adm-hero-bannerbox-w-arrow {
+	min-height: 66vh;
+	display: flex;
+	flex-flow: column nowrap;
+	justify-content: center;
+	align-items: center;
+	//@include mixins.pt-10;
+
+	@include mixins.mq(sm, min, width) {
+		min-height: 50vh;
+	}
+
+	@include mixins.mq(md, min, width) {
+		//padding-top: 25vh;
+		//min-height: 100vh;
+	}
+
+	.adm-hero {
+		&-foreground {
+			@include mixins.p-4;
+			background-image: url('/includes/images/bg/bg-angled-lines-top-left.svg'), url('/includes/images/bg/bg-angled-lines-bottom-right.svg');
+			background-repeat: no-repeat, no-repeat;
+			background-position: top left, bottom right;
+		}
+
+		&-heading {
+			@include mixins.p-1;
+			background-color: var(--bg-card);
+			border: solid 5px var(--darkest-gray);
+			line-height: 1.2 !important;
+			margin-bottom: 0;
+			@include mixins.txt-h1;
+			color: var(--heading);
+
+			@include mixins.mq(md, min, width) {
+				@include mixins.txt-xl;
+			}
+
+			@include mixins.mq(xl, min, width) {
+				@include mixins.txt-2xl;
+			}
+		}
+
+		&-background {
+			position: relative;
+			margin-top: -1rem;
+			min-height: 25vh;
+			flex: 1;
+			display: flex;
+			flex-flow: column nowrap;
+			justify-content: flex-end;
+			align-items: center;
+
+			@include mixins.mq(sm, min, width) {
+				min-height: 15vh;
+			}
+
+			@include mixins.mq(md, min, width) {
+				min-height: 35vh;
+			}
+
+			&::before {
+				content: '';
+				position: absolute;
+				top: 2px;
+				bottom: 34px; //Offset from the arrow image
+				left: calc(50% - 6px);
+				width: 12px;
+				background-image: url('/includes/images/bg/bg-repeating-red-dot.svg');
+				background-repeat: round;
+			}
+		}
+	}
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true">
+	<title>Calendar Icon</title>
+	<g>
+		<rect vector-effect="non-scaling-stroke" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" x="1" y="2.87" width="14" height="12.13" rx=".93"/>
+		<path vector-effect="non-scaling-stroke" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M1 6.6h14M4.74 4.27V1M11.27 4.27V1"/>
+		<path fill="none" d="M0 0h16v16H0z"/>
+	</g>
+</svg>

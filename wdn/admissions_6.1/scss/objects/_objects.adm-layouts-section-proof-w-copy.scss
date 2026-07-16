@@ -1,33 +1,35 @@
 //Proof point content blocks designed for the homepage in Summer 2025
 
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
 .unl {
     .adm-section-single-proof-w-copy {
         display: flex;
         flex-flow: column;
         align-items: center;
         justify-content: start;
-        
+
         @include mixins.mq(md, min, width) {
             padding-left: 5.62vw;
             padding-right: 0;
         }
- 
+
         @include mixins.mq(lg, min, width) {
             padding-right: 5.62vw;
             padding-left: 5.62vw;
         }
 
-           .adm-section-wrapper {
-                display: grid;
-                width: 100%;
-                position: relative;
+        .adm-section-wrapper {
+            display: grid;
+            width: 100%;
+            position: relative;
 
-                
+
             @include mixins.mq(md, max, width) {
                 grid-template-areas: "section-media" "section-copy" "section-proof";
-                row-gap: var(--ms04);    
+                row-gap: var(--ms04);
             }
-            
+
             @include mixins.mq(md, min, width) {
                 grid-template-columns: repeat(12, 1fr);
                 grid-template-rows: auto var(--ms06);
@@ -48,12 +50,12 @@
                 grid-row: 1;
             }
 
-            > * {
+            >* {
                 width: 100%;
                 height: auto;
             }
         }
-        
+
         .adm-section-copy {
             z-index: 1;
 
@@ -73,7 +75,7 @@
                 justify-content: center;
             }
 
-            > *:last-child {
+            >*:last-child {
                 margin-bottom: 0;
             }
         }
@@ -104,16 +106,16 @@
         }
 
         &-reverse {
-            
-        @include mixins.mq(md, min, width) {
-            padding-right: 5.62vw;
-            padding-left: 0;
-        }
- 
-        @include mixins.mq(lg, min, width) {
-            padding-right: 5.62vw;
-            padding-left: 5.62vw;
-        }
+
+            @include mixins.mq(md, min, width) {
+                padding-right: 5.62vw;
+                padding-left: 0;
+            }
+
+            @include mixins.mq(lg, min, width) {
+                padding-right: 5.62vw;
+                padding-left: 5.62vw;
+            }
 
             .adm-section-copy {
                 @include mixins.mq(md, min, width) {
@@ -133,7 +135,7 @@
                 @include mixins.mq(md, min, width) {
                     grid-column: 3 / span 4;
                 }
-                
+
                 @include mixins.mq(lg, min, width) {
                     grid-column: 4 / span 3;
                 }
@@ -162,12 +164,12 @@
             display: grid;
             width: 100%;
             position: relative;
-            row-gap: var(--ms08);  
+            row-gap: var(--ms08);
 
             @include mixins.mq(md, max, width) {
                 grid-template-areas: "section-media" "section-copy" "section-proof";
             }
-            
+
             @include mixins.mq(md, min, width) {
                 grid-template-areas: "section-copy section-media" "section-proof section-media";
                 grid-template-columns: 7fr 5fr;
@@ -188,7 +190,7 @@
             align-items: center;
             justify-content: center;
 
-            > * {
+            >* {
                 width: 100%;
                 height: auto;
             }
@@ -210,7 +212,7 @@
                 justify-content: center;
             }
 
-            > *:last-child {
+            >*:last-child {
                 margin-bottom: 0;
             }
         }
@@ -219,8 +221,7 @@
             z-index: 2;
             grid-area: section-proof;
 
-            @include mixins.mq(md, max, width) {
-            }
+            @include mixins.mq(md, max, width) {}
 
             @include mixins.mq(md, min, width) {
                 display: flex;
@@ -253,13 +254,13 @@
             width: 100%;
             position: relative;
             overflow: hidden;
-            
+
             @include mixins.mq(md, max, width) {
                 grid-template-areas: "section-media" "section-copy" "section-proof";
                 row-gap: var(--ms04);
 
             }
-    
+
             @include mixins.mq(md, min, width) {
                 grid-template-areas: "section-media section-copy section-copy" "section-proof section-proof section-proof";
                 grid-template-columns: repeat(3, 1fr);
@@ -284,7 +285,7 @@
             }
 
             img {
-                grid-area: media-wrapper; 
+                grid-area: media-wrapper;
                 display: block;
                 object-fit: cover;
                 width: unset;
@@ -311,5 +312,3 @@
         }
     }
 }
-
-

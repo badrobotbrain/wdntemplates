@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" class="work-indicator">
+	<title>Loading Spinner</title>
+	<g>
+		<path vector-effect="non-scaling-stroke" class="spinner" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M17.66 6.34l-1.89 1.89M6.34 17.66l1.89-1.89M12 4v2.67M12 20v-2.67M6.34 6.34l1.89 1.89M17.66 17.66l-1.89-1.89M4 12h2.67M20 12h-2.67"/>
+		<path fill="none" d="M0 0h24v24H0z"/>
+	</g>
+</svg>

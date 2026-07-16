@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 66" width="66" height="66">
+<title>Icon of circle arrow</title>
+<g>
+  <polyline vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  points="65 1.0094 65 22.3365 43.6729 22.3365"/>
+  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  d="M33.0094,64.9906c-17.6679.0104-31.999-14.3039-32.0094-31.9718C.9896,15.3508,15.3039,1.0198,32.9718,1.0094c13.564-.008,25.6585,8.5388,30.1798,21.3271"/>
+</g>
+</svg>

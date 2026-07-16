@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 66" width="66" height="66">
+	<title>Icon of a clock</title>
+	<g>
+		<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  cx="33" cy="33" r="32"/>
+		<line vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  x1="33" y1="32.9994" x2="33" y2="8.5"/>
+		<line vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  x1="33" y1="33.0022" x2="8.5" y2="32.9994"/>
+		<path stroke-dasharray="4" vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  d="M11.835,38.9994c2.6124,9.233,11.0955,16.0006,21.165,16.0006,12.1503,0,22-9.8497,22-22,0-10.0693-6.7673-18.5522-16-21.1649"/>
+	</g>
+</svg>

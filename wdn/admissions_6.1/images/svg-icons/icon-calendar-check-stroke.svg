@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+	<title>Calendar with check mark</title>
+	<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="17.5" cy="17.5" r="6"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-linejoin="round" d="m20.2 15.8-2.9 3.9c-.2.3-.7.4-1.1.1 0 0 0 0 0 0l-1.5-1.5M9.5 18.5h-8c-.6 0-1-.4-1-1v-14c0-.6.4-1 1-1h18c.6 0 1 .4 1 1V10M5.5.5v5M15.5.5v5M.5 7.5h20"/>
+</svg>

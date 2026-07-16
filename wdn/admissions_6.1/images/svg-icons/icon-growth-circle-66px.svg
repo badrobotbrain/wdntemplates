@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 66" width="66" height="66" aria-hidden="true">
+	<title>Graph arrow pointing up in a circle</title>
+	<g>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M64.5 35.1V16.2H45.6" />
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M64.5 16.2 42.27 38.43a4.2 4.2 0 0 1-5.94 0s0 0 0 0l-8.76-8.76a4.2 4.2 0 0 0-5.94 0s0 0 0 0L4.25 47.05" />
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M64.08 40.65C60.65 54.63 48.04 65 33 65 15.33 65 1 50.67 1 33S15.33 1 33 1c8.84 0 16.84 3.58 22.63 9.37" />
+		<path fill="none" d="M0 0h66v66H0z"/>
+	</g>
+</svg>

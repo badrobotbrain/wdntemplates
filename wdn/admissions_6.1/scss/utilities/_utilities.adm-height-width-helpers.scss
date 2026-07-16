@@ -1,7 +1,8 @@
 ﻿// WIDTH HELPERS
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
 .unl {
 	.adm-w-100-sm-only {
-
 		@include mixins.mq(sm, max, width) {
 			width: 100%;
 		}

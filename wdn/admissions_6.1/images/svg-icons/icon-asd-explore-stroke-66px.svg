@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 66" width="66" height="66">
+  <title>Icon of a compass</title>
+  <g>
+    <circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" cx="33" cy="33" r="32"/>
+    <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M41.26 37.57a5.547 5.547 0 0 1-3 3l-18.58 7.74c-.71.29-1.52-.04-1.82-.75-.13-.32-.14-.68-.02-1l6.9-19.16a5.55 5.55 0 0 1 3.34-3.34l19.17-6.91a1.396 1.396 0 0 1 1.76 1.84l-7.74 18.59Z"/>
+    <circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" cx="33" cy="33" r="4.17"/>
+    <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M33 6.57v2.78M59.43 33h-2.78M51.69 51.69l-1.97-1.97M33 59.43v-2.78M6.57 33h2.78M14.31 14.31l1.97 1.97"/>
+  </g>
+</svg>

@@ -1,4 +1,7 @@
-﻿// Icon Sizes
+﻿@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
+// Icon Sizes
 $icon-xs: .84em; // DCF w-3
 $icon-sm: 1em; // DCF w-4
 $icon-md: 1.78em; // DCF w-6
@@ -7,148 +10,150 @@ $icon-xl: 4.21em; // DCF w-9
 $icon-2xl: 5.62em; // DCF w-10
 $icon-3xl: 7.49em; // DCF w-11
 
-.adm-icon-list {
-	padding-left: 0;
-	list-style: none;
-	margin-bottom: 0;
-
-	&-grid-lg-1col {
-		display: grid;
-		grid-template-columns: 1fr;
-		@include col-gap-6;
-		@include row-gap-7;
-
-		@include mixins.mq(lg, min, width) {
-			@include row-gap-8;
-		}
-	}
-
-	&-flex-md-only {
-		@media (min-width: 42.09em) and (max-width: 74.83em) {
-			display: flex;
-			flex-flow: row wrap;
-			justify-content: center;
-		}
-
-		> * {
-			@media (min-width: 42.09em) and (max-width: 74.83em) {
-				width: 13.32rem;
-			}
-		}
-	}
-
-
-	&-item {
-		display: grid;
-		grid-column-gap: 1em;
-		grid-row-gap: 1em;
-		grid-template-areas: "icon content";
+.unl {
+	.adm-icon-list {
+		padding-left: 0;
+		list-style: none;
 		margin-bottom: 0;
-
-		&.icon-xs {
-			grid-template-columns: $icon-xs auto;
-		}
-
-		&.icon-sm {
-			grid-template-columns: $icon-sm auto;
-		}
-
-
-		&.icon-md {
-			grid-template-columns: $icon-md auto;
-			//@include mixins.mb-8;
-		}
-
-		&.icon-lg {
-			grid-template-columns: $icon-lg auto;
-			//@include mixins.mb-8;
-		}
-
-		&.icon-xl {
-			grid-template-columns: $icon-xl auto;
-			grid-column-gap: 1.33em;
-			grid-row-gap: 1.33em;
-		}
-
-		&.icon-2xl {
-			grid-template-columns: $icon-lg auto;
-			@include mixins.mq(md, min, width) {
-				grid-template-columns: $icon-2xl auto;
-				grid-column-gap: 1.78em;
-				grid-row-gap: 1.78em;
+	
+		&-grid-lg-1col {
+			display: grid;
+			grid-template-columns: 1fr;
+			@include mixins.col-gap-6;
+			@include mixins.row-gap-7;
+	
+			@include mixins.mq(lg, min, width) {
+				@include mixins.row-gap-8;
 			}
 		}
-
-		&.icon-3xl {
-			grid-template-columns: $icon-xl auto;
-			@include mixins.mq(md, min, width) {
-				grid-template-columns: $icon-3xl auto;
-				grid-column-gap: 1.78em;
-				grid-row-gap: 1.78em;
+	
+		&-flex-md-only {
+			@media (min-width: 42.09em) and (max-width: 74.83em) {
+				display: flex;
+				flex-flow: row wrap;
+				justify-content: center;
+			}
+	
+			> * {
+				@media (min-width: 42.09em) and (max-width: 74.83em) {
+					width: 13.32rem;
+				}
 			}
 		}
-
-		&.icon-stacked {
+	
+	
+		&-item {
+			display: grid;
+			grid-column-gap: 1em;
+			grid-row-gap: 1em;
+			grid-template-areas: "icon content";
+			margin-bottom: 0;
+	
+			&.icon-xs {
+				grid-template-columns: $icon-xs auto;
+			}
+	
+			&.icon-sm {
+				grid-template-columns: $icon-sm auto;
+			}
+	
+	
+			&.icon-md {
+				grid-template-columns: $icon-md auto;
+				//@include mixins.mb-8;
+			}
+	
+			&.icon-lg {
+				grid-template-columns: $icon-lg auto;
+				//@include mixins.mb-8;
+			}
+	
+			&.icon-xl {
+				grid-template-columns: $icon-xl auto;
+				grid-column-gap: 1.33em;
+				grid-row-gap: 1.33em;
+			}
+	
+			&.icon-2xl {
+				grid-template-columns: $icon-lg auto;
+				@include mixins.mq(md, min, width) {
+					grid-template-columns: $icon-2xl auto;
+					grid-column-gap: 1.78em;
+					grid-row-gap: 1.78em;
+				}
+			}
+	
+			&.icon-3xl {
+				grid-template-columns: $icon-xl auto;
+				@include mixins.mq(md, min, width) {
+					grid-template-columns: $icon-3xl auto;
+					grid-column-gap: 1.78em;
+					grid-row-gap: 1.78em;
+				}
+			}
+	
+			&.icon-stacked {
+				display: flex;
+				flex-flow: column nowrap;
+				justify-content: center;
+				align-items: center;
+			}
+	
+			&.stacked-sm{
+				@include mixins.mq(md, max, width) {
+					display: flex;
+					flex-flow: column nowrap;
+					justify-content: center;
+					align-items: center;
+				}
+			}
+	
+			&.stacked-md-only {
+				@media (min-width: 42.09em) and (max-width: 74.83em) {
+					display: flex;
+					flex-flow: column nowrap;
+					justify-content: center;
+					align-items: center;
+				}
+			}
+		}
+	
+		&-item-icon {
+			//background-color: pink;
+			grid-area: icon;
 			display: flex;
 			flex-flow: column nowrap;
 			justify-content: center;
-			align-items: center;
-		}
-
-		&.stacked-sm{
-			@include mixins.mq(md, max, width) {
-				display: flex;
-				flex-flow: column nowrap;
-				justify-content: center;
-				align-items: center;
-			}
-		}
-
-		&.stacked-md-only {
-			@media (min-width: 42.09em) and (max-width: 74.83em) {
-				display: flex;
-				flex-flow: column nowrap;
-				justify-content: center;
-				align-items: center;
-			}
-		}
-	}
-
-	&-item-icon {
-		//background-color: pink;
-		grid-area: icon;
-		display: flex;
-		flex-flow: column nowrap;
-		justify-content: center;
-
-		> svg {
-			width: 100%;
-			height: auto;
-			overflow: visible;
-		}
-
-		&.circle-icon {
-			border-radius: 50%;
-			border-width: 2px;
-			border-style: solid;
-			border-color: currentColor;
-			@include mixins.p-1;
-
+	
 			> svg {
 				width: 100%;
+				height: auto;
+				overflow: visible;
+			}
+	
+			&.circle-icon {
+				border-radius: 50%;
+				border-width: 2px;
+				border-style: solid;
+				border-color: currentColor;
+				@include mixins.p-1;
+	
+				> svg {
+					width: 100%;
+				}
 			}
 		}
-	}
-
-	&-item-content {
-		//background-color: lightgreen;
-		grid-area: content;
-		display: flex;
-		flex-flow: column nowrap;
-		justify-content: center;
-
-		> *:last-child {
-			margin-bottom: 0;
+	
+		&-item-content {
+			//background-color: lightgreen;
+			grid-area: content;
+			display: flex;
+			flex-flow: column nowrap;
+			justify-content: center;
+	
+			> *:last-child {
+				margin-bottom: 0;
+			}
 		}
 	}
 }

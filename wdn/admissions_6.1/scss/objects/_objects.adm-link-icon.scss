@@ -1,65 +1,70 @@
-﻿.adm-link-icon {
-	display: flex;
-	flex-flow: row nowrap;
-	align-items: center;
-	column-gap: .42em;
+﻿@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
-	> svg {
-		height: 1em;
-		width: auto;
+.unl {
+	.adm-link-icon {
+		display: flex;
+		flex-flow: row nowrap;
+		align-items: center;
+		column-gap: .42em;
+	
+		> svg {
+			height: 1em;
+			width: auto;
+			overflow: visible;
+		}
+	}
+	
+	.adm-link-icon-arrow {
+		display: block;
+		font-weight: 600;
+		text-decoration-line: none;
+	
+		&:hover {
+			text-decoration-line: underline;
+			text-decoration-thickness: 2px;
+		}
+	
+		&::after {
+			background-color: currentColor;
+			content: "";
+			display: inline-block;
+			height: 1em;
+			width: .75em;
+			margin-left: .18em;
+			mask-image: url('../images/svg-icons/right-angle-quote-single.svg');
+			mask-position: 0% 50%;
+			mask-repeat: no-repeat;
+			mask-size: contain;
+			position: relative;
+			top: .125em;
+		}
+	}
+	
+	.adm-link-icon-mappin {
+		display: block;
 		overflow: visible;
-	}
-}
-
-.adm-link-icon-arrow {
-	display: block;
-	font-weight: 600;
-	text-decoration-line: none;
-
-	&:hover {
-		text-decoration-line: underline;
-		text-decoration-thickness: 2px;
-	}
-
-	&::after {
-		background-color: currentColor;
-		content: "";
-		display: inline-block;
-		height: 1em;
-		width: .75em;
-		margin-left: .18em;
-		mask-image: url('../images/svg-icons/right-angle-quote-single.svg');
-		mask-position: 0% 50%;
-		mask-repeat: no-repeat;
-		mask-size: contain;
-		position: relative;
-		top: .125em;
-	}
-}
-
-.adm-link-icon-mappin {
-	display: block;
-	overflow: visible;
-	
-	&::before {
-		background-color: currentColor;
-		content: "";
-		display: inline-block;
-		height: 1em;
-		width: 1em;
-		margin-right: .18em;
-		mask-image: url('../images/svg-icons/icon-mappin-fill-xs.svg');
-		mask-position: 0% 50%;
-		mask-repeat: no-repeat;
-		mask-size: contain;
-		position: relative;
-	}
-	
-	&.dcf-txt-sm {
+		
 		&::before {
-			height: .9em;
-			width: .9em;
-			top: .1em;
+			background-color: currentColor;
+			content: "";
+			display: inline-block;
+			height: 1em;
+			width: 1em;
+			margin-right: .18em;
+			mask-image: url('../images/svg-icons/icon-mappin-fill-xs.svg');
+			mask-position: 0% 50%;
+			mask-repeat: no-repeat;
+			mask-size: contain;
+			position: relative;
+		}
+		
+		&.dcf-txt-sm {
+			&::before {
+				height: .9em;
+				width: .9em;
+				top: .1em;
+			}
 		}
 	}
 }

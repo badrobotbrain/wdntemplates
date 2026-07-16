@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" height="80" width="80" aria-hidden="true">
+	<title>Icon of pills and a bottle</title>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M74.7,21.83v39.65c-.01,3.65-2.96,6.6-6.61,6.61h-23.13c-3.65-.01-6.6-2.96-6.61-6.61V21.83"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M78,20.17c0,.91-.74,1.65-1.65,1.65h-39.65c-.91,0-1.65-.74-1.65-1.65v-3.3c0-2.74,2.22-4.96,4.96-4.96h33.04c2.74,0,4.96,2.22,4.96,4.96v3.3Z"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M74.7,54.87h-21.48c-.91,0-1.65-.74-1.65-1.65v-19.83c0-.91.74-1.65,1.65-1.65h21.48v23.13Z"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M28.43,63.13c0,2.74-2.22,4.96-4.96,4.96H6.96c-2.74,0-4.96-2.22-4.96-4.96s2.22-4.96,4.96-4.96h16.52c2.74,0,4.96,2.22,4.96,4.96Z"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="15.22" y1="58.17" x2="15.22" y2="68.09"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M30.42,34.85c1.93,1.94,1.93,5.07,0,7.01l-11.7,11.69c-1.97,1.9-5.11,1.85-7.01-.12-1.86-1.92-1.86-4.97,0-6.89l11.68-11.69c1.93-1.94,5.07-1.94,7.01-.01,0,0,0,0,.01.01Z"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="17.55" y1="40.68" x2="24.56" y2="47.69"/>
+</svg>

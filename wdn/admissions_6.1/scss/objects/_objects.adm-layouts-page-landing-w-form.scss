@@ -1,5 +1,4 @@
-﻿
-//OLD Search page style can be cleared out when all LPs are moved
+﻿@use "../../../templates_6.1/scss/mixins/" as mixins;
 
 .adm-layout-lp-w-form {
 	display: grid;
@@ -9,7 +8,7 @@
 	@include mixins.mq(lg, min, width) {
 		grid-template-columns: repeat(12, 1fr);
 		grid-template-rows: repeat(3, auto);
-		@include col-gap-vw;
+		@include mixins.col-gap-vw;
 	}
 
 	#lp-hero {
@@ -62,7 +61,7 @@
 			grid-column: 1 / span 12;
 			grid-row: 3 / span 1;
 			grid-template-columns: repeat(12, 1fr);
-			@include col-gap-vw;
+			@include mixins.col-gap-vw;
 		}
 
 		> *:not(.adm-background-image) {
@@ -89,14 +88,12 @@
 		}
 
 		#lp-main {
-			//background-color: lavender;
 			flex-wrap: wrap;
 
 		@include mixins.mq(lg, min, width) {
 			flex-wrap: nowrap;
 		}
 			#lp-content {
-				//background-color: pink;
 				flex-shrink: 1;
 				max-width: var(--ms29);
 
@@ -124,7 +121,6 @@
 					}
 				}
 			}
-			 
 		}
 	}
 }

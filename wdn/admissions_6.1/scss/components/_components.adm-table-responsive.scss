@@ -1,6 +1,8 @@
 //Polish styles for DCF responsive tables
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
 .unl {
+    
     // Clean up spacing on responsive table default styles
     .dcf-table.dcf-table-responsive.adm-table-polished {
         tr {

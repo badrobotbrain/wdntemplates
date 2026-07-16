@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="30" height="30" aria-hidden="true">
+  <title>Heart Icon</title>
+  <g>
+        <path fill="none" stroke="currentColor" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5" d="M15 27.73S29 17.54 29 10c0-8.7-11.46-11.46-14-.87C12.46-1.46 1 1.31 1 10c0 7.54 14 17.73 14 17.73z"/>
+        <path fill="none" d="M0 0h30v30H0z"/>
+  </g>
+</svg>

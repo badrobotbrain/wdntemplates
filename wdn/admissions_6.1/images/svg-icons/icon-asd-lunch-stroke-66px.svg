@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 66" width="66" height="66">
+  <title>Icon of a hamburger and drink</title>
+  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M51.31,38.6c.34,0,.62.28.62.62s-.28.62-.62.62-.62-.28-.62-.62.28-.62.62-.62"/>
+  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M38.87,38.6c.34,0,.62.28.62.62s-.28.62-.62.62-.62-.28-.62-.62.28-.62.62-.62"/>
+  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M45.09,41.09c.34,0,.62.28.62.62s-.28.62-.62.62-.62-.28-.62-.62.28-.62.62-.62"/>
+  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M36.85,29.27l.75-6.07c.09-.68-.4-1.3-1.08-1.39-.05,0-.09,0-.14,0H9c-.69,0-1.25.55-1.25,1.23,0,.05,0,.11,0,.16l4.67,37.33c.08.63.61,1.09,1.24,1.09h10.27"/>
+  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M62.51,46.69H27.67v-2.49c0-5.5,4.46-9.96,9.96-9.96h14.93c5.5,0,9.96,4.46,9.96,9.96v2.49Z"/>
+  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M65,50.42c0,2.06-1.67,3.73-3.73,3.73H28.91c-2.06,0-3.73-1.67-3.73-3.73h0c0-2.06,1.67-3.73,3.73-3.73h32.36c2.06,0,3.73,1.67,3.73,3.73Z"/>
+  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M62.51,56.64c0,2.75-2.23,4.98-4.98,4.98h-24.89c-2.75,0-4.98-2.23-4.98-4.98v-2.49h34.84v2.49Z"/>
+  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M1,6.54l11.04-2.11c.07-.01.14-.02.2-.03,1.37-.15,2.59.84,2.74,2.21l4.69,43.82"/>
+</svg>

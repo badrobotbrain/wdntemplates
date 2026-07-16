@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+	<title>Plane Icon</title>
+	<g>
+		<path fill="none" d="M0 0h32v32H0z"/>
+		<g>
+			<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M26.58 11.33h-19L6.22 8.62 3.36 8.5A1.37 1.37 0 0 0 2 9.87a1.4 1.4 0 0 0 .11.53l2.57 5.81a2.76 2.76 0 0 0 2.51 1.66h5L9.13 24.3a1.35 1.35 0 0 0 1.2 2H13a1.38 1.38 0 0 0 1-.52l6.42-7.91h6.16A3.26 3.26 0 0 0 30 14.78v-.14a3.33 3.33 0 0 0-3.34-3.31Z"/>
+			<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="m20.63 11.28-3.73-5a1.36 1.36 0 0 0-1.09-.55h-2.57a1.38 1.38 0 0 0-1.37 1.38 1.27 1.27 0 0 0 .15.6l1.79 3.62"/>
+		</g>
+	</g>
+</svg>

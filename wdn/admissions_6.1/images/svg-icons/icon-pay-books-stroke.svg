@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>Icon of a book</title>
+	<g>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M18.52 8.61h36.35c1.82 0 3.3 1.48 3.3 3.3v3.3"/>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M42.44 15.22h22.34c1.82 0 3.3 1.48 3.3 3.3v56.17c0 1.82-1.48 3.3-3.3 3.3H18.52a6.61 6.61 0 0 1-6.61-6.61V8.61"/>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M64.78 15.22V5.3c0-1.82-1.48-3.3-3.3-3.3H18.52a6.61 6.61 0 0 0 0 13.22h11.85M22.35 15.22V78"/>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M42.44 42.34 36.4 36.3l-6.04 6.04V15.17c0-1.67 1.35-3.02 3.02-3.02h6.04c1.67 0 3.02 1.35 3.02 3.02v27.17Z"/>
+		<path d="M0 0h80v80H0z" style="fill:none"/>
+	</g>
+</svg>

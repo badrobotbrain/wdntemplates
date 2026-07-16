@@ -1,9 +1,12 @@
 ﻿// Tiny helpers for responsive color changes
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
 .unl {
 	.adm-color {
 		&-rev-sm-down {
 			@include mixins.mq(md, max, width) {
-				color: $brand-beta !important;
+				color: var.$brand-beta !important;
 			}
 		}
 	}

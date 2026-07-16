@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>Shield with Cross</title>
+	<g>
+		<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M58.17 30.09c0-.91-.74-1.65-1.65-1.65h-8.26v-8.26c0-.91-.74-1.65-1.65-1.65H33.39c-.91 0-1.65.74-1.65 1.65v8.26h-8.26c-.91 0-1.65.74-1.65 1.65v13.22c0 .91.74 1.65 1.65 1.65h8.26v8.26c0 .91.74 1.65 1.65 1.65h13.22c.91 0 1.65-.74 1.65-1.65v-8.26h8.26c.91 0 1.65-.74 1.65-1.65V30.09Z"/>
+		<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M5.31 12.82v25.23c.2 17.08 11.05 32.22 27.16 37.89l3.7 1.37c2.47.91 5.19.91 7.67 0l3.7-1.37C63.65 70.26 74.5 55.13 74.7 38.05V12.82c0-2.03-1.22-3.85-3.09-4.65A80.099 80.099 0 0 0 40 1.99c-10.85-.1-21.6 2-31.61 6.18a5.067 5.067 0 0 0-3.09 4.65Z"/>
+	</g>
+</svg>

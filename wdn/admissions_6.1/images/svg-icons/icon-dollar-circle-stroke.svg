@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>Illustrated Icon of dollar signs in circles</title>
+	<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="53.3" cy="26.7" r="25"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M51.7 36.7V40m0-26.7v3.3m-5 15.1c0 2.7 2.3 5 5 5s5-2.3 5-5-2.3-5-5-5-5-2.3-5-5 2.3-5 5-5 5 2.3 5 5M25 63.3v3.3M25 40v3.3m-5 15c0 2.7 2.3 5 5 5s5-2.3 5-5-2.3-5-5-5-5-2.3-5-5 2.3-5 5-5 5 2.3 5 5"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M28.3 28.3c-15-1-26.6 10.7-26.6 25s11.3 25 25 25 26-12 25-26.7"/>
+	<path fill="none" d="M0 0h80v80H0z"/>
+</svg>

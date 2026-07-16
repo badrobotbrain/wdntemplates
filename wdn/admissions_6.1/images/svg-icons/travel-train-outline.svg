@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+	<title>Train Icon</title>
+	<g>
+		<path fill="none" d="M0 0h32v32H0z"/>
+		<g>
+			<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M2 22.53h24.1a3.89 3.89 0 0 0 2.65-6.75l-9.28-8.56a5.66 5.66 0 0 0-3.79-1.49H2"/>
+			<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M3.87 22.53a3.73 3.73 0 1 0 7.46 0"/>
+			<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M11.33 22.53a3.74 3.74 0 1 0 7.47 0"/>
+			<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M28 15.07h-9.9a5.62 5.62 0 0 1-3.65-1.35l-1.12-1a1.85 1.85 0 0 1-.2-2.63 1.83 1.83 0 0 1 1.41-.65h7.4Z"/>
+			<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M28 15.07s-3.57 1.86-3.57 7.46"/>
+			<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M11.33 22.53a6.74 6.74 0 0 0-6-3.73H2"/>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+	<title>Rollercoaster icon</title>
+	<g>
+		<path fill="none" stroke="currentColor" stroke-width="1" d="M.5 19c3 0 4-10 11.5-10s8.5 10 11.5 10M5.5 12.621V19M9.5 9.421V19M14.5 9.421V19M18.5 12.621V19M16 7a2 2 0 0 0-2-2h-2.5a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5Z"/>
+		<rect fill="none" stroke="currentColor" stroke-width="1" x="4.792" y="6.42" width="4.5" height="2" rx=".5" ry=".5" transform="rotate(-27.267 7.043 7.42)"/>
+		<rect fill="none" stroke="currentColor" stroke-width="1" x=".274" y="11.058" width="4.5" height="2" rx=".5" ry=".5" transform="rotate(-58.686 2.524 12.057)"/>
+	</g>
+</svg>

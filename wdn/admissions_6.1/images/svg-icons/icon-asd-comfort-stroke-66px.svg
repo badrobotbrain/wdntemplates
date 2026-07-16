@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 66" width="66" height="66">
+  <title>Icon of a hamburger and shake sitting on top of books</title>
+  <g>
+    <rect vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  width="11.85" height="64" x="27.07" y="27.07" rx="1.5" ry="1.5" transform="rotate(-90 33 59.07)"/>
+    <rect vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  width="11.85" height="58.93" x="28.31" y="17.76" rx="1.5" ry="1.5" transform="rotate(-90 34.235 47.225)"/>
+    <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  d="M43.52 25.09c.24 0 .44.2.44.44s-.2.44-.44.44-.44-.2-.44-.44.2-.44.44-.44M34.76 25.09c.24 0 .44.2.44.44s-.2.44-.44.44-.44-.2-.44-.44.2-.44.44-.44M39.14 26.84c.24 0 .44.2.44.44s-.2.44-.44.44-.44-.2-.44-.44.2-.44.44-.44M33.34 18.52l.53-4.27a.878.878 0 0 0-.76-.98H13.73a.88.88 0 0 0-.88.87v.12l3.29 26.28c.06.44.43.77.88.77h7.23"/>
+    <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  d="M51.4 30.79H26.87v-1.75c0-3.87 3.14-7.01 7.01-7.01h10.51c3.87 0 7.01 3.14 7.01 7.01v1.75Z"/>
+    <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  d="M53.15 33.41c0 1.45-1.18 2.63-2.63 2.63H27.74c-1.45 0-2.63-1.18-2.63-2.63h0c0-1.45 1.18-2.63 2.63-2.63h22.78c1.45 0 2.63 1.18 2.63 2.63ZM51.4 37.79c0 1.94-1.57 3.5-3.5 3.5H30.38c-1.94 0-3.5-1.57-3.5-3.5v-1.75h24.53v1.75ZM8.1 2.52l7.77-1.49s.1-.02.14-.02c.96-.1 1.83.59 1.93 1.55l3.3 30.85M52.61 41.3v11.85M47.42 41.3v11.85M55.2 53.15V65M50.01 53.15V65"/>
+    <circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  cx="13.13" cy="47.22" r="2.89"/>
+    <circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  cx="11.13" cy="59.07" r="2.89"/>
+  </g>
+</svg>

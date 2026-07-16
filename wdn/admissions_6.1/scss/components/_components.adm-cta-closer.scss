@@ -1,4 +1,6 @@
-// I don't think this is used anymore, but I want to keep it.
+
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
 .unl {
     .adm-cta-closer {
@@ -18,7 +20,6 @@
                 column-gap: var(--ms06);
                 align-items: center;
             }
-
         }
 
         .adm-cta-header {
@@ -73,7 +74,6 @@
             justify-content: center;
             row-gap: var(--ms03);
 
-
             @include mixins.mq(lg, min, width) {
                 flex-flow: row nowrap;
                 column-gap: var(--ms08);
@@ -126,11 +126,6 @@
                 height: auto;
                 max-height: 110%;
                 max-width: var(--ms28);
-
-                // @include mixins.mq(lg, min, width) {
-                //     left: 0;
-                //     transform: scaleX(-1);                 
-                // }
             }
         }
 

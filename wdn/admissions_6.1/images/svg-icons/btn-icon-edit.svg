@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+	<title>Edit Icon</title>
+  <path fill="currentColor" d="M13.1,14.2l-3.8.5.5-3.8L19.6,1.2c.9-.9,2.3-.9,3.3,0,.9.9.9,2.3,0,3.3,0,0,0,0,0,0l-9.8,9.8Z"/>
+  <path  vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" fill="none" d="M12,5.5H2.5c-1.1,0-2,.9-2,2v14c0,1.1.9,2,2,2h14c1.1,0,2-.9,2-2v-9.5"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>Icon of a tag with a plus sign in front of it</title>
+	<g>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="m57.01 33.26 5.95-6.07a9.276 9.276 0 0 0 2.31-5.66V8.31c0-1.82-1.48-3.3-3.3-3.3l-14.07.02a9.23 9.23 0 0 0-5.64 2.34L6.48 43.14a3.301 3.301 0 0 0 0 4.67l15.98 15.98a3.271 3.271 0 0 0 4.63 0l.02-.02 3.47-3.54"/>
+		<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="53.71" cy="16.57" r="4.96"/>
+		<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="56.66" cy="58.17" r="19.83"/>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M56.66 48.26v19.83M66.58 58.17H46.75"/>
+		<path d="M0 0h80v80H0z" style="fill:none"/>
+	</g>
+</svg>

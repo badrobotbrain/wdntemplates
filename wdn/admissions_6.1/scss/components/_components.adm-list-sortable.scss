@@ -1,4 +1,7 @@
 // Used on the PTK nomination form
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
 .unl {
     .adm-list-sortable {
         display: table;
@@ -27,8 +30,7 @@
                 background-color: var(--bg-brand-light-eta);
                 border: solid 1px var(--focus-outline);
                 border-radius: 3px;
-                box-shadow: 0 0 6px rgba($black, 0.2);
-
+                box-shadow: 0 0 6px rgba(var.$black, 0.2);
             }
             
             > div {

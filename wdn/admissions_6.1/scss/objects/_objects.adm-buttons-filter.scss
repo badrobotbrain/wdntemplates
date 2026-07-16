@@ -1,7 +1,10 @@
 ﻿// Used on Scholarship page
+@use "sass:color";
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
 // Color mix for the inactive control hover state.
-$mix-light-blue: mix($brand-eta, $lightest-gray);
+$mix-light-blue: color.mix(var.$brand-eta, var.$lightest-gray);
 .unl {
 	.adm-filter-btn {
 		display: grid;
@@ -23,7 +26,6 @@ $mix-light-blue: mix($brand-eta, $lightest-gray);
 	
 		@media (hover: hover) {
 			&:hover {
-				//color: $brand-eta !important;
 				color: var(--btn-secondary-tertiary-hover);
 	
 				.adm-filter-btn-label {
@@ -46,7 +48,7 @@ $mix-light-blue: mix($brand-eta, $lightest-gray);
 			border-radius: 3px;
 			@include mixins.p-1;
 			padding-left: 1.42188em;
-			@include mixins.mixins.txt-sm;
+			@include mixins.txt-sm;
 			line-height: 1;
 			cursor: pointer;
 			z-index: 1;
@@ -72,8 +74,8 @@ $mix-light-blue: mix($brand-eta, $lightest-gray);
 		.adm-filter-btn-input {
 			&:not(checked) ~ {
 	
-				& .adm-filter-btn-label {
-				}
+				// & .adm-filter-btn-label {
+				// }
 	
 				& .adm-filter-btn-icon {
 	

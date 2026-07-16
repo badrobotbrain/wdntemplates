@@ -1,12 +1,17 @@
+// ToDO: This needs to be updated to work for CSS Aspect Ratio instead of using the padding-top hack. This is a temporary solution until we can update the WDN to use CSS Aspect Ratio.
 // More aspect ratios because sometimes the WDN defaults aren't enough
 // most of this is copied from DCF/_mixins.aspect-ratios.scss
 // These are primarily used on Heroes. ToDo: work styles into the hero instead of using these utility classes
+
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 .unl {
     .adm-aspect-ratio {
         &-21x9-lg {
             &::before {
                 @include mixins.mq (lg, min, width) {
                     padding-top: 42.86% !important;
+                    width: 100%;
+                    aspect-ratio: 21 / 9;
                 }
             }
         }
@@ -15,6 +20,8 @@
             &::before {
                 @include mixins.mq (xl, min, width) {
                     padding-top: 42.86% !important;
+                    width: 100%;
+                    aspect-ratio: 21 / 9;
                 }
             }
         }
@@ -23,6 +30,8 @@
             &::before {
                 @include mixins.mq(sm, max, width) {
                     padding-top: 35% !important;
+                    width: 100%;
+                    aspect-ratio: 35 / 1;
                 }
             }
         }
@@ -31,6 +40,8 @@
             &::before {
                 @include mixins.mq (xl, min, width) {
                     padding-top: 35% !important;
+                    width: 100%;
+                    aspect-ratio: 35 / 1;
                 }
             }
         }

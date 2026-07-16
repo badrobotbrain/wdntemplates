@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>Icon of an apartment building</title>
+	<g>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M21.83 18.52a6.61 6.61 0 0 0-13.22 0v11.57c0 .91.74 1.65 1.65 1.65h9.91c.91 0 1.65-.74 1.65-1.65V18.52ZM41.65 18.52a6.61 6.61 0 0 0-13.22 0v11.57c0 .91.74 1.65 1.65 1.65h9.91c.91 0 1.65-.74 1.65-1.65V18.52ZM21.83 51.57a6.61 6.61 0 0 0-13.22 0v11.57c0 .91.74 1.65 1.65 1.65h9.91c.91 0 1.65-.74 1.65-1.65V51.57ZM41.65 51.57a6.61 6.61 0 0 0-13.22 0v11.57c0 .91.74 1.65 1.65 1.65h9.91c.91 0 1.65-.74 1.65-1.65V51.57ZM71.39 58.17V38.34a6.61 6.61 0 0 0-6.61-6.61h-3.3a6.61 6.61 0 0 0-6.61 6.61v19.83"/>
+		<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="63.13" cy="16.87" r="6.61"/>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M78 58.17H48.26V78h26.43c1.82 0 3.3-1.48 3.3-3.3V58.18ZM48.26 64.78H78M48.26 71.39H78M48.26 2v56.17"/>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M48.26 78H5.3C3.48 78 2 76.52 2 74.7V5.3C2 3.48 3.48 2 5.3 2h57.06c1.8 0 3.52.73 4.76 2.03l8.96 9.32a6.566 6.566 0 0 1 1.81 4.52l.11 40.3"/>
+		<path d="M0 0h80v80H0z" style="fill:none"/>
+	</g>
+</svg>

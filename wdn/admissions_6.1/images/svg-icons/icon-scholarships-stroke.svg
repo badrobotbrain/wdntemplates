@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" width="30" height="30" aria-hidden="true">
+	<title>scholarship icon</title>
+	<g>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M15 20.61H.67V.68h28.66v10.58"/>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M26.83 21.23v8.09l-3.73-3.11-3.74 3.11v-8.09"/>
+		<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="23.1" cy="17.49" r="1.87"/>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M27.73 17.49c.63-.78.75-1.89.22-2.8a2.485 2.485 0 0 0-2.54-1.21c-.36-.93-1.26-1.59-2.32-1.59s-1.96.66-2.32 1.59c-.99-.15-2.01.29-2.54 1.21-.53.92-.41 2.03.22 2.8-.62.78-.75 1.89-.22 2.8.53.92 1.55 1.36 2.54 1.21.36.93 1.26 1.59 2.32 1.59s1.96-.66 2.32-1.59c.99.15 2.01-.29 2.54-1.21.53-.92.41-2.03-.22-2.8Z"/>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M26.83 10.02V6.91a3.74 3.74 0 0 1-3.74-3.74H6.9a3.74 3.74 0 0 1-3.74 3.74v7.47a3.74 3.74 0 0 1 3.74 3.74H15"/>
+	</g>
+</svg>

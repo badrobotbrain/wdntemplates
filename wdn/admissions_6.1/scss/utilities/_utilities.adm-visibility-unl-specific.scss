@@ -1,7 +1,9 @@
 ﻿// This replaces the style found in  WDN's depricated styles
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
 .hide-pagetitle {
 	.dcf-hero-default {
-		@include mixins.mb-0;
+		margin-bottom: 0 !important;
 	}
 
 	#dcf-page-title {

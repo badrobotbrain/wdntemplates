@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+	<title>Car with a P for parking above it</title>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M9.2 21.7h8.3M8.8 14.8l-.2.8c-.2.9-.9 1.5-1.8 1.5H5.6c-1 0-1.8.8-1.8 1.8v1.8c0 .5.4.9.9.9h.9M21.2 21.7h.9c.5 0 .9-.4.9-.9v-.3c0-1.8-1.5-3.3-3.3-3.3h0c-.8 0-1.4-.5-1.7-1.2l-.7-1.7c-.4-1-1.4-1.7-2.6-1.7h-1.8"/>
+	<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="7.4" cy="21.7" r="1.8"/>
+	<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="19.3" cy="21.7" r="1.8"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M12.9 12.5v2.8c0 1 .8 1.8 1.8 1.8h4.9"/>
+	<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="7.2" cy="7.2" r="6.2"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M5.7 10.5V3.8h1.9c1 0 1.9.8 1.9 1.9s-.8 1.9-1.9 1.9H5.7"/>
+</svg>

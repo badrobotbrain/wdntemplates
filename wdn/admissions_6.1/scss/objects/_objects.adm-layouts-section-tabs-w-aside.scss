@@ -1,33 +1,37 @@
 //This is a custom layout to account for a flex+grid rendering bug in Safari 16.4 - MB
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
-.adm-section-tabs-w-aside {
-    display: grid;
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
-    grid-row-gap: 3.16em;
-    grid-template-areas: "tab-nav" "tab-content" "tab-aside";
+.unl {
+    .adm-section-tabs-w-aside {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-row-gap: 3.16em;
+        grid-template-areas: "tab-nav" "tab-content" "tab-aside";
 
-    @include mixins.mq(lg, min, width) {
-        grid-template-columns: 67% auto;
-        grid-column-gap: 3.16vw;
-        grid-template-areas: "tab-nav tab-nav" "tab-content tab-aside";
-    }
-
-    @include mixins.mq(xl, min, width) {
-        grid-column-gap: 4.21em;
-    }
-
-    .adm-grid-area {
-        &-tab-nav {
-            grid-area: tab-nav;
+        @include mixins.mq(lg, min, width) {
+            grid-template-columns: 67% auto;
+            grid-column-gap: 3.16vw;
+            grid-template-areas: "tab-nav tab-nav" "tab-content tab-aside";
         }
 
-        &-tab-content {
-            grid-area: tab-content;
+        @include mixins.mq(xl, min, width) {
+            grid-column-gap: 4.21em;
         }
 
-        &-tab-aside {
-            grid-area: tab-aside;
+        .adm-grid-area {
+            &-tab-nav {
+                grid-area: tab-nav;
+            }
+
+            &-tab-content {
+                grid-area: tab-content;
+            }
+
+            &-tab-aside {
+                grid-area: tab-aside;
+            }
         }
     }
 }

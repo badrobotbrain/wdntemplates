@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+    <title>Diversity Icon</title>
+        <g>
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"  d="M40 1.67a25.07 25.07 0 00-25 25 24.56 24.56 0 0025 25 24.56 24.56 0 0025-25 25.07 25.07 0 00-25-25z"/>
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"  d="M26.67 28.33a25.07 25.07 0 00-25 25 24.55 24.55 0 0025 25 24.56 24.56 0 0025-25 24.56 24.56 0 00-25-25z"/>
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"  d="M53.33 28.33a25.08 25.08 0 00-25 25 24.56 24.56 0 0025 25 24.55 24.55 0 0025-25 25.07 25.07 0 00-25-25z"/>
+            <path d="M0 0h80v80H0z" fill="none"/>
+        </g>
+</svg>

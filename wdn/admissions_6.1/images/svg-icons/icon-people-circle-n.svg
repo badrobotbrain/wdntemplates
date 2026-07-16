@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>Illustration of three people around the letter n</title>
+	<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="40" cy="7.8" r="5.8"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M51.6 25.1c-1.6-6.4-8.1-10.2-14.5-8.6-4.2 1.1-7.5 4.4-8.6 8.6"/>
+	<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="66.4" cy="60.7" r="5.8"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M78 78c-1.6-6.4-8.1-10.2-14.5-8.6-4.2 1.1-7.5 4.4-8.6 8.6"/>
+	<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="13.6" cy="60.7" r="5.8"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M25.1 78c-1.6-6.4-8.1-10.2-14.5-8.6C6.4 70.5 3.1 73.8 2 78M50.1 69.7c-6.5 2.2-13.6 2.2-20.2 0M54 11.9c12.2 6.1 19.1 19.5 17 33M9 45c-2.2-13.5 4.7-26.9 17-33"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M46.6 34v16L33.4 34v16"/>
+	<path fill="none" d="M0 0h80v80H0z"/>
+</svg>

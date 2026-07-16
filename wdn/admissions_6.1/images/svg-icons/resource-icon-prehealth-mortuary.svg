@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" height="80" width="80" aria-hidden="true">
+	<title>Icon of a hearse</title>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="16.95" y1="51.1" x2="56.29" y2="51.1"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M66.25,51.1h9.25c1.38,0,2.49-1.12,2.49-2.49v-.88c0-4.98-4-9.02-8.96-9.09-.04,0-6.84,0-6.88,0h0c-2.04,0-3.86-1.24-4.62-3.13l-1.85-4.63c-1.14-2.84-3.4-4.45-6.95-4.7s-31.47-2.25-33.85-2.25h-3.39c-2.75,0-4.27,1.87-4.98,4.98s-4.51,19.7-4.51,19.7c0,1.38,1.12,2.49,2.49,2.49h2.49"/>
+	<circle fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" cx="11.97" cy="51.1" r="4.98"/>
+	<circle fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" cx="61.27" cy="51.1" r="4.98"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M43.83,26.17v7.48c0,2.75,2.23,4.98,4.98,4.98h13.34"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="9.03" y1="36.44" x2="20.7" y2="31.61"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M25.88,24.58v9.07c0,2.75,2.23,4.98,4.98,4.98h5.46c2.75,0,4.98-2.23,4.98-4.98v-8"/>
+</svg>

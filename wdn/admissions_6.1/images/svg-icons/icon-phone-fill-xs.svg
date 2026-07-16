@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16" class="dcf-w-100% dcf-h-auto">
+	<title>Phone</title>
+	<g>
+		<path fill="currentColor" d="M11.33 0H4.67a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6.66a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2ZM12 12.67a.33.33 0 0 1-.33.33H4.33a.33.33 0 0 1-.33-.33V2.33A.33.33 0 0 1 4.33 2h7.34a.33.33 0 0 1 .33.33Z"/>
+		<path style="fill:none" d="M0 0h16v16H0z"/>
+	</g>
+</svg>

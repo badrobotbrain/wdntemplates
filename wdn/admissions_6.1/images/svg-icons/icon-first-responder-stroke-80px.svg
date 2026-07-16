@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>First Responder Icon</title>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M31.5 23.1h0l-2.8 3.5c-1.1-3.2-.9-6.8.4-9.9-5 .3-9.5 3.1-11.8 7.4l-2.5-2.5c-4.3 4.4-4.3 11.5.2 15.8s11.5 4.3 15.8-.2c3.6-3.7 3.7-9.7.7-14.1zM70 24.3c0-.7-.6-1.3-1.3-1.3H62v-6.7c0-.7-.6-1.3-1.3-1.3h-5.3c-.7 0-1.3.6-1.3 1.3V23h-6.7c-.7 0-1.3.6-1.3 1.3v5.3c0 .7.6 1.3 1.3 1.3H54v6.7c0 .7.6 1.3 1.3 1.3h5.3c.7 0 1.3-.6 1.3-1.3V31h6.7c.7 0 1.3-.6 1.3-1.3v-5.4zM39.3 48.4l-3.4 4.2h-5.8c-.6 0-1.1.5-1.1 1.1 0 .1 0 .3.1.4l2.5 5.9-2.5 5.9c-.2.5 0 1.2.6 1.4.1.1.3.1.4.1h5.8l3.4 4.2c.4.5 1 .5 1.5.2.1 0 .1-.1.2-.2l3.4-4.2H50c.6 0 1.1-.5 1.1-1.1 0-.2 0-.4-.1-.5L47.5 60l3.3-5.8c.3-.5.1-1.1-.4-1.4-.2-.1-.3-.1-.5-.1h-5.6l-3.4-4.2c-.4-.5-1-.5-1.5-.2 0 0-.1 0-.1.1z" />
+	<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="40.1" cy="60" r="4" />
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M40 1.5V40M73.7 58.7 40 40M6.4 58.6 40 40" />
+	<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="40" cy="40" r="38.5" />
+	<path d="M0 0h80v80H0z" style="fill:none"/>
+</svg>

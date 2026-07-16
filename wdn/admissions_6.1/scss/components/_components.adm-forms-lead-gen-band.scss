@@ -1,31 +1,35 @@
-.adm-lead-gen-band {
-    position: relative;
-    @include mixins.pb-4;
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
-    .adm-lead-gen-wrapper {
-        background-color: var(--bg-card);
-        border-radius: 5px;
-        box-shadow: 0 0 6px rgba($black, 0.2);
-        margin-left: auto;
-        margin-right: auto;
-        //padding: calc(1.77778em + 5px); This evens out the top and bottom padding when accounting for leading on headings
-        @include mixins.p-4;
-        width: 60rem;
-        max-width: calc(100vw - 11.24vw);
+.unl {
+    .adm-lead-gen-band {
+        position: relative;
+        @include mixins.pb-4;
 
-        @include mixins.mq(sm, min, width) {
-            @include mixins.p-5;
-        }
-        
-        &-lg-max{
-            @include mixins.mq(md, min, width) {
-                max-width: 42.09rem;
-            } 
-        }
+        .adm-lead-gen-wrapper {
+            background-color: var(--bg-card);
+            border-radius: 5px;
+            box-shadow: 0 0 6px rgba(var.$black, 0.2);
+            margin-left: auto;
+            margin-right: auto;
+            width: 60rem;
+            max-width: calc(100vw - 11.24vw);
+            @include mixins.p-4;
 
-        .adm-section-header {
-            @include mixins.pt-0;
-            @include mixins.pb-6;
+            @include mixins.mq(sm, min, width) {
+                @include mixins.p-5;
+            }
+
+            &-lg-max {
+                @include mixins.mq(md, min, width) {
+                    max-width: 42.09rem;
+                }
+            }
+
+            .adm-section-header {
+                @include mixins.pt-0;
+                @include mixins.pb-6;
+            }
         }
     }
 }

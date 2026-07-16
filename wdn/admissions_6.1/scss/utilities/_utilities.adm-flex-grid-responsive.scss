@@ -1,107 +1,109 @@
 // Responsive changes to the flex box styles. Adjusting whether an element is in column or row orientation and the alignment
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
 .unl {
-// Flex Flow
-.adm-flex-col {
-	&-at-sm {
-		@include mixins.mq(sm, min, width) {
-			flex-direction: column !important;
+
+	// Flex Flow
+	.adm-flex-col {
+		&-at-sm {
+			@include mixins.mq(sm, min, width) {
+				flex-direction: column !important;
+			}
+		}
+
+		&-at-md {
+			@include mixins.mq(md, min, width) {
+				flex-direction: column !important;
+			}
+		}
+
+		&-at-lg {
+			@include mixins.mq(lg, min, width) {
+				flex-direction: column !important;
+			}
+		}
+
+		&-at-xl {
+			@include mixins.mq(xl, min, width) {
+				flex-direction: column !important;
+			}
 		}
 	}
 
-	&-at-md {
-		@include mixins.mq(md, min, width) {
-			flex-direction: column !important;
+	.adm-flex-row {
+		&-at-sm {
+			@include mixins.mq(sm, min, width) {
+				flex-direction: row !important;
+			}
+		}
+
+		&-at-md {
+			@include mixins.mq(md, min, width) {
+				flex-direction: row !important;
+			}
+		}
+
+		&-at-lg {
+			@include mixins.mq(lg, min, width) {
+				flex-direction: row !important;
+			}
+		}
+
+		&-at-xl {
+			@include mixins.mq(xl, min, width) {
+				flex-direction: row !important;
+			}
 		}
 	}
 
-	&-at-lg {
-		@include mixins.mq(lg, min, width) {
-			flex-direction: column !important;
+
+
+	//Align Items
+	.adm-jc-center {
+		&-sm-down {
+			@include mixins.mq(sm, max, width) {
+				justify-content: center !important;
+			}
+		}
+
+		&-md-up {
+			@include mixins.mq(md, min, width) {
+				justify-content: center !important;
+			}
 		}
 	}
 
-	&-at-xl {
-		@include mixins.mq(xl, min, width) {
-			flex-direction: column !important;
+	.adm-jc-end {
+		&-sm-down {
+			@include mixins.mq(sm, max, width) {
+				justify-content: end !important;
+			}
 		}
-	}
-}
 
-.adm-flex-row {
-	&-at-sm {
-		@include mixins.mq(sm, min, width) {
-			flex-direction: row !important;
-		}
-	}
-
-	&-at-md {
-		@include mixins.mq(md, min, width) {
-			flex-direction: row !important;
+		&-md-up {
+			@include mixins.mq(md, min, width) {
+				justify-content: end !important;
+			}
 		}
 	}
 
-	&-at-lg {
-		@include mixins.mq(lg, min, width) {
-			flex-direction: row !important;
+	.adm-ai-center {
+		&-sm-down {
+			@include mixins.mq(md, max, width) {
+				align-items: center !important;
+			}
+		}
+
+		&-md-up {
+			@include mixins.mq(md, min, width) {
+				align-items: center !important;
+			}
+		}
+
+		&-lg-up {
+			@include mixins.mq(lg, min, width) {
+				align-items: center !important;
+			}
 		}
 	}
-
-	&-at-xl {
-		@include mixins.mq(xl, min, width) {
-			flex-direction: row !important;
-		}
-	}
-}
-
-
-
-//Align Items
-.adm-jc-center {
-	&-sm-down {
-		@include mixins.mq(sm, max, width) {
-			justify-content: center !important;
-		}
-	}
-
-	&-md-up {
-		@include mixins.mq(md, min, width) {
-			justify-content: center !important;
-		}
-	}
-}
-
-.adm-jc-end {
-	&-sm-down {
-		@include mixins.mq(sm, max, width) {
-			justify-content: end !important;
-		}
-	}
-
-	&-md-up {
-		@include mixins.mq(md, min, width) {
-			justify-content: end !important;
-		}
-	}
-}
-
-.adm-ai-center {
-	&-sm-down {
-		@include mixins.mq(md, max, width) {
-			align-items: center !important;
-		}
-	}
-
-	&-md-up {
-		@include mixins.mq(md, min, width) {
-			align-items: center !important;
-		}
-	}
-
-	&-lg-up {
-		@include mixins.mq(lg, min, width) {
-			align-items: center !important;
-		}
-	}
-}
 }

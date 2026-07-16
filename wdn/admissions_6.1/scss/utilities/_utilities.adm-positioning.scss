@@ -1,36 +1,34 @@
 ﻿//Admissions flavor of repositioning background patterns behind images.
 // Used on photo blocks to offset the background element (halftone pattern or solid block)
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
 .unl {
 	.adm-bg-block-lt {
+		transform: translate(-1.78em, -1.78em);
 		@include mixins.mq(sm, max, width) {
 			transform: translate(-1em, -1em);
 		}
-
-		transform: translate(-1.78em, -1.78em);
 	}
 
 	.adm-bg-block-lb {
+		transform: translate(-1.78em, 1.78em);
 		@include mixins.mq(sm, max, width) {
 			transform: translate(-1em, 1em);
 		}
-
-		transform: translate(-1.78em, 1.78em);
 	}
 
 	.adm-bg-block-rt {
+		transform: translate(1.78em, -1.78em);
 		@include mixins.mq(sm, max, width) {
 			transform: translate(1em, -1em);
 		}
-
-		transform: translate(1.78em, -1.78em);
 	}
 
 	.adm-bg-block-rb {
+		transform: translate(1.78em, 1.78em);
 		@include mixins.mq(sm, max, width) {
 			transform: translate(1em, 1em);
 		}
-
-		transform: translate(1.78em, 1.78em);
 	}
 
 	.adm-z-neg1 {

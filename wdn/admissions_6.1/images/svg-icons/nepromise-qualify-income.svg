@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 66" width="66" height="66" aria-hidden="true">
+	<title>outline icon of a dollar sign in a circle</title>
+  	<g>
+  		<circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" cx="33" cy="33" r="31.5"/>
+			<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M25.84 40.16A7.16 7.16 0 1033 33a7.16 7.16 0 117.16-7.16M33 14.39v37.22"/>
+			<path fill="none" d="M0 0h66v66H0z"/>
+	</g>
+</svg>

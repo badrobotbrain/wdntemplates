@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>Umbrella Icon</title>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m40 48.3c0-3.7 4.4-6.6 9.9-6.6s9.9 3 9.9 6.6c.5-4.1 4.2-7 8.3-6.6 4.1-.4 7.8 2.5 8.3 6.6v-1.7c0-21-15.4-38-36.3-38s-36.3 17-36.3 38v1.7c.5-4.1 4.2-7 8.3-6.6 4.1-.4 7.8 2.5 8.3 6.6 0-3.7 4.4-6.6 9.9-6.6s9.7 2.9 9.7 6.6z"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m40 8.6v-6.6"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m40 48.3v24.7"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="m40 73c0 2.7 2.2 5 5 5 2.7 0 5-2.2 5-5v-1.7"/>
+	<path fill="none" d="m0 0h80v80h-80z"/>
+</svg>

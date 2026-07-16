@@ -16,6 +16,8 @@ NOTES
 // @media (min-aspect-ratio: 4/3) { /*desktop*/
 // 	background-color: blue;
 // }
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
 
 /* Variables
@@ -36,18 +38,17 @@ NOTES
 /* Body class to adjust elements outside of the hero like the Main Content
 --------------------------------------------- */
 .unl {
-
 	&.adm-layout-hero-parallax {
 		.dcf-header {
 			position: relative;
 			z-index: 1;
 			background: var(--bg-body);
 		}
-	
+
 		.dcf-main {
 			position: relative;
 		}
-	
+
 		.dcf-main-content {
 			background-color: var(--bg-body);
 			position: relative;
@@ -62,7 +63,7 @@ NOTES
 				overflow: hidden;
 				height: var(--adm-parallax-hero-height);
 				max-height: var(--adm-parallax-hero-height);
-		
+
 				.adm-parallax-wrapper {
 					width: 100%;
 					overflow: hidden;
@@ -74,7 +75,7 @@ NOTES
 					justify-content: stretch;
 					align-items: stretch;
 				}
-		
+
 				.adm-parallax-overlay {
 					grid-area: hero-wrap;
 					display: grid;
@@ -86,7 +87,7 @@ NOTES
 					position: relative;
 					z-index: 99;
 				}
-		
+
 				.adm-parallax-layer {
 					grid-area: hero-wrap;
 					width: 100%;
@@ -94,36 +95,35 @@ NOTES
 					z-index: 0;
 					height: var(--adm-parallax-hero-height);
 					width: 100%;
-		
+
 					// Reduced motion to get parallaxed elements to align when GSAP scrollTrigger is disabled
 					@media (prefers-reduced-motion) {
 						position: relative;
-					  }
-					  
+					}
+
 					&.adm-parallax-layer-foreground {
 						z-index: 2;
 					}
-		
+
 					&.adm-parallax-layer-base {
 						z-index: 1;
 					}
-		
+
 					&.adm-parallax-layer-background {
 						z-index: -1;
 					}
-		
+
 					&.adm-parallax-layer-deep {
 						z-index: -2;
 					}
-		
+
 					.adm-parallax-layer-base {
 						position: relative;
 						z-index: -5;
 					}
 				}
-		
+
 			}
 		}
 	}
-	
 }

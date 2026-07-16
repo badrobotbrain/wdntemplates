@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 36" width="10" height="36" aria-hidden="true">
+  <title>three vertical dots</title>
+  <g>
+    <path fill="none" d="M0 0h10v36H0z"/>
+    <circle fill="#d00000" cx="5.07" cy="6" r="3.73"/>
+    <circle fill="#d00000" cx="5.07" cy="18" r="3.73"/>
+    <circle fill="#d00000" cx="5.07" cy="30" r="3.73"/>
+  </g>
+</svg>

@@ -1,0 +1,67 @@
+﻿// ToDo: This can be removed. It's no longer in use.
+
+.adm-stat-grid-images {
+	display: grid;
+	grid-gap: 5px;
+	grid-template-columns: 1fr;
+
+	@include mixins.mq(sm, min, width) {
+		grid-template-columns: repeat(2,1fr);
+	}
+
+	@include mixins.mq(md, min, width) {
+		grid-template-columns: repeat(4,1fr);
+	}
+
+	> li {
+		display: grid;
+		grid-template-areas: "stat-item";
+		background-color: black;
+		margin-bottom: 0;
+
+
+		> * {
+			grid-area: stat-item;
+			justify-self: stretch;
+			align-self: stretch;
+		}
+
+		&::before {
+			content: '';
+			background-color: rgba(0,0,0, 0.6);
+			grid-area: stat-item;
+			justify-self: stretch;
+			align-self: stretch;
+			z-index: 1;
+		}
+
+		.stat-content {
+			z-index: 1;
+			display: grid;
+			grid-template-columns: 1fr;
+			grid-template-rows: auto 50%;
+			@include mixins.p-4;
+			text-align: center;
+			color: $brand-beta;
+
+			> * {
+				display: block;
+			}
+
+			.stat-value {
+				@include mixins.txt-xl;
+				line-height: 1.333333333 !important;
+				font-weight: bold;
+				align-self: end;
+			}
+
+			.stat-description {
+				@include mixins.txt-sm;
+				line-height: 1.333333333 !important;
+			}
+		}
+
+		.stat-image {
+		}
+	}
+}

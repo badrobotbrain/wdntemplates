@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>Desk with Books Icon</title>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M75.1,50.4c-0.2,0.7-0.9,1.1-1.6,1.1H6.5c-0.7,0-1.3-0.5-1.6-1.1l-2.2-6.6c-0.3-0.9,0.2-1.8,1-2.1
+		c0.2-0.1,0.3-0.1,0.5-0.1h71.5c0.9,0,1.7,0.7,1.7,1.7c0,0.2,0,0.4-0.1,0.5L75.1,50.4z"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="10.2" y1="51.6" x2="5.3" y2="78"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="69.8" y1="51.6" x2="74.7" y2="78"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M36.3,4.9C40.2,1,46.5,1.1,50.3,5c3.8,3.9,3.8,10.1,0,13.9L36.3,4.9z"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M50.7,5.3c5,0,9.1,4.1,9.1,9.1c0,0,0,0,0,0V35"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M31.7,31.7H15.2c-2.7,0-5,2.2-5,5s2.2,5,5,5h16.5V31.7z"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="35" y1="21.8" x2="31.7" y2="21.8"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="35" y1="31.7" x2="31.7" y2="31.7"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M31.7,21.8H15.2c-2.7,0-5,2.2-5,5s2.2,5,5,5h16.5V21.8z"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M66.5,41.6H53.2c0-3.7,3-6.6,6.6-6.6S66.5,38,66.5,41.6z"/>
+	<rect fill="none" width="80" height="80"/>
+</svg>

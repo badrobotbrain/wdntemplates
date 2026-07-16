@@ -1,122 +1,127 @@
-﻿$column-gap-sm: 1.78rem;
+﻿@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
+$column-gap-sm: 1.78rem;
 $column-gap-lg: 1.33rem;
 $column-gap-xl: 1.78rem;
 
-.card-grid-read-more {
-	position: relative;
-
-	@include mixins.mq(md, min, width) {
-		display: grid;
-		grid-template-columns: repeat(2, 1fr);
-		grid-template-rows: auto;
-		grid-column-gap: $column-gap-sm;
-	}
-
-	@include mixins.mq(lg, min, width) {
-		grid-template-columns: 1fr;
-	}
-
-	@include mixins.mq(1400px, min, width) {
-		grid-template-columns: repeat(2, 1fr);
-	}
-
-	@include mixins.mq(xl, min, width) {
-		grid-column-gap: $column-gap-xl;
-	}
-
-	.adm-card {
-		opacity: 1;
-		height: auto;
-		max-height: 2000px;
-		transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out;
-		margin-bottom: $column-gap-sm;
-
+.unl {
+	.card-grid-read-more {
+		position: relative;
+	
+		@include mixins.mq(md, min, width) {
+			display: grid;
+			grid-template-columns: repeat(2, 1fr);
+			grid-template-rows: auto;
+			grid-column-gap: $column-gap-sm;
+		}
+	
 		@include mixins.mq(lg, min, width) {
-			margin-bottom: $column-gap-lg;
+			grid-template-columns: 1fr;
 		}
-
-		@include mixins.mq(1400px, min, width){
-			margin-bottom: $column-gap-xl;
+	
+		@media screen and (min-width: 1400px) {
+			grid-template-columns: repeat(2, 1fr);
 		}
-
+	
 		@include mixins.mq(xl, min, width) {
-			margin-bottom: $column-gap-xl;
+			grid-column-gap: $column-gap-xl;
 		}
-
-		> :not(.adm-card-header):not(adm-card-image) {
+	
+		.adm-card {
 			opacity: 1;
-			transition: opacity 0.5s ease-in-out;
+			height: auto;
+			max-height: 2000px;
+			transition: max-height 0.5s ease-in-out, opacity 0.5s ease-in-out;
+			margin-bottom: $column-gap-sm;
+	
+			@include mixins.mq(lg, min, width) {
+				margin-bottom: $column-gap-lg;
+			}
+	
+			@media screen and (min-width: 1400px) {
+				margin-bottom: $column-gap-xl;
+			}
+	
+			@include mixins.mq(xl, min, width) {
+				margin-bottom: $column-gap-xl;
+			}
+	
+			> :not(.adm-card-header):not(adm-card-image) {
+				opacity: 1;
+				transition: opacity 0.5s ease-in-out;
+			}
 		}
-	}
-
-	&.collapsed-on-mobile {
-		@include mixins.mq(md, max, width) {
-			.card-column-wrapper {
-				&:nth-child(1) {
-					.adm-card {
-						&:nth-child(2) {
-							max-height: 70px;
-							overflow: hidden;
-							margin-bottom: 0;
-
-							> :not(.adm-card-header):not(adm-card-image) {
-								opacity: 0;
-								display: none;
+	
+		&.collapsed-on-mobile {
+			@include mixins.mq(md, max, width) {
+				.card-column-wrapper {
+					&:nth-child(1) {
+						.adm-card {
+							&:nth-child(2) {
+								max-height: 70px;
+								overflow: hidden;
+								margin-bottom: 0;
+	
+								> :not(.adm-card-header):not(adm-card-image) {
+									opacity: 0;
+									display: none;
+								}
 							}
 						}
 					}
-				}
-
-				&:not(:nth-child(1)) {
-					.adm-card {
-						display: none;
-						max-height: 0;
-						opacity: 0;
-						overflow: hidden;
+	
+					&:not(:nth-child(1)) {
+						.adm-card {
+							display: none;
+							max-height: 0;
+							opacity: 0;
+							overflow: hidden;
+						}
 					}
 				}
 			}
+	
+	
+			> .read-more-trigger {
+				position: relative;
+				z-index: 3;
+				background-image: url("/includes/images/bg/wavyline.svg");
+				background-repeat: no-repeat;
+				background-size: 100% auto;
+				opacity: 1;
+				transition: opacity 0.5s ease-in-out;
+	
+				@include mixins.mq(md, min, width) {
+					display: none;
+				}
+			}
+	
+			&:after {
+				content: '';
+				background: linear-gradient(to bottom,rgba(#fefdfa,0) 0%, #fefdfa 20px);
+				height: 100px;
+				width: calc(100% + 20px);
+				position: absolute;
+				bottom: -10px;
+				left: -10px;
+				z-index: 2;
+	
+				@media (prefers-color-scheme: dark) {
+					background: linear-gradient(to bottom,rgba(#242423,0) 0%, #242423 20px);
+				}
+	
+				@include mixins.mq(md, min, width) {
+					display: none;
+				}
+			}
 		}
-
-
-		> .read-more-trigger {
-			position: relative;
-			z-index: 3;
-			background-image: url("/includes/images/bg/wavyline.svg");
-			background-repeat: no-repeat;
-			background-size: 100% auto;
-			opacity: 1;
-			transition: opacity 0.5s ease-in-out;
-
-			@include mixins.mq(md, min, width) {
+	
+		&:not(.collapsed-on-mobile) {
+			> .read-more-trigger {
+				opacity: 0;
 				display: none;
 			}
-		}
-
-		&:after {
-			content: '';
-			background: linear-gradient(to bottom,rgba(#fefdfa,0) 0%, #fefdfa 20px);
-			height: 100px;
-			width: calc(100% + 20px);
-			position: absolute;
-			bottom: -10px;
-			left: -10px;
-			z-index: 2;
-
-			@media (prefers-color-scheme: dark) {
-				background: linear-gradient(to bottom,rgba(#242423,0) 0%, #242423 20px);
-			}
-
-			@include mixins.mq(md, min, width) {
-				display: none;
-			}
-		}
-	}
-
-	&:not(.collapsed-on-mobile) {
-		> .read-more-trigger {
-			opacity: 0;
-			display: none;
 		}
 	}
 }

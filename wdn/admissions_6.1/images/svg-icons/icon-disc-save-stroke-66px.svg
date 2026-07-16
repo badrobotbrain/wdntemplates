@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 66" width="66" height="66">
+<title>Icon of floppy disc</title>
+<g>
+  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  d="M60.7333,65H5.2667c-2.3564,0-4.2667-1.9103-4.2667-4.2667h0V19.469c.0005-2.263.8998-4.4331,2.5003-6.0331L13.4331,3.5003c1.6006-1.6011,3.7719-2.5005,6.0359-2.5003h41.2644c2.3564,0,4.2667,1.9103,4.2667,4.2667v55.4667c0,2.3564-1.9103,4.2667-4.2667,4.2667Z"/>
+  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  d="M22.3333,1v17.0667c0,2.3564,1.9103,4.2667,4.2667,4.2667h21.3333c2.3564,0,4.2667-1.9103,4.2667-4.2667V1"/>
+  <line vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  x1="43.6667" y1="9.5333" x2="43.6667" y2="13.8"/>
+  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none"  d="M47.9333,35.1333h-29.8667c-2.3564,0-4.2667,1.9103-4.2667,4.2667v25.6h38.4v-25.6c0-2.3564-1.9103-4.2667-4.2667-4.2667Z"/>
+</g>
+</svg>

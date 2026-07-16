@@ -1,7 +1,10 @@
-﻿.unl {
+﻿@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
+.unl {
 	.adm-table-cost {
 		tr {
-			border-top: 1px solid $light-gray;
+			border-top: 1px solid var.$light-gray;
 			border-bottom: none;
 
 
@@ -10,11 +13,11 @@
 			}
 
 			&.adm-table-cost-row-accent {
-				border-top: 3px solid $light-gray;
+				border-top: 3px solid var.$light-gray;
 			}
-			
+
 			&.adm-table-cost-row-highlight {
-				border-top: 3px solid $brand-epsilon;
+				border-top: 3px solid var.$brand-epsilon;
 				font-weight: bold;
 			}
 		}
@@ -33,7 +36,7 @@
 		&-icon {
 			text-align: center;
 
-			> svg {
+			>svg {
 				height: 1.25rem;
 				width: auto;
 			}

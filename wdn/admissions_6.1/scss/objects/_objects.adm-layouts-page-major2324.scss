@@ -1,6 +1,8 @@
 // MAJOR LIST
 // Most of this is handled with DCF classes. Just need a few styles for the Back-to-Top link
 
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
 // Back to Top link
 #back-to-top-wrapper {
     z-index: 99;
@@ -55,7 +57,7 @@
                     "title"
                     "cta";
                 align-items: end;
-                @include gap-4;
+                @include mixins.gap-4;
 
                     @include mixins.mq(md, min, width) {
                         grid-template-columns: auto max-content;
@@ -85,8 +87,7 @@
                         align-items: flex-end;
                         justify-content: flex-start;
                         align-items: center;
-                        //@include mixins.pt-4;
-                        @include gap-4;
+                        @include mixins.gap-4;
                         padding-bottom: 1.33em;
                         
                         @include mixins.mq(md, min, width) {
@@ -98,7 +99,6 @@
         
             .dcf-main-content {
                 grid-area: content;
-               // background-color: pink;
         
                 > #aspnetForm.main-form {
                     left: 0;
@@ -110,7 +110,6 @@
                     margin-bottom: 0;
                     outline: none;
                 }
-
             }
         }
     
@@ -122,7 +121,7 @@
             "aside-one"
             "main-content"
             "aside-two";
-        @include row-gap-6;
+        @include mixins.row-gap-6;
 
         @include mixins.mq(md, min, width) {
             grid-template-columns: 33% 1fr;
@@ -131,7 +130,7 @@
                 "aside-one main-content"
                 "aside-two main-content";
             column-gap: 5.62vw;
-            @include row-gap-4;
+            @include mixins.row-gap-4;
         }
 
         @include mixins.mq(lg, min, width) {
@@ -150,5 +149,4 @@
             grid-area: main-content;
         }
     }
-
 }

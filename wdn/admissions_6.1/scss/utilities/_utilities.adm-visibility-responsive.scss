@@ -1,14 +1,16 @@
 ﻿// Helpers to hide elements (typically line-breaks) based on viewport width
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
 .unl {
 	.dcf-invisible {
 		&-xs-down {
-			@include mixins.mq(380px, max, width) {
+			@media screen and (max-width: 380px) {
 				display: none !important;
 			}
 		}
 	
 		&-xs-up {
-			@include mixins.mq(380px, min, width) {
+			@media screen and (min-width: 380px) {
 				display: none !important;
 			}
 		}

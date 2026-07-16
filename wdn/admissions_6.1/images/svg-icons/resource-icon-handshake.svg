@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>Handshake Icon</title>
+<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M48.3,40.3l-11.8,3.9c-2.1,0.7-4.3-0.5-4.9-2.5c-0.6-1.8,0.2-3.8,2-4.7l11.4-5.7c2-1,4.3-1.1,6.3-0.4L68.1,37
+	v23.1l-19.8,3.8"/>
+<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M11.9,60.1h8.3L32,73.4c1.6,1.9,4.5,2.1,6.4,0.5c1-0.9,1.6-2.1,1.6-3.4v-2.1l0.6,0.2c2.9,1.1,6.1-0.3,7.3-3.1
+	c0.3-0.7,0.4-1.4,0.4-2.1h1.7c2.7,0,5-2.2,5-5c0-1.1-0.3-2.1-1-3L43.3,42"/>
+<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M35.2,36.1l-1.2-1c-2-1.5-4.6-1.8-6.8-0.9l-15.3,6.1"/>
+<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M2,33.7h6.6c1.8,0,3.3,1.5,3.3,3.3v23.1c0,1.8-1.5,3.3-3.3,3.3H2"/>
+<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M78,63.4h-6.6c-1.8,0-3.3-1.5-3.3-3.3V37c0-1.8,1.5-3.3,3.3-3.3H78"/>
+<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="40" y1="68.4" x2="36.7" y2="65.1"/>
+<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="43.3" y1="58.5" x2="48.3" y2="63.4"/>
+<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="66.9" y1="16.1" x2="58.6" y2="24.4"/>
+<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="40" y1="5" x2="40" y2="16.7"/>
+<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="13.1" y1="16.1" x2="21.4" y2="24.4"/>
+<rect fill="none" width="80" height="80"/>
+</svg>

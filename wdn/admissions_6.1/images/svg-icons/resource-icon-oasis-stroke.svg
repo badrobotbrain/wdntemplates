@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>three people icon</title>
+	<g>
+		<circle stroke="currentColor" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="40" cy="13.57" r="8.26"/>
+		<circle stroke="currentColor" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="63.13" cy="16.87" r="4.96"/>
+		<circle stroke="currentColor" stroke-linecap="round" fill="none" stroke-linejoin="round" cx="16.87" cy="16.87" r="4.96"/>
+		<path stroke="currentColor" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M56.52 62.13C69.23 63.2 78 65.47 78 68.08c0 3.65-17.01 6.61-38 6.61S2 71.73 2 68.08c0-2.61 8.71-4.87 21.34-5.94"/>
+		<path stroke="currentColor" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M48.26 58.17H31.74V36.69c0-4.56 3.7-8.26 8.26-8.26s8.26 3.7 8.26 8.26v21.48ZM68.09 51.57h-9.91V33.4c0-2.74 2.22-4.96 4.96-4.96s4.96 2.22 4.96 4.96v18.17ZM21.83 51.57h-9.92V33.4c0-2.74 2.22-4.96 4.96-4.96s4.96 2.22 4.96 4.96v18.17Z"/>
+	</g>
+</svg>

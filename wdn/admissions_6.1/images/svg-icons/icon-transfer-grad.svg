@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" >
+	<title>Icon of a graduation cap with circular arrows around it</title>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M14.813 11.048v3.75L12 15.736l-2.812-.938v-3.75"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M17.625 10.111 12 8.236l-5.625 1.875L12 11.986l5.625-1.875zM6.375 10.111v3.175"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M20.986 12.485a9 9 0 0 0-15.35-6.863l-.53.53M3.014 11.487a9 9 0 0 0 15.35 6.863l.53-.531"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M15.712 17.819h3.182v3.182M8.288 6.152H5.106V2.97"/>
+</svg>

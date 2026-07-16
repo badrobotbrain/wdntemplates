@@ -1,4 +1,7 @@
-﻿.alert {
+﻿@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
+.alert {
 	@include mixins.mb-8;
 	@include mixins.mr-auto;
 	@include mixins.ml-auto;
@@ -15,12 +18,12 @@
 	}
 
 	.alert-header {
-		@include mixins.mixins.txt-h5;
+		@include mixins.txt-h5;
 	}
 	  
 
 	> *:last-child {
-		@include mixins.mb-0;
+		margin-bottom: 0 !important;
 	}
 
 	&.alert-danger {

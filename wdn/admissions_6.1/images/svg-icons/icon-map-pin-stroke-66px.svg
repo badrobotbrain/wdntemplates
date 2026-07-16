@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 66" width="66" height="66" aria-hidden="true">
+	<title>outline icon of map pin</title>
+  	<g>
+	  <path fill="none" d="M0 0h66v66H0z"/>
+	  <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" d="M53.54 22C53.54 33.39 33 64.5 33 64.5S12.46 33.39 12.46 22a20.54 20.54 0 0141.08 0z"/>
+	  <circle vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linejoin="round" stroke-width="2" fill="none" cx="33" cy="22.04" r="8.22"/>
+	</g>
+</svg>

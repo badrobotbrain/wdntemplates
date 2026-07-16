@@ -1,69 +1,73 @@
-﻿.adm-list {
-	&-steps-callout {
-		list-style: none;
-		counter-reset: steps-callout;
-		border-left: 2px solid $brand-gamma;
+﻿@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
-		@include mixins.mq(md, max, width) {
-			@include mixins.pl-4;
-		}
+.unl {
+	.adm-list {
+		&-steps-callout {
+			list-style: none;
+			counter-reset: steps-callout;
+			border-left: 2px solid var.$brand-gamma;
 
-		&-noborder {
-			border-left: none;
-			@include mixins.pl-0;
-		}
+			@include mixins.mq(md, max, width) {
+				@include mixins.pl-4;
+			}
 
-		> li {
-			position: relative;
-			@include mixins.mb-5;
+			&-noborder {
+				border-left: none;
+				@include mixins.pl-0;
+			}
 
-			&:not(.no-counter) {
-				counter-increment: steps-callout;
-				@include mixins.pl-6;
+			>li {
+				position: relative;
+				@include mixins.mb-5;
 
-				@include mixins.mq(md, min, width) {
-					@include mixins.pl-7;
-				}
+				&:not(.no-counter) {
+					counter-increment: steps-callout;
+					@include mixins.pl-6;
 
-				&:before {
-					position: absolute;
-					top: 0;
-					left: 0;
-					content: counter(steps-callout);
-					//font-family: 'Liberator-HeavyItalic';
-					color: $brand-eta;
-					font-weight: 700;
-					@include mixins.mixins.txt-h3;
-					@include lh-1;
+					@include mixins.mq(md, min, width) {
+						@include mixins.pl-7;
+					}
+
+					&:before {
+						position: absolute;
+						top: 0;
+						left: 0;
+						content: counter(steps-callout);
+						color: var.$brand-eta;
+						font-weight: 700;
+						line-height: 1 !important;
+						@include mixins.txt-h3;
 
 
-					@media (prefers-color-scheme: dark) {
-						color: $brand-beta;
+						@media (prefers-color-scheme: dark) {
+							color: var.$brand-beta;
+						}
 					}
 				}
+
+				&:last-child {
+					margin-bottom: 0 !important;
+				}
+
+				>*:last-child {
+					margin-bottom: 0 !important;
+				}
 			}
 
-			&:last-child {
-				@include mixins.mb-0;
+			&-heading {
+				margin-bottom: 0 !important;
+				@include mixins.txt-h4;
 			}
 
-			> *:last-child {
-				@include mixins.mb-0;
-			}
-		}
+			&-reverse {
+				border-left-color: rgba(var.$brand-beta, .8);
 
-		&-heading {
-			@include mixins.mixins.txt-h4;
-			@include mixins.mb-0;
-		}
-
-		&-reverse {
-			border-left-color: rgba($brand-beta, .8);
-
-			> li {
-				&:not(.no-counter) {
-					&:before {
-						color: $brand-beta;
+				>li {
+					&:not(.no-counter) {
+						&:before {
+							color: var.$brand-beta;
+						}
 					}
 				}
 			}

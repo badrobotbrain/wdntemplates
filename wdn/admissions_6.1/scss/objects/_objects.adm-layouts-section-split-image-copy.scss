@@ -1,67 +1,71 @@
 ﻿// Currently only used on the high achieving page, which is due for a refresh anyway 
-.adm-section-split-image-copy {
-	> .container-copy {
-	grid-area: copy;
-	padding-left: 5.62vw;
-	padding-right: 5.62vw;
-	@include mixins.pt-8;
-	@include mixins.pb-10;
+@use "sass:math";
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
-	@include mixins.mq(lg, min, width) {
-		display: flex;
-		flex-flow: column nowrap;
-		justify-content: center;
-		@include mixins.pt-10;
-	}
+.unl {
+	.adm-section-split-image-copy {
+		display: grid;
+		grid-template-columns: 1fr;
+		grid-template-areas: "image"
+		"copy";
 
-		.adm-section-actions {
-			@include mixins.mt-6;
-		}
-	}
+		>.container-copy {
+			grid-area: copy;
+			padding-left: 5.62vw;
+			padding-right: 5.62vw;
+			@include mixins.pt-8;
+			@include mixins.pb-10;
 
-	> .container-image {
-		grid-area: image;
+			@include mixins.mq(lg, min, width) {
+				display: flex;
+				flex-flow: column nowrap;
+				justify-content: center;
+				@include mixins.pt-10;
+			}
 
-		@include mixins.mq(lg, max, width) {
-			height: 0;
-			overflow: hidden;
-			padding-top: 591.44px / 1127.34px * 100%;
-			position: relative;
-
-			picture {
-				position: absolute;
-				top: 0;
-				left: 0;
-				width: 100%;
-				height: 100%;
+			.adm-section-actions {
+				@include mixins.mt-6;
 			}
 		}
 
-		&.sticky-image {
-			@include mixins.mq(lg, min, width) {
-				img {
-					max-height: 100vh;
-					position: sticky;
-					top: 0px;
+		>.container-image {
+			grid-area: image;
+
+			@include mixins.mq(lg, max, width) {
+				height: 0;
+				overflow: hidden;
+				padding-top: math.div(591.44px, 1127.34px) * 100%;
+				position: relative;
+
+				picture {
+					position: absolute;
+					top: 0;
+					left: 0;
+					width: 100%;
+					height: 100%;
+				}
+			}
+
+			&.sticky-image {
+				@include mixins.mq(lg, min, width) {
+					img {
+						max-height: 100vh;
+						position: sticky;
+						top: 0px;
+					}
 				}
 			}
 		}
-	}
 
-	display: grid;
-	grid-template-columns: 1fr;
-	grid-template-areas:
-				"image"
-				"copy";
-
-	@include mixins.mq(lg, min, width) {
-		grid-template-columns: 50% 50%;
-		grid-template-areas: "image copy";
-	}
-
-	&.layout-reversed {
 		@include mixins.mq(lg, min, width) {
-			grid-template-areas: "copy image";
+			grid-template-columns: 50% 50%;
+			grid-template-areas: "image copy";
+		}
+
+		&.layout-reversed {
+			@include mixins.mq(lg, min, width) {
+				grid-template-areas: "copy image";
+			}
 		}
 	}
 }

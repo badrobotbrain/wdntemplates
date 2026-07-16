@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>Barbell</title>
+	<g>
+		<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M45.89 27 27.04 45.86M52.96 34.07 34.11 52.93M34.11 67.07c2.01 1.9 2.1 5.06.2 7.07a4.996 4.996 0 0 1-7.07.2c-.07-.06-.13-.13-.2-.2L5.83 52.93a5.004 5.004 0 0 1 .12-7.07 5.006 5.006 0 0 1 6.95 0"/>
+		<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M8.18 41.14a5.003 5.003 0 0 1 0-7.07 5.003 5.003 0 0 1 7.07 0l30.64 30.64c1.95 1.95 1.95 5.12 0 7.07s-5.12 1.95-7.07 0L8.18 41.14ZM34.11 15.22a5.003 5.003 0 0 1 0-7.07 5.003 5.003 0 0 1 7.07 0l30.64 30.64c1.99 1.92 2.04 5.08.12 7.07s-5.08 2.04-7.07.12l-.12-.12-30.64-30.64ZM22.33 69.43c1.95 1.95 1.95 5.12 0 7.07s-5.12 1.95-7.07 0L3.47 64.71a4.997 4.997 0 0 1 0-7.08 4.997 4.997 0 0 1 7.08 0"/>
+		<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M45.9 12.86c-1.95-1.95-1.95-5.12 0-7.07s5.12-1.95 7.07 0L74.17 27c1.95 1.95 1.95 5.12 0 7.07s-5.12 1.95-7.07 0"/>
+		<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M57.68 10.5a5.005 5.005 0 0 1 .19-7.07 5.005 5.005 0 0 1 6.87 0l11.79 11.79c1.95 1.95 1.96 5.12 0 7.08s-5.12 1.96-7.08 0h0"/>
+	</g>
+</svg>

@@ -1,0 +1,6 @@
+.unl {
+    .adm-img-zoom-hover img,
+    .adm-img-zoom-hover:hover img {
+        transition: transform 250ms cubic-bezier(.25, .46, .45, .94);
+    }
+}

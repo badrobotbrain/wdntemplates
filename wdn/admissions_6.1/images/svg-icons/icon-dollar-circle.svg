@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" aria-hidden="true">
+	<title>Dollar Icon</title>
+	<g>
+		<circle fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" cx="8" cy="8" r="7"/>
+		<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 5H7.19A1.11 1.11 0 006 6v.17c0 1.33 4 2.33 4 3.64A1.17 1.17 0 018.85 11H6M8 5V3.5M8 12.5V11"/>
+		<path fill="none" d="M0 0h16v16H0z"/>
+	</g>
+</svg>

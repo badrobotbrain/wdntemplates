@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 34" width="60" height="34" aria-hidden="true" >
+	<title>Double arrow pointing down</title>
+  <g>
+	<path fill="#d00000" d="M29.91 20.74L.59 6.44 3.73.02l26.22 12.79L56.94 0 60 6.45 29.91 20.74z"/>
+	<path fill="#d00000" d="M29.32 34L0 19.7l3.13-6.42 26.23 12.79 26.98-12.81 3.07 6.45L29.32 34z"/>
+	<path fill="none" d="M0 0h60v34H0z"/>
+  </g>
+</svg>

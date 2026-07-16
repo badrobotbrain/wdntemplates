@@ -1,17 +1,21 @@
-.adm-event-teaser {
-    display:grid;
-    grid-template:"a b" auto "a c" 1fr/3.16em 1fr;
-    @include row-gap-1;
-    
-    &-title {
-        grid-area:b;
-    }
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
-    &-date {
-        grid-area:a;
-    }
+.unl {
+    .adm-event-teaser {
+        display: grid;
+        grid-template: "a b" auto "a c" 1fr/3.16em 1fr;
+        @include mixins.row-gap-1;
 
-    &-details {
-        grid-area:c;
+        &-title {
+            grid-area: b;
+        }
+
+        &-date {
+            grid-area: a;
+        }
+
+        &-details {
+            grid-area: c;
+        }
     }
 }

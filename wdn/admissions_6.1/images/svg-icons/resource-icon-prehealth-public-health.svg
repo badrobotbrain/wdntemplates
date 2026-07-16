@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" height="80" width="80" aria-hidden="true">
+	<title>Icon of a syringe</title>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M30.49,63.53c-3.8,3.94-10.08,4.05-14.02.24-3.94-3.8-4.05-10.08-.24-14.02.08-.08.16-.16.24-.24l27.35-27.36,14.02,14.02-27.36,27.35Z"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="2" y1="78" x2="16.47" y2="63.53"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="50.83" y1="29.17" x2="63.9" y2="16.1"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M32.14,22.16c-3.23-3.23-3.22-8.46,0-11.68s8.46-3.22,11.68,0c3.23,3.23,3.23,8.46,0,11.68"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M57.84,47.86c3.23,3.23,8.46,3.22,11.68,0s3.22-8.46,0-11.68c-3.23-3.23-8.46-3.23-11.68,0"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="32.82" y1="33.16" x2="46.84" y2="47.18"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="25.81" y1="40.17" x2="29.32" y2="43.67"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="18.81" y1="47.18" x2="22.31" y2="50.68"/>
+	<circle fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" cx="69.74" cy="10.26" r="8.26"/>
+</svg>

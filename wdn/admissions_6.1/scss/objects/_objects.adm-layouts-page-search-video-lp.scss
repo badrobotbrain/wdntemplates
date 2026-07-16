@@ -1,3 +1,6 @@
+
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
 .unl{
     &.adm-layout-page-search-video-lp {
 
@@ -5,8 +8,8 @@
             display: grid;
             grid-template-columns: 1fr;
             grid-template-areas: "intro-title" "intro-video" "intro-text";
-            @include col-gap-8;
-            @include row-gap-6;
+            @include mixins.col-gap-8;
+            @include mixins.row-gap-6;
             
             @include mixins.pt-4;
             @include mixins.pb-6;
@@ -38,5 +41,4 @@
             }
         }
     }
-
 }

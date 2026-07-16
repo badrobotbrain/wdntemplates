@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8" width="8" height="8">
+	<title>Filter Icon Minus</title>
+  <g>
+	    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M1.5 4h5"/>
+      <path fill="none" d="M0 0h8v8H0z"/>
+  </g>
+</svg>

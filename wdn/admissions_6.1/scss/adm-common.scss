@@ -23,10 +23,10 @@
 @use "./elements/" as *;
 
 // Objects
-//@use "./admissions/objects/" as *;
+@use "./objects/" as *;
 
 // Components
-//@use "./admissions/components/" as *;
+@use "./components/" as *;
 
 // Utilities
-//@use "./admissions/utilities/" as *;
+@use "./utilities/" as *;

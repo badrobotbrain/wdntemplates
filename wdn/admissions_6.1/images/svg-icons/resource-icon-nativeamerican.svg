@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+    <title>Native Student Icon</title>
+        <g>
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"  d="M40 1.67A38.23 38.23 0 001.67 40c0 21.67 16.66 38.33 38.33 38.33S78.33 61.67 78.33 40A38.23 38.23 0 0040 1.67zM60 19.17l-40 40"/>
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"  d="M25 54.17C20.83 50 25 38.33 35 28.33c5-5 10.83-8.33 13.33-10v12.5M37.5 41.67h15.83"/>
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"  d="M30.83 48.33h17.5c-9.16 8.34-20 9.17-23.33 5.84M60 19.17c2.5 3.33 1.67 9.16-1.67 15.83H44.17"/>
+            <path d="M0 0h80v80H0z" fill="none"/>
+        </g>
+</svg>

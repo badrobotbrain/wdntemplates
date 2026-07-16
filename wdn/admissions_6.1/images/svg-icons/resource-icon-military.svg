@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+    <title>Military Connected Student Icon</title>
+        <g>
+        <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M68.33 71.67L40 55 11.67 71.67v-10L40 45l28.33 16.67z"/>
+        <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M68.33 50L40 33.33 11.67 50V40L40 23.33 68.33 40z"/>
+        <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M68.33 28.33L40 11.67 11.67 28.33v-10L40 1.67l28.33 16.66z"/>
+        <path d="M0 0h80v80H0z" fill="none"/>
+        </g>
+</svg>

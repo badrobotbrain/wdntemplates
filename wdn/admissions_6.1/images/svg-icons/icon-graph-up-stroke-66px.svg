@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 66" width="66" height="66" aria-hidden="true">
+	<title>Bar graph with an arrow pointing up</title>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M1.5 63.8h63M12.4 63.8V57c0-.8-.6-1.4-1.4-1.4H5.6c-.8 0-1.4.6-1.4 1.4v6.8M28.9 63.8V46c0-.8-.6-1.4-1.4-1.4H22c-.8 0-1.4.6-1.4 1.4v17.8M45.3 63.8V35.1c0-.8-.6-1.4-1.4-1.4h-5.5c-.8 0-1.4.6-1.4 1.4v28.8M61.7 63.8V24.1c0-.8-.6-1.4-1.4-1.4h-5.5c-.8 0-1.4.6-1.4 1.4v39.7M4 39.3 57.7 3.6M56.3 14.5l1.4-10.9-11-1.4"/>
+	<path fill="none" d="M0 0h66v66H0z"/>
+</svg>

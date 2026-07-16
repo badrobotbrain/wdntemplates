@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+    <title>High Ability Student Icon</title>
+        <g>
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"  d="M20.83 71.67h38.34v6.66H20.83zM52.5 30a28.23 28.23 0 01-25.83 0l10 41.67h6.66zM40 1.67a10.13 10.13 0 00-10 10 9.63 9.63 0 0010 10 10.14 10.14 0 0010-10c0-5-5-10-10-10z"/>
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"  d="M55 40.83L64.17 45l-17.5 26.67M25 40.83L15.83 45l17.5 26.67"/>
+            <path d="M0 0h80v80H0z" fill="none"/>
+        </g>
+</svg>

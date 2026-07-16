@@ -1,101 +1,106 @@
-.adm-banner {
-    position: relative;
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
+.unl {
+    .adm-banner {
+        position: relative;
+        
+        &-foreground {
+            @include mixins.pt-9;
+            @include mixins.pb-9;
     
-    &-foreground {
-        @include mixins.pt-9;
-        @include mixins.pb-9;
-
-        @include mixins.mq(md, max, width) {
-            display: flex;
-            flex-flow: column nowrap;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-        }
-
-        @include mixins.mq(xl, min, width) {
-            @include mixins.pt-10;
-            @include mixins.pb-10;
-        }
-
-        & *:last-child {
-            margin-bottom: 0;
-        }
-    }
+            @include mixins.mq(md, max, width) {
+                display: flex;
+                flex-flow: column nowrap;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
     
-    &-headline {
-        margin-top: -0.5rem !important; // ToDo: Replace this with leading-trim whenever that is worked out by the browsers    
-    }
-
-    &-content {
-        max-width: 72ch;
-
-        @include mixins.mq(lg, min, width) {
-            width: 50%;
-        }
-    }
-
-    &-actions {
-        @include mixins.mt-6;
-    }
-
-    &-light-box-content {
-        display: grid;
-        grid-template-areas: "banner-box";
-        place-items: center;
-
-        > * {
-            grid-area: hero;
-          }
-
-        .adm-banner-foreground {
-            z-index: 2;
-            position: relative;
-            align-self: end;
-            display: flex;
-            flex-flow: column nowrap;
-            align-items: center;
-            margin-top: 8em;
-            @include mixins.mb-9;
-            
-            @include mixins.mq(425px, min, width) {
-                margin-top: 10em;
-            }
-            
-            @include mixins.mq(600px, min, width) {
-                margin-top: 12em;
-            }
-            
-            @include mixins.mq(sm, min, width) {
-                margin-top: 14em;
-                @include mixins.p-7;
-            }
-            
-            @include mixins.mq(md, min, width) {
-                margin-top: 20em;
-            }
-            
-            @include mixins.mq(lg, min, width) {
-                margin-top: 14em;
-            }
-            
             @include mixins.mq(xl, min, width) {
-                margin-top: 17em;
-                @include mixins.mb-10;
+                @include mixins.pt-10;
+                @include mixins.pb-10;
             }
-            
-            @include mixins.mq(1800px, min, width) {
-                margin-top: 23em;
-            }
-
-            > .adm-banner-content {
-                width: 100%;
+    
+            & *:last-child {
+                margin-bottom: 0;
             }
         }
-
-        .adm-banner-background {
-            z-index: 1;
-            align-self: start;
+        
+        &-headline {
+            margin-top: -0.5rem !important; // ToDo: Replace this with leading-trim whenever that is worked out by the browsers    
+        }
+    
+        &-content {
+            max-width: 72ch;
+    
+            @include mixins.mq(lg, min, width) {
+                width: 50%;
+            }
+        }
+    
+        &-actions {
+            @include mixins.mt-6;
+        }
+    
+        &-light-box-content {
+            display: grid;
+            grid-template-areas: "banner-box";
+            place-items: center;
+    
+            > * {
+                grid-area: hero;
+              }
+    
+            .adm-banner-foreground {
+                z-index: 2;
+                position: relative;
+                align-self: end;
+                display: flex;
+                flex-flow: column nowrap;
+                align-items: center;
+                margin-top: 8em;
+                @include mixins.mb-9;
+                
+                @media screen and (min-width: 425px) {
+                    margin-top: 10em;
+                }
+                
+                @media screen and (min-width: 600px) {
+                    margin-top: 12em;
+                }
+                
+                @include mixins.mq(sm, min, width) {
+                    margin-top: 14em;
+                    @include mixins.p-7;
+                }
+                
+                @include mixins.mq(md, min, width) {
+                    margin-top: 20em;
+                }
+                
+                @include mixins.mq(lg, min, width) {
+                    margin-top: 14em;
+                }
+                
+                @include mixins.mq(xl, min, width) {
+                    margin-top: 17em;
+                    @include mixins.mb-10;
+                }
+                
+                @media scren and (min-width: 1800px) {
+                    margin-top: 23em;
+                }
+    
+                > .adm-banner-content {
+                    width: 100%;
+                }
+            }
+    
+            .adm-banner-background {
+                z-index: 1;
+                align-self: start;
+            }
         }
     }
 }

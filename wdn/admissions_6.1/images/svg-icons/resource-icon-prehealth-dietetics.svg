@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" height="80" width="80" aria-hidden="true">
+	<title>Icon of an apple</title>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M40,74.7c4.96,0,1.65,3.3,11.57,3.3s19.83-19.83,19.83-33.04-8.26-23.13-18.17-23.13-9.91,3.3-13.22,3.3-3.3-3.3-13.22-3.3-18.17,9.91-18.17,23.13,9.91,33.04,19.83,33.04,6.61-3.3,11.57-3.3Z"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M40,25.13v-6.61c-.01-3.65-2.96-6.6-6.61-6.61h-6.61"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M48.68,16.6c6.57-.92,11.73-6.08,12.65-12.65.13-.93-.52-1.8-1.45-1.93-.16-.02-.32-.02-.48,0-6.57.93-11.73,6.09-12.65,12.65-.14.93.51,1.79,1.44,1.93.16.02.33.02.49,0Z"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M49.13,31.83c7.19,0,13.02,5.83,13.02,13.02,0,0,0,0,0,.01"/>
+</svg>

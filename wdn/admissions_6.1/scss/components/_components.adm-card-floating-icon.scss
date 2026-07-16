@@ -1,44 +1,51 @@
-﻿.adm-card {
-	&.adm-card-floating-icon {
-		border-radius: 0;
-		box-shadow: none;
-		border: $brand-alpha 2px solid;
-		text-align: center;
-		position: relative;
-		@include mixins.p-6;
-		@include mixins.pt-8;
-		margin-top: 1.75rem;
-		//Dark Mode Styles
-		@media (prefers-color-scheme: dark) {
-			border-color: $brand-beta;
-		}
+﻿@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
-		@include mixins.mq(md, min, width) {
-			margin-top: 0;
-		}
+.unl {
+	.adm-card {
+		&.adm-card-floating-icon {
+			border-radius: 0;
+			box-shadow: none;
+			border: var.$brand-alpha 2px solid;
+			text-align: center;
+			position: relative;
+			margin-top: 1.75rem;
+			@include mixins.p-6;
+			@include mixins.pt-8;
 
-		.adm-card-image {
-			position: absolute;
-			top: -1.75rem;
-			left: 50%;
-			transform: translate(-50%, 0);
-			background-color: var(--bg-card);
-			border: $brand-alpha 2px solid;
-			border-radius: 50%;
-			width: 3.5rem;
-			height: 3.5rem;
-			color: $brand-alpha;
-			display: flex;
-			justify-content: center;
-			align-items: center;
 			//Dark Mode Styles
 			@media (prefers-color-scheme: dark) {
-				border-color: $brand-beta;
-				color: $brand-beta;
+				border-color: var.$brand-beta;
 			}
-
-			svg * {
-				stroke-width: 2px !important;
+	
+			@include mixins.mq(md, min, width) {
+				margin-top: 0;
+			}
+	
+			.adm-card-image {
+				position: absolute;
+				top: -1.75rem;
+				left: 50%;
+				transform: translate(-50%, 0);
+				background-color: var(--bg-card);
+				border: var.$brand-alpha 2px solid;
+				border-radius: 50%;
+				width: 3.5rem;
+				height: 3.5rem;
+				color: var.$brand-alpha;
+				display: flex;
+				justify-content: center;
+				align-items: center;
+			
+				//Dark Mode Styles
+				@media (prefers-color-scheme: dark) {
+					border-color: var.$brand-beta;
+					color: var.$brand-beta;
+				}
+	
+				svg * {
+					stroke-width: 2px !important;
+				}
 			}
 		}
 	}

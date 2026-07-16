@@ -1,0 +1,178 @@
+﻿// ToDo: Can be removed. No longer in use.
+
+.cost-definition-list {
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-rows: auto;
+	grid-column-gap: 0;
+	grid-row-gap: 0;
+
+	&-row {
+		display: grid;
+		grid-template-columns: 45px auto;
+		grid-template-rows: auto;
+		grid-column-gap: 0;
+		grid-row-gap: 0;
+		grid-template-areas: "icon content";
+
+		@include mixins.mq(md, min, width) {
+			@include mixins.pl-7;
+			@include mixins.pr-7;
+		}
+	}
+
+	&-header {
+		grid-area: icon /content;
+		grid-column: 1 / span2;
+	}
+
+	&-icon {
+		grid-area: icon;
+		display: grid;
+		justify-items: center;
+		align-items: center;
+		position: relative;
+
+		&:before {
+			content: '';
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+			z-index: 1;
+			background-image: url(../../images/bg/bg-unl-gray-1px.png);
+			background-position: top center;
+			background-repeat: repeat-y;
+		}
+
+
+		.end-row > & {
+			&:before {
+				height: 50%;
+			}
+		}
+
+		> * {
+			z-index: 2;
+		}
+	}
+
+	&-icon-wrapper {
+		display: grid;
+		justify-items: center;
+		align-items: center;
+		border-radius: 50%;
+		background-color: $light-blue;
+		color: $brand-alpha;
+		width: 45px;
+		height: 45px;
+
+		> svg {
+			width: 25px;
+			height: 25px;
+		}
+	}
+
+	&-content {
+		grid-area: content;
+		@include mixins.pl-4;
+		background-image: url(../../images/bg/bg-unl-gray-1px.png);
+		background-position: center left;
+		background-repeat: repeat-x;
+
+		@include mixins.mq(md, min, width) {
+			@include mixins.pl-6;
+		}
+
+		&.subhead {
+			background-image: none;
+			@include mixins.pt-2;
+			@include mixins.pb-1;
+		}
+	}
+
+	&-heading {
+		@include mixins.txt-h3;
+		font-weight: bold;
+	}
+
+	&-subhead {
+		font-weight: normal !important;
+		font-style: italic;
+		color: var(--body);
+		@include mixins.txt-lg;
+		margin-bottom: 0 !important;
+	}
+
+	dl {
+		background-color: var(--bg-card);
+		border: $brand-gamma 1px solid;
+		@include mixins.pt-4;
+		@include mixins.pb-4;
+		@include mixins.pl-5;
+		@include mixins.pr-5;
+		@include mixins.mt-2;
+		@include mixins.mb-2;
+	}
+
+	dt {
+		color: var(--heading);
+		@include mixins.txt-h4;
+		margin-bottom: 0 !important;
+	}
+
+	dd {
+		> *:last-child {
+			margin-bottom: 0;
+		}
+	}
+	// Total Row Styles
+	&-row.total {
+		border-width: 0;
+		border-style: solid;
+		@include mixins.mt-6;
+		@include mixins.mb-6;
+
+		@include mixins.mq(md, min, width) {
+			background-color: var(--bg-card);
+			border-width: 2px;
+		}
+
+		&.epsilon {
+			border-color: $brand-epsilon;
+		}
+
+		&.alpha {
+			border-color: $brand-alpha;
+		}
+	}
+
+	.total &-icon::before {
+		background-image: none;
+	}
+
+	.total.epsilon &-icon-wrapper {
+		background-color: $brand-epsilon;
+		color: $white;
+	}
+
+	.total.alpha &-icon-wrapper {
+		background-color: $brand-alpha;
+		color: $white;
+	}
+
+	.total &-content {
+		background-image: none;
+
+		dl {
+			border-width: 0;
+			margin: 0;
+			background-color: transparent;
+		}
+
+		dt {
+			@include mixins.txt-h2;
+		}
+	}
+}

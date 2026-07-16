@@ -1,10 +1,12 @@
 // Utilitiy classes to define basic card grid layouts
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 .adm-card-grid {
     margin-bottom: 0;
     list-style-type: none;
     display: grid;
-    @include col-gap-vw;
-    @include row-gap-7;
+    @include mixins.col-gap-vw;
+    @include mixins.row-gap-7;
     justify-content: center;
     
     &-minmax {
@@ -21,85 +23,86 @@
 
     &-sm1-md2-lg3 {
         grid-template-columns: 1fr;
-        @include row-gap-5;
+        @include mixins.row-gap-5;
 
         @include mixins.mq(md, min, width) {
             grid-template-columns: repeat(2, 1fr);
-            @include row-gap-6;
+            @include mixins.row-gap-6;
         }
 
         @include mixins.mq(lg, min, width) {
             grid-template-columns: repeat(3, 1fr);
-            @include row-gap-7;
+            @include mixins.row-gap-7;
         }
 
-        @include mixins.mq(1900px, min, width) {
+        @media screen and (min-width: 1900px) {
             grid-template-columns: repeat(4, 1fr);
         }
     }
 
     &-sm1-md2-2xl3 {
         grid-template-columns: 1fr;
-        @include row-gap-5;
+        @include mixins.row-gap-5;
 
         @include mixins.mq(md, min, width) {
             grid-template-columns: repeat(2, 1fr);
-            @include row-gap-6;
+            @include mixins.row-gap-6;
         }
 
-        @include mixins.mq(1900px, min, width) {
+        @media screen and (min-width: 1900px) {
             grid-template-columns: repeat(3, 1fr);
         }
     }
 
     &-sm1-md2-2xl4 {
         grid-template-columns: 1fr;
-        @include row-gap-5;
+        @include mixins.row-gap-5;
 
         @include mixins.mq(md, min, width) {
             grid-template-columns: repeat(2, 1fr);
-            @include row-gap-6;
+            @include mixins.row-gap-6;
         }
 
-        @include mixins.mq(1900px, min, width) {
+        @media screen and (min-width: 1900px) {
             grid-template-columns: repeat(4, 1fr);
         }
     }
 
     &-sm1-md2-lg4 {
         grid-template-columns: 1fr;
-        @include row-gap-5;
+        @include mixins.row-gap-5;
 
         @include mixins.mq(sm, min, width) {
             grid-template-columns: repeat(2, 1fr);
-            @include row-gap-6;
+            @include mixins.row-gap-6;
         }
 
         @include mixins.mq(lg, min, width) {
             grid-template-columns: repeat(4, 1fr);
-            @include row-gap-7;
+            @include mixins.row-gap-7;
         }
     }
 
     &-sm1-md2-xl4 {
         grid-template-columns: 1fr;
-        @include row-gap-5;
+        @include mixins.row-gap-5;
 
         @include mixins.mq(sm, min, width) {
             grid-template-columns: repeat(2, 1fr);
-            @include row-gap-6;
+            @include mixins.row-gap-6;
         }
 
         @include mixins.mq(xl, min, width) {
             grid-template-columns: repeat(4, 1fr);
-            @include row-gap-7;
+            @include mixins.row-gap-7;
         }
     }
 
     &-sm1-md2 {
         grid-template-columns: minmax(280PX, 400px);
         // Against WDN breakpoint recommendations, this layout changes at the size specific to ipads in landscape orientation
-        @include mixins.mq(1024px, min, width) {
+        
+        @media screen and (min-width: 1024px) {
             grid-template-columns: repeat(2,minmax(280px, 480px));
         }
     }
@@ -107,7 +110,7 @@
     &-sm1-md3 {
         grid-template-columns: minmax(280PX, 400px);
         // Against WDN breakpoint recommendations, this layout changes at the size specific to ipads in landscape orientation
-        @include mixins.mq(1024px, min, width) {
+        @media screen and (min-width: 1024px) {
             grid-template-columns: repeat(3,minmax(280px, 480px));
         }
     }

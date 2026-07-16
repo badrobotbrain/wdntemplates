@@ -8,13 +8,13 @@
             padding-left: 2.25em;
 
             ::marker {
-                @include mixins.mixins.txt-h3;
                 font-weight: bold;
                 color: var(--heading);
+                @include mixins.txt-h3;
             }
 
             li:not(:last-child) {
-                @include mixins.mixins.mb-6;
+                @include mixins.mb-6;
             }
         }
     }

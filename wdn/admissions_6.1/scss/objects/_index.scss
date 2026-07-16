@@ -1,0 +1,38 @@
+///////////////////
+// THEME / OBJECTS
+//////////////////
+
+
+@use "sass:meta";
+
+
+@layer objects {
+  @include meta.load-css("@dcf/scss/objects/");
+  @include meta.load-css("./objects.adm-background-animated.scss");
+  @include meta.load-css("./objects.adm-background-photos.scss");
+  @include meta.load-css("./objects.adm-background-section-divider.scss");
+  @include meta.load-css("./objects.adm-borders-inset.scss");
+  @include meta.load-css("./objects.adm-button-work-indicator.scss");
+  @include meta.load-css("./objects.adm-buttons-button-as-link.scss");
+  @include meta.load-css("./objects.adm-buttons-filter.scss");
+  @include meta.load-css("./objects.adm-buttons-video-play.scss");
+  @include meta.load-css("./objects.adm-buttons.scss");
+  @include meta.load-css("./objects.adm-layouts-grids-cards.scss");
+  @include meta.load-css("./objects.adm-layouts-grids-scholarship-filters.scss");
+  @include meta.load-css("./objects.adm-layouts-page-landing-w-form.scss");
+  @include meta.load-css("./objects.adm-layouts-page-major2324.scss");
+  @include meta.load-css("./objects.adm-layouts-page-search-video-lp.scss");
+  @include meta.load-css("./objects.adm-layouts-section-main-sidebar.scss");
+  @include meta.load-css("./objects.adm-layouts-section-proof-w-copy.scss");
+  @include meta.load-css("./objects.adm-layouts-section-split-image-copy.scss");
+  @include meta.load-css("./objects.adm-layouts-section-tabs-w-aside.scss");
+  @include meta.load-css("./objects.adm-link-animate-underline.scss");
+  @include meta.load-css("./objects.adm-link-icon.scss");
+  @include meta.load-css("./objects.adm-overlays.scss");
+  @include meta.load-css("./objects.adm-proof-point.scss");
+  @include meta.load-css("./objects.adm-section-header.scss");
+  @include meta.load-css("./objects.adm-typography-accents.scss");
+  @include meta.load-css("./objects.adm-typography-lists.scss");
+};
+
+

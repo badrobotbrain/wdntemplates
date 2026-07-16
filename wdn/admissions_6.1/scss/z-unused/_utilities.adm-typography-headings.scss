@@ -1,0 +1,34 @@
+﻿// ToDo: This can be removed. It was used on the now defunct Why Nebraska page. -- MB
+
+// This is the large section headlines initially used on the Why Nebraska (2020) section - MB
+// This is typically paired with the Liborator font family that is specific with the .unl-font-display class on the element
+
+.adm-section-header-display {
+	@include mixins.txt-3xl;
+	letter-spacing: 0.5px !important;
+
+	@include mixins.mq(md, min, width) {
+		@include mixins.txt-6xl;
+	}
+	
+	@include mixins.mq(lg, min, width) {
+		@include mixins.txt-4xl;
+	}
+
+	@include mixins.mq(xl, min, width) {
+		@include mixins.txt-5xl;
+	}
+}
+
+// ToDo: This can be removed. It was used on the now defunct Out of State Estimator. -- MB
+.adm-txt-display-2xl-to-6xl {
+	@include mixins.txt-2xl;
+
+	@include mixins.mq(sm, min, width) {
+		@include mixins.txt-4xl;
+	}
+
+	@include mixins.mq(md, min, width) {
+		@include mixins.txt-6xl;
+	}
+}

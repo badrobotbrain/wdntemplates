@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 66 66" width="66" height="66" aria-hidden="true">
+ 	<title>outline icon of a star</title>
+	<g>
+		<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" fill="none" d="M33 1.5l8.22 21.91H64.5L45.33 39.85l8.22 24.65L33 49.44 12.45 64.5l8.22-24.65L1.5 23.41h23.28z"/>
+		<path fill="none" d="M0 0h66v66H0z"/>
+	</g>
+</svg>

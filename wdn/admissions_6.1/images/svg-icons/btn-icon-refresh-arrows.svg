@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+	<title>button-refresh-arrows</title>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M5.25 14.248v4.5H.75M18.75 9.748v-4.5h4.5" class="a"/>
+	<path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M19.032 5.245A9.752 9.752 0 0 1 8.246 21M4.967 18.751A9.753 9.753 0 0 1 15.754 3" class="a"/>
+</svg>

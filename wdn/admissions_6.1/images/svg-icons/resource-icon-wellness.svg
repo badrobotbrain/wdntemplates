@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>Two people with a heart in front of them</title>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M63.14 77.02c-.63.66-1.68.68-2.34.05l-.05-.05-12.49-13.03a8.11 8.11 0 0 1-1.52-9.34h0c2-4 6.86-5.62 10.86-3.62.78.39 1.49.9 2.1 1.52l2.23 2.23 2.23-2.23a8.1 8.1 0 0 1 11.45 0c.61.61 1.13 1.32 1.52 2.1h0c1.56 3.12.95 6.88-1.51 9.34L63.13 77.02ZM2 51.82c0-10.95 8.88-19.83 19.83-19.83s19.83 8.88 19.83 19.83H2Z"/>
+	<circle fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" cx="21.83" cy="14.64" r="12.39"/>
+	<circle fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" cx="53.22" cy="14.64" r="12.39"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M64.69 35.65a19.837 19.837 0 0 0-21.37-.99"/>
+</svg>

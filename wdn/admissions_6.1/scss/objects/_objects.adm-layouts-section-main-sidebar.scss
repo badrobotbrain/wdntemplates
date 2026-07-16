@@ -1,4 +1,7 @@
 // This is used for the Events layout. With the volume of pages we have under that node, it's easier to handle the layout with a single style sheet.
+
+@use "../../../templates_6.1/scss/mixins/" as mixins;
+
 .adm-layout-section-main-sidebars-right {
     display: grid;
     grid-template-columns: 1fr;
@@ -7,7 +10,7 @@
         "aside-one"
         "main-content"
         "aside-two";
-    @include row-gap-6;
+    @include mixins.row-gap-6;
 
     @include mixins.mq(md, min, width) {
         grid-template-columns: 1fr 33% ;

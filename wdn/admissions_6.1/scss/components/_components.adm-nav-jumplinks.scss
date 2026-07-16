@@ -1,58 +1,62 @@
 //Full Width Jump Links currently used on the Majors page
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
-.adm-jumplinks {
+.unl {
+    .adm-jumplinks {
 
-    &-sticky {
-        position: sticky;
-        top: 0;
-        transition: all ease-in .3s;
-        border-bottom-style: solid;
-        border-bottom-width: 1px;
-        border-bottom-color: rgba(199,200,202, 0);
-
-        &.is-stuck {
-            border-bottom-color: rgba(199,200,202, 1);
-        }
-        
-        &:before {
-            content: '';
-            display: block;
-            position: absolute;
-            z-index: 2;
+        &-sticky {
+            position: sticky;
             top: 0;
-            left: 0;
-            //height: calc(100% - 0.75em - 2px);
-            height: 100%;
-            width: 5vw;
-            background: linear-gradient(90deg, rgba(254,253,250, 1), rgba(254,253,250, 1) 20%, rgba(254,253,250, 0));
-            @media (prefers-color-scheme: dark) {
-                background: linear-gradient(90deg, rgba(36,36,35, 1), rgba(36,36,35, 1) 60%, rgba(36,36,35, 0));
+            transition: all ease-in .3s;
+            border-bottom-style: solid;
+            border-bottom-width: 1px;
+            border-bottom-color: rgba(199, 200, 202, 0);
+
+            &.is-stuck {
+                border-bottom-color: rgba(199, 200, 202, 1);
+            }
+
+            &:before {
+                content: '';
+                display: block;
+                position: absolute;
+                z-index: 2;
+                top: 0;
+                left: 0;
+                //height: calc(100% - 0.75em - 2px);
+                height: 100%;
+                width: 5vw;
+                background: linear-gradient(90deg, rgba(254, 253, 250, 1), rgba(254, 253, 250, 1) 20%, rgba(254, 253, 250, 0));
+
+                @media (prefers-color-scheme: dark) {
+                    background: linear-gradient(90deg, rgba(36, 36, 35, 1), rgba(36, 36, 35, 1) 60%, rgba(36, 36, 35, 0));
+                }
+            }
+
+            &:after {
+                content: '';
+                display: block;
+                position: absolute;
+                z-index: 2;
+                top: 0;
+                right: 0;
+                height: 100%;
+                width: 5vw;
+                background: linear-gradient(90deg, rgba(254, 253, 250, 0), rgba(254, 253, 250, 1) 60%, rgba(254, 253, 250, 1));
+
+                @media (prefers-color-scheme: dark) {
+                    background: linear-gradient(90deg, rgba(36, 36, 35, 0), rgba(36, 36, 35, 1) 60%, rgba(36, 36, 35, 1));
+                }
             }
         }
 
-        &:after {
-            content: '';
-            display: block;
-            position: absolute;
-            z-index: 2;
-            top: 0;
-            right: 0;
-            //height: calc(100% - 0.75em - 2px);
-            height: 100%;
-            width: 5vw;
-            background: linear-gradient(90deg, rgba(254,253,250, 0), rgba(254,253,250, 1) 60%, rgba(254,253,250, 1));
-            @media (prefers-color-scheme: dark) {
-                background: linear-gradient(90deg, rgba(36,36,35, 0), rgba(36,36,35, 1) 60%, rgba(36,36,35, 1));
+        .dcf-btn-tertiary {
+            &.section-active {
+                background-color: var(--bg-btn-primary);
+                border-color: var(--b-btn-primary);
+                color: var(--btn-primary);
             }
         }
     }
-
-    .dcf-btn-tertiary {
-        &.section-active {
-            background-color: var(--bg-btn-primary);
-            border-color: var(--b-btn-primary);
-            color: var(--btn-primary);
-        }
-    }
-
 }

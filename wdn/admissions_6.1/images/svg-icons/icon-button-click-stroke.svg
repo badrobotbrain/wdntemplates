@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" aria-hidden="true">
+    <title>Button Click Icon</title>
+    <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M17.1 9.2H4.8C2.7 9.2 1 7.5 1 5.4c0-2.1 1.7-3.8 3.8-3.8h22.3c2.1 0 3.8 1.7 3.8 3.8 0 2.1-1.7 3.8-3.8 3.8h-5.8" />
+    <path vector-effect="non-scaling-stroke" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M28.5 30.4c-.1.2-.5.6-.7.6H17c-.2 0-.6-.1-.7-.5L9.8 19c-.1-.2-.1-.6 0-.8s.5-.5.7-.5h1.6c.2 0 .6.1.7.2l2.8 3.5c.2.2.6.5.9.2.2-.1.6-.5.6-.8V5.3c0-.5.1-.8.6-.8h3c.1 0 .5 0 .5.8v9.2c0 .5.2.7.6.8l8.8 3.3c.2.1.5.5.5.8l-2.6 11z" />
+</svg>

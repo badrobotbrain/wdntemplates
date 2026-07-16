@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" height="80" width="80" aria-hidden="true">
+	<title>Icon of a thermometer</title>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M44.84,23.23L4.47,63.6c-3.29,3.29-3.29,8.63,0,11.93,3.29,3.29,8.63,3.29,11.93,0l40.37-40.37c9,2.41,18.24-2.93,20.66-11.93,2.41-9-2.93-18.24-11.93-20.66-9-2.41-18.24,2.93-20.66,11.93-.77,2.86-.77,5.87,0,8.73Z"/>
+	<circle fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" cx="61.12" cy="18.88" r="4.22"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="44.8" y1="35.2" x2="4.5" y2="75.5"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="16.4" y1="75.53" x2="13.41" y2="72.55"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="31.3" y1="60.62" x2="28.32" y2="57.64"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="46.21" y1="45.72" x2="37.26" y2="36.77"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+    <title>Disability Icon</title>
+        <g>
+            <circle fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"  cx="32.1" cy="57.9" r="20.1"/>
+            <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"  d="M63.3 67.1l1.8-25.7-20.3.7M37.5 38.3l13.7-16.2-18.7-11.6-11.1 9.8"/>
+            <circle fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"  cx="60.2" cy="9.8" r="7.8"/>
+            <path fill="none" d="M0 0h80v80H0z"/>
+        </g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="15.111" height="15.111" viewBox="0 0 15.111 15.111" aria-hidden="true">
+	<title>Printer Icon</title>
+  <g>
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M3.322 10.848H1.441A.941.941 0 01.5 9.907V5.204a.941.941 0 01.941-.941H13.67a.941.941 0 01.941.941v4.7a.941.941 0 01-.941.941h-1.881"/>
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M2.381 6.144h.941"/>
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M3.322 8.026h8.466v6.585H3.322z"/>
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M11.788 4.263H3.322V1.441A.941.941 0 014.263.5h6.585a.941.941 0 01.941.941z"/>
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M5.204 9.907h4.704"/>
+    <path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M5.204 11.789h3.293"/>
+  </g>
+</svg>

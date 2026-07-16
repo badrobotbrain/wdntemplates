@@ -1,24 +1,28 @@
-﻿.adm-form-name-row {
-	//background-color: pink;
-	grid-template-columns: auto 7.49em;
-	grid-template-areas:
-		"fname midinitial" "lname lname";
+﻿@use "../../../templates_6.1/scss/mixins/" as mixins;
 
-	@include mixins.mq(md, min, width) {
-		grid-template-columns: auto 7.49em auto;
+.unl {
+	.adm-form-name-row {
+		//background-color: pink;
+		grid-template-columns: auto 7.49em;
 		grid-template-areas:
-			"fname midinitial lname";
-	}
+			"fname midinitial" "lname lname";
 
-	.adm-form-fname {
-		grid-area: fname;
-	}
+		@include mixins.mq(md, min, width) {
+			grid-template-columns: auto 7.49em auto;
+			grid-template-areas:
+				"fname midinitial lname";
+		}
 
-	.adm-form-midinitial {
-		grid-area: midinitial;
-	}
+		.adm-form-fname {
+			grid-area: fname;
+		}
 
-	.adm-form-lname {
-		grid-area: lname;
+		.adm-form-midinitial {
+			grid-area: midinitial;
+		}
+
+		.adm-form-lname {
+			grid-area: lname;
+		}
 	}
 }

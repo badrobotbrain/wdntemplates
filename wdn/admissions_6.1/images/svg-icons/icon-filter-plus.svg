@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8" width="8" height="8">
+	<title>Filter Icon Plus</title>
+  <g>
+	<path fill="none" d="M0 0h8v8H0z"/>
+	<path fill="none" stroke="currentColor" d="M4 .5v7"/>
+	<path fill="none" stroke="currentColor" d="M.5 4h7"/>
+  </g>
+</svg>

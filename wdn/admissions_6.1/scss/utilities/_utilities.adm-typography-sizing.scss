@@ -1,9 +1,11 @@
-﻿.unl {
+﻿@use "../../../templates_6.1/scss/mixins/" as mixins;
+
+.unl {
 	.adm-txt {
 		&-sm {
 			&-sm-down {
 				@include mixins.mq(md, max, width) {
-					@include mixins.mixins.txt-sm;
+					@include mixins.txt-sm;
 				}
 			}
 			
@@ -24,7 +26,7 @@
 
 		&-h3 {
 			&-xs-down {
-				@include mixins.mq (380px, max, width) {
+				@media screen and (max-width: 380px) {
 					font-size: 1.78em !important;
 				}
 			}
@@ -69,7 +71,7 @@
 		// have to do this to override some !important declarations in WDN
 		// Using this in heroes.
 		&-h4-sm-h2-md {
-			@include mixins.mixins.txt-h4;
+			@include mixins.txt-h4;
 
 			@include mixins.mq(md, min, width) {
 				font-size: 2em !important;

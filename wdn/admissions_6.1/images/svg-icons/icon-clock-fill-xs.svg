@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+	<title>Clock</title>
+	<g>
+		<path fill="currentColor" d="M8 0a8 8 0 1 0 8 8 8 8 0 0 0-8-8Zm3.47 11.48a.69.69 0 0 1-1 0l-3.3-3A.64.64 0 0 1 7 8V4.33a.67.67 0 0 1 1.33 0v3.38l3.09 2.83a.66.66 0 0 1 .05.94Z"/>
+		<path style="fill:none" d="M0 0h16v16H0z"/>
+	</g>
+</svg>

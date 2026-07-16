@@ -1,0 +1,179 @@
+﻿// Basic Gallery Item
+// ToDo: This can be removed. This was from the Why Nebraska page.
+.gallery-item {
+	position: relative;
+
+	&.gallery-item-accd-desc { // This is used on the Why NE sub pages for the Clubs section
+		display: grid;
+		grid-template-columns: 1fr;
+		grid-template-rows: auto;
+		grid-template-areas: "gallery-item";
+		color: $brand-beta;
+		background-color: $brand-alpha;
+
+		.gallery-item {
+			&-image {
+				grid-area: gallery-item;
+				z-index: 1;
+
+				> img {
+					mix-blend-mode: multiply;
+					-webkit-filter: grayscale(70%);
+					-moz-filter: grayscale(70%);
+					-ms-filter: grayscale(70%);
+					-o-filter: grayscale(70%);
+				}
+
+				&:before {
+					height: 100%;
+
+					@media screen and (min-width: 1197px) and (max-width: 1399px) {
+						padding-top: 75% !important;
+					}
+				}
+			}
+
+			&-details {
+				grid-area: gallery-item;
+				z-index: 2;
+				@include mixins.p-4;
+				align-self: end;
+				background: linear-gradient(0deg, rgba($darkest-gray,0.5) 50%, rgba($darker-gray,0) 95%);
+			}
+
+			&-heading {
+				color: $brand-beta;
+				@include mixins.txt-h5;
+				margin-bottom: 0 !important;
+			}
+
+			&-trigger {
+				color: $brand-beta;
+			}
+
+			&-subheading {
+				@include mixins.txt-sm;
+				margin-bottom: 0 !important;
+				line-height: 1.2;
+			}
+
+			&-description {
+				@include mixins.txt-sm;
+				@include mixins.pt-4;
+				backdrop-filter: blur(3px);
+				display: none;
+
+				> :not(last-child) {
+					@include mixins.mb-2;
+				}
+
+				> :last-child {
+					margin-bottom: 0 !important;
+				}
+			}
+		}
+		// Styles for the background colors
+		// Default is Scarlet
+		.gallery-item-image { 
+			background-color: $brand-alpha;
+
+			&:before {
+				background-color: $brand-alpha;
+			}
+		}
+		
+		// Alternates to dark gray in different order at some very specific screen sizes
+		&:nth-of-type(even) {
+			@media screen and (max-width: 896px) {
+				.gallery-item-image {
+					background-color: $darker-gray;
+
+					&:before {
+						background-color: $darker-gray;
+					}
+				}
+			}
+
+			@media screen and (min-width: 1198px) and (max-width: 1399px) {
+				.gallery-item-image {
+					background-color: $darker-gray;
+
+					&:before {
+						background-color: $darker-gray;
+					}
+				}
+			}
+		}
+
+		&:nth-child(4n+2) {
+			@media screen and (min-width: 897px) and (max-width: 1197px) {
+				.gallery-item-image {
+					background-color: $darker-gray;
+
+					&:before {
+						background-color: $darker-gray;
+					}
+				}
+			}
+
+			@media screen and (min-width: 1400px) {
+				.gallery-item-image {
+					background-color: $darker-gray;
+
+					&:before {
+						background-color: $darker-gray;
+					}
+				}
+			}
+		}
+
+		&:nth-child(4n+3) {
+			@media screen and (min-width: 897px) and (max-width: 1197px) {
+				.gallery-item-image {
+					background-color: $darker-gray;
+
+					&:before {
+						background-color: $darker-gray;
+					}
+				}
+			}
+
+			@media screen and (min-width: 1400px) {
+				.gallery-item-image {
+					background-color: $darker-gray;
+
+					&:before {
+						background-color: $darker-gray;
+					}
+				}
+			}
+		}
+		// End of background color changes
+
+		// All the fun Accordian stuff that only fires when this is on mobile sized viewports
+		&.accd-xs-only {
+			.gallery-item-description {
+				@include mixins.mq(sm, min, width) {
+					display: block !important;
+				}
+			}
+
+			.gallery-item-heading {
+				@include mixins.mq(sm, max, width) {
+					@include mixins.mb-1;
+					line-height: 1.4;
+				}
+			}
+
+			.gallery-item-trigger {
+				@include mixins.mq(sm, max, width) {
+					text-decoration: underline;
+				}
+
+				@include mixins.mq(sm, min, width) {
+					pointer-events: none;
+				}
+			}
+		}
+	}
+}

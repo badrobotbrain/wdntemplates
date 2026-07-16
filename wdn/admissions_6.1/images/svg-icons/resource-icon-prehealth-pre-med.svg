@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" height="80" width="80" aria-hidden="true">
+	<title>Icon of a stethoscope</title>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M32.4,7.07h5.07c2.8,0,5.07,2.27,5.07,5.07v20.27c0,11.19-9.07,20.27-20.27,20.27S2,43.59,2,32.4V12.13c0-2.8,2.27-5.07,5.07-5.07h5.07"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="12.13" y1="2" x2="12.13" y2="14.67"/>
+	<line fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" x1="32.4" y1="2" x2="32.4" y2="14.67"/>
+	<circle fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" cx="67.87" cy="32.4" r="10.13"/>
+	<circle fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" cx="67.87" cy="32.4" r="4.54"/>
+	<path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" d="M22.27,52.67v2.53c0,12.59,10.21,22.8,22.8,22.8s22.8-10.21,22.8-22.8v-12.67"/>
+</svg>

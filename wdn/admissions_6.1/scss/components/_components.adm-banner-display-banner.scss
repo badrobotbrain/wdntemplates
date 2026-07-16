@@ -1,134 +1,132 @@
-// ToDo: This can be removed
 // Based off of the UNL CMS Display banner component used as heroes across D10 sites
 
+@use "../../../templates_6.1/scss/variables/" as var;
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
-.adm-display-banner-body p {
-	margin-bottom: 0;
-	margin-left: 0.56rem !important;
-}
-
-.adm-display-banner-heading,
-.adm-display-banner-body {
-	box-shadow: .75rem 0 0 #242423, -.56rem 0 0 #242423;
-	margin-left: .56rem !important;
-}
-
-.adm-display-banner-heading {
-	-webkit-box-decoration-break: clone;
-	box-decoration-break: clone;
-}
-
-.adm-display-banner-subhead {
-	-webkit-box-decoration-break: clone;
-	box-decoration-break: clone;
-	box-shadow: .75rem 0 0 #242423, -.75rem 0 0 #242423;
-	margin-left: .75rem !important;
-	padding-block: .18rem;
-}
-
-/* max sm 673 */
-@media (max-width: 42.09em) {
-
-	.adm-display-banner {
-		grid-template-rows: auto auto auto;
-		padding-bottom: 1.33em;
+.unl {
+	.adm-display-banner-body p {
+		margin-bottom: 0;
+		margin-left: 0.56rem !important;
 	}
-
-	.adm-display-banner-text {
-		grid-area: 2 / 2 / 3 / -2;
-		padding-top: 1em;
+	
+	.adm-display-banner-heading,
+	.adm-display-banner-body {
+		box-shadow: .75rem 0 0 #242423, -.56rem 0 0 #242423;
+		margin-left: .56rem !important;
 	}
-
-	.adm-display-banner-img {
-		grid-area: 1 / 1 / 2 / -1;
+	
+	.adm-display-banner-heading {
+		-webkit-box-decoration-break: clone;
+		box-decoration-break: clone;
 	}
-
-	.adm-display-banner-btn-group {
-		grid-area: 3 / 2 / 4 / -2;
+	
+	.adm-display-banner-subhead {
+		-webkit-box-decoration-break: clone;
+		box-decoration-break: clone;
+		box-shadow: .75rem 0 0 #242423, -.75rem 0 0 #242423;
+		margin-left: .75rem !important;
+		padding-block: .18rem;
 	}
-}
-
-.adm-display-banner-img img {
-	/* Animation */
-	translate: none;
-	rotate: none;
-	scale: none;
-	transform: scale(1, 1);
-	/* .dcf-obj-fit-cover */
-	object-fit: cover !important;
-	height: 100% !important;
-	width: 100% !important;
-	/* .dcf-d-block */
-	display: block !important;
-}
-
-/* sm 673 */
-@media (min-width: 42.09em) {
-
-	.adm-display-banner {
-		grid-template-rows: 1fr auto auto .78rem;
-		height: 63vh;
-		max-height: 31.57em;
-	}
-
-	.adm-display-banner-text-l {
-		grid-area: 2 / 2 / 3 / 10;
-	}
-
-	.adm-display-banner-text-c {
-		align-items: center;
-		display: flex;
-		flex-direction: column;
-		grid-area: 2 / 2 / 3 / -2;
-		text-align: center;
-	}
-
-		.adm-display-banner-text-c .adm-display-banner-header,
-		.adm-display-banner-text-c .adm-display-banner-body {
-			max-width: 42.09em;
+	
+	/* max sm 673 */
+	@media (max-width: 42.09em) {
+	
+		.adm-display-banner {
+			grid-template-rows: auto auto auto;
+			padding-bottom: 1.33em;
 		}
-
-	.adm-display-banner-text-r {
-		grid-area: 2 / 8 / 3 / -2;
+	
+		.adm-display-banner-text {
+			grid-area: 2 / 2 / 3 / -2;
+			padding-top: 1em;
+		}
+	
+		.adm-display-banner-img {
+			grid-area: 1 / 1 / 2 / -1;
+		}
+	
+		.adm-display-banner-btn-group {
+			grid-area: 3 / 2 / 4 / -2;
+		}
 	}
-
-	.adm-display-banner-img {
-		grid-area: 1 / 1 / -1 / -1;
+	
+	.adm-display-banner-img img {
+		/* Animation */
+		translate: none;
+		rotate: none;
+		scale: none;
+		transform: scale(1, 1);
+		/* .dcf-obj-fit-cover */
+		object-fit: cover !important;
+		height: 100% !important;
+		width: 100% !important;
+		/* .dcf-d-block */
+		display: block !important;
 	}
-
-	.adm-display-banner-btn-group-l {
-		grid-area: 3 / 2 / 4 / 10;
+	
+	/* sm 673 */
+	@media (min-width: 42.09em) {
+	
+		.adm-display-banner {
+			grid-template-rows: 1fr auto auto .78rem;
+			height: 63vh;
+			max-height: 31.57em;
+		}
+	
+		.adm-display-banner-text-l {
+			grid-area: 2 / 2 / 3 / 10;
+		}
+	
+		.adm-display-banner-text-c {
+			align-items: center;
+			display: flex;
+			flex-direction: column;
+			grid-area: 2 / 2 / 3 / -2;
+			text-align: center;
+		}
+	
+			.adm-display-banner-text-c .adm-display-banner-header,
+			.adm-display-banner-text-c .adm-display-banner-body {
+				max-width: 42.09em;
+			}
+	
+		.adm-display-banner-text-r {
+			grid-area: 2 / 8 / 3 / -2;
+		}
+	
+		.adm-display-banner-img {
+			grid-area: 1 / 1 / -1 / -1;
+		}
+	
+		.adm-display-banner-btn-group-l {
+			grid-area: 3 / 2 / 4 / 10;
+		}
+	
+		.adm-display-banner-btn-group-c {
+			grid-area: 3 / 2 / 4 / -2;
+			justify-content: center;
+		}
+	
+		.adm-display-banner-btn-group-r {
+			grid-area: 3 / 8 / 4 / -2;
+		}
 	}
-
-	.adm-display-banner-btn-group-c {
-		grid-area: 3 / 2 / 4 / -2;
-		justify-content: center;
+	
+	/* lg 1197 */
+	@media (min-width: 74.83em) {
+	
+		.adm-display-banner-text-l,
+		.adm-display-banner-btn-group-l {
+			grid-column-end: 8;
+		}
+	
+		.adm-display-banner-text-r,
+		.adm-display-banner-btn-group-r {
+			grid-column-start: 10;
+		}
 	}
-
-	.adm-display-banner-btn-group-r {
-		grid-area: 3 / 8 / 4 / -2;
+	
+	.dcf-hero img {
+		display: block;
 	}
 }
-
-/* lg 1197 */
-@media (min-width: 74.83em) {
-
-	.adm-display-banner-text-l,
-	.adm-display-banner-btn-group-l {
-		grid-column-end: 8;
-	}
-
-	.adm-display-banner-text-r,
-	.adm-display-banner-btn-group-r {
-		grid-column-start: 10;
-	}
-}
-
-
-.dcf-hero img {
-	// object-fit: cover !important;
-	// height: 100% !important;
-	// width: 100% !important;
-	display: block;
-}
-

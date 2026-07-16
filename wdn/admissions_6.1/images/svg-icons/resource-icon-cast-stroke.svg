@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" aria-hidden="true">
+	<title>A plus icon</title>
+	<g>
+		<path stroke="currentColor" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M39.24 25.13V13.57c0-2.74 2.22-4.96 4.96-4.96s4.96 2.22 4.96 4.96v11.57M39.24 18.52h9.91M54.49 18.52h6.52M57.75 21.78v-6.52"/>
+		<path stroke="currentColor" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M46.61 78H13.57V2h52.86v59.48L46.61 78z"/>
+		<path stroke="currentColor" stroke-linecap="round" fill="none" stroke-linejoin="round" d="M46.61 78V61.48h19.82M20.17 35.04h33.05M20.17 44.96H40M20.17 54.87H40"/>
+	</g>
+</svg>

@@ -1,5 +1,6 @@
 // A minimal number of "fixes" to resolve conflicts between the admissions site and WDN styles
 // Every effort should be made to get Admissions looking right with WDN styles, but sometimes there is a conflict. This is where we will resolve them.
+@use "../../../templates_6.1/scss/mixins/" as mixins;
 
 // This also makes the Main Form go full-width by applying the dcf-bleed styles directly to our content's main wrapper
 .dcf-wrapper {
@@ -43,7 +44,6 @@ ul.dcf-cta.dcf-cta-nav ul.dcf-list-cta > li:last-child {
 }
 
 // Remove DCF Hero Bottom Padding
-// 
 .unl .dcf-hero.dcf-hero-default {
     padding-bottom: 0 !important;
     overflow-y: auto;
